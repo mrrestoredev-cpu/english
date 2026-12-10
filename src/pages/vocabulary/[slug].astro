@@ -3,6 +3,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import Button from '../../components/Button.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
 import ProgressBar from '../../components/ProgressBar.astro';
+import SpeakPractice from '../../components/SpeakPractice.astro';
 import VocabularyCard from '../../components/VocabularyCard.astro';
 import T from '../../components/T.astro';
 import { categories, getCategory } from '../../data/categories';
@@ -122,6 +123,8 @@ const lessonData = { category: slug, words: words.map(toClientWord) };
       </button>
       <p class="mt-4 hidden text-center text-sm text-ink-400 md:block"><T k="lesson.keyboardHint" /></p>
 
+      <SpeakPractice />
+
       <!-- Completion -->
       <div data-fc-complete hidden class="mt-6 rounded-card border-2 border-leaf-200 bg-leaf-50 p-5 text-center">
         <p class="text-lg font-black text-leaf-700"><T k="lesson.completeTitle" /></p>
@@ -163,6 +166,8 @@ const lessonData = { category: slug, words: words.map(toClientWord) };
   <script type="application/json" id="lesson-data" set:html={JSON.stringify(lessonData).replace(/</g, '\\u003c')} />
   <script>
     import { initFlashcards } from '../../scripts/flashcards';
+    import { initSpeakingPanel } from '../../scripts/speaking';
+    initSpeakingPanel(); // must listen for 'ek:card' before the first card renders
     initFlashcards();
   </script>
 </MainLayout>

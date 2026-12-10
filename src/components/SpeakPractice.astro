@@ -1,0 +1,110 @@
+---
+/**
+ * Speaking practice panel (microphone + pronunciation feedback).
+ * Behaviour: src/scripts/speaking.ts – listens for the `ek:card` event.
+ */
+import T from './T.astro';
+---
+<section class="card mt-6 overflow-hidden p-0" data-speak-practice aria-labelledby="sp-title">
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b border-ink-100 bg-brand-50 px-5 py-3">
+    <h2 id="sp-title" class="flex items-center gap-2 text-lg font-black"><span aria-hidden="true">🎤</span> <T k="speak.title" /></h2>
+    <span data-sp-local hidden class="badge bg-white text-leaf-700"><T k="speak.onDevice" /></span>
+  </div>
+
+  <div class="p-5">
+    <!-- Unsupported browser -->
+    <p data-sp-unsupported hidden class="rounded-2xl bg-ink-50 p-4 font-bold text-ink-600"><T k="speak.unsupported" /></p>
+
+    <!-- One-time parental notice -->
+    <div data-sp-consent hidden class="rounded-2xl border-2 border-sun-300 bg-sun-50 p-4">
+      <p class="font-black text-sun-700"><span aria-hidden="true">👨‍👩‍👧</span> <T k="speak.consentTitle" /></p>
+      <p class="mt-1 text-sm text-ink-700"><T k="speak.consentText" /></p>
+      <button type="button" class="btn btn-accent btn-sm mt-3" data-sp-consent-ok><T k="speak.consentOk" /></button>
+    </div>
+
+    <div data-sp-body>
+      <div class="flex items-center justify-between gap-3">
+        <p class="text-sm font-bold text-ink-500"><T k="speak.instruction" /></p>
+        <div class="inline-flex rounded-full bg-ink-100 p-1" role="group" aria-label="Word or sentence">
+          <button type="button" class="sp-mode" data-sp-mode="word" aria-pressed="true"><T k="speak.word" /></button>
+          <button type="button" class="sp-mode" data-sp-mode="sentence" aria-pressed="false"><T k="speak.sentence" /></button>
+        </div>
+      </div>
+      <p data-sp-target class="mt-3 text-center text-4xl font-black text-ink-900" lang="en">&nbsp;</p>
+
+      <div class="mt-4 flex items-center justify-center gap-4">
+        <button type="button" class="btn btn-secondary btn-sm" data-sp-model data-speak="">
+          <span aria-hidden="true">🔊</span> <T k="speak.listenModel" />
+        </button>
+        <button type="button" class="sp-mic" data-sp-mic aria-pressed="false" aria-describedby="sp-title">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+            <path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"></path>
+          </svg>
+        </button>
+      </div>
+      <p class="mt-2 text-center text-sm font-extrabold text-brand-700" data-sp-mic-label aria-live="polite"><T k="speak.tapToSpeak" /></p>
+
+      <div class="mt-4" data-sp-result aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .sp-mode {
+    min-height: 2.25rem;
+    padding: 0 0.9rem;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 0.875rem;
+    color: var(--color-ink-500);
+    cursor: pointer;
+  }
+  .sp-mode[aria-pressed='true'] {
+    background: #fff;
+    color: var(--color-brand-700);
+    box-shadow: var(--shadow-soft);
+  }
+  .sp-mic {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 9999px;
+    color: #fff;
+    background: var(--color-tangerine-500);
+    box-shadow: 0 4px 0 var(--color-tangerine-600);
+    cursor: pointer;
+    transition: transform 0.15s, background-color 0.15s;
+  }
+  .sp-mic:hover {
+    background: var(--color-tangerine-600);
+  }
+  .sp-mic:active {
+    transform: translateY(2px);
+  }
+  .sp-mic.is-listening {
+    background: var(--color-danger-500);
+    box-shadow: 0 4px 0 var(--color-danger-600);
+  }
+  .sp-mic.is-listening::after {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 9999px;
+    border: 4px solid var(--color-danger-500);
+    opacity: 0.5;
+    animation: sp-pulse 1.2s ease-out infinite;
+  }
+  @keyframes sp-pulse {
+    from {
+      transform: scale(0.95);
+      opacity: 0.6;
+    }
+    to {
+      transform: scale(1.35);
+      opacity: 0;
+    }
+  }
+</style>

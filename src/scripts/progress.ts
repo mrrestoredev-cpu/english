@@ -70,6 +70,7 @@ export function sanitize(raw: unknown): ProgressState {
         words: isNum(stat.words) ? Math.floor(stat.words) : 0,
         studied: isNum(stat.studied) ? Math.floor(stat.studied) : 0,
         quizzes: isNum(stat.quizzes) ? Math.floor(stat.quizzes) : 0,
+        spoken: isNum(stat.spoken) ? Math.floor(stat.spoken) : 0,
       };
     }
   }
@@ -112,7 +113,7 @@ function update(fn: (s: ProgressState) => void): ProgressState {
 
 function today(s: ProgressState): DailyStat {
   const k = dateKey();
-  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0 });
+  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0, spoken: 0 });
 }
 
 function log(s: ProgressState, entry: Omit<ActivityEntry, 'at'>): void {
@@ -184,7 +185,7 @@ export function addQuizResult(category: CategorySlug | 'all', score: number, tot
   return result;
 }
 
-const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes > 0;
+const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes + d.spoken > 0;
 
 /** Consecutive active days ending today (or yesterday, so the streak isn't lost before today's lesson). */
 export function getStreak(s: ProgressState = loadProgress(), now: Date = new Date()): number {
@@ -199,7 +200,7 @@ export function getStreak(s: ProgressState = loadProgress(), now: Date = new Dat
 }
 
 export function getTodayStats(s: ProgressState = loadProgress()): DailyStat {
-  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0 };
+  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0 };
 }
 
 /** Learned words per day for the last `days` days (oldest first). */
@@ -209,10 +210,17 @@ export function getLastDays(days = 7, s: ProgressState = loadProgress()): { date
   d.setDate(d.getDate() - (days - 1));
   for (let i = 0; i < days; i++) {
     const k = dateKey(d);
-    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0 } });
+    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0 } });
     d.setDate(d.getDate() + 1);
   }
   return out;
+}
+
+/** Count a speaking attempt that was graded correct (only real successes). */
+export function recordSpoken(): void {
+  update((s) => {
+    today(s).spoken += 1;
+  });
 }
 
 export function resetProgress(): void {

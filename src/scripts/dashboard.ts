@@ -45,7 +45,7 @@ export function initDashboard(): void {
     q('[data-stat="lessons"]').textContent = String(lessons.length);
     q('[data-stat="streak"]').textContent = String(getStreak(state));
     q('[data-stat="today"]').textContent = String(today.words);
-    q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes });
+    q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes, spoken: today.spoken });
 
     // Continue learning: last studied topic if not finished, else first unfinished topic.
     const lastWord = state.recentWords.map((id) => wordById.get(id)).find(Boolean);
@@ -70,7 +70,7 @@ export function initDashboard(): void {
         const [y, m, d] = date.split('-').map(Number);
         const label = new Date(y!, m! - 1, d!).toLocaleDateString(locale, { weekday: 'short' });
         const h = Math.round((stat.words / max) * 100);
-        const active = stat.words + stat.studied + stat.quizzes > 0;
+        const active = stat.words + stat.studied + stat.quizzes + stat.spoken > 0;
         return `<div class="flex h-full flex-col items-center justify-end gap-1.5">
           <span class="text-xs font-black text-ink-600">${stat.words || ''}</span>
           <div class="w-full max-w-10 rounded-t-xl ${active ? 'bg-brand-500' : 'bg-ink-100'}" style="height:${Math.max(h, 6)}%" title="${date}: ${stat.words}"></div>

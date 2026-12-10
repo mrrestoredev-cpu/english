@@ -7,6 +7,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - 113 words across 10 topics, each with a Vietnamese translation, IPA, a picture, and an example sentence with its translation
 - Flashcards: flip, previous/next, swipe, keyboard shortcuts, "mark as learned"
 - Warm, natural pronunciation: 226 pre-recorded MP3s (every word and example sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
+- Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
 - A learning dashboard (words learned, lessons done, streak, last 7 days, recent activity, quiz history)
 - Vietnamese/English interface (Vietnamese by default)
@@ -103,7 +104,9 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── global.ts         # language switch, mobile menu, speak buttons, progress hydration
     │   ├── i18n.ts           # getLang / setLang / bilingual HTML helpers
     │   ├── progress.ts       # LocalStorage store (sanitizes stored data)
-    │   ├── speech.ts         # Web Speech API wrapper
+    │   ├── speech.ts         # plays recordings, falls back to speechSynthesis
+    │   ├── speaking.ts       # microphone practice (SpeechRecognition) + panel UI
+    │   ├── pronunciation.ts  # pure grading logic (normalise, homophones, LCS alignment)
     │   ├── flashcards.ts     # lesson page
     │   ├── quiz.ts           # quiz engine + UI
     │   ├── dashboard.ts      # /learning
@@ -121,6 +124,8 @@ Before you push, run `npm run validate && npm run check && npm run build`.
   - A **lesson** counts as completed when every word in its category is marked as learned.
   - The **streak** is the number of consecutive days with any activity (viewing cards, learning words or finishing a quiz). It ends today, or yesterday if you haven't studied yet today.
 - **Pronunciation audio.** Each speaker button carries `data-audio` (the MP3) and `data-speak` (the text). `say()` in `src/scripts/speech.ts` plays the recording. If the file is missing or can't play, it falls back to `speechSynthesis` with an en-US voice, and shows a message if neither works.
+- **Speaking practice.** `speaking.ts` uses the browser's `SpeechRecognition` (en-US, up to 5 alternatives), and `pronunciation.ts` grades the result. Grading normalises numbers (“4” → four, “6:00” → six o'clock), contractions and singular/plural, and accepts common recogniser homophones (two/to, eight/ate, red/read…). Single words are graded by exact match, otherwise by Levenshtein similarity (≥ 60% counts as “almost”). Sentences are aligned word by word with the longest-common-subsequence method (≥ 90% is perfect, ≥ 60% is almost). Only correct attempts count toward the streak and the dashboard's “spoken right” figure.
+  - **Privacy:** the site never records or stores audio. On-device recognition (`processLocally`) is used when the browser reports it as available. Otherwise Chrome and Safari may send the audio to Google's or Apple's recognition service, so the panel stays locked until a parent accepts a one-time notice (`ek:mic-consent` in LocalStorage). `public/_headers` allows the microphone only for this site (`microphone=(self)`).
 - **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to an API route in a Worker script (`main` in `wrangler.toml`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
 
 ## 5. How to add vocabulary
@@ -230,11 +235,12 @@ These checks were run against the MVP:
 - `npm run check`: 0 errors, 0 warnings
 - `npm run validate`: 113 words, 10 categories, every image present
 - Link check: all internal `href` and `src` references in `dist/` resolve
-- In the browser: flashcard flip, next/previous, keyboard shortcuts, mark learned, lesson completion, the speech call, language switch and its persistence, a full quiz round (all 4 question types, scoring, results, retry, saved history), dashboard stats, corrupted LocalStorage recovery, the mobile menu, and a 375 px layout with no horizontal scroll
+- In the browser: flashcard flip, next/previous, keyboard shortcuts, mark learned, lesson completion, the speech call, language switch and its persistence, a full quiz round (all 4 question types, scoring, results, retry, saved history), dashboard stats, speaking practice (with a mock recogniser covering correct, almost, wrong, no speech and blocked microphone, plus sentence scoring), corrupted LocalStorage recovery, the mobile menu, and a 375 px layout with no horizontal scroll
 
 ## 9. Known limitations
 
 - **Illustrations are emoji-based SVGs.** They need no network, but each operating system draws emoji in its own style, and very old systems may lack some newer emoji (🪥 🪑). You can swap in hand-drawn art later through the `image` field.
+- **Speaking practice depends on the browser.** It works in Chrome, Edge and Safari, but not in Firefox (the panel explains this). Recognition is tuned for adult speech, so young children's voices are sometimes misheard, and grading is deliberately lenient. It checks whether the words were recognised, not accent details such as stress or individual sounds.
 - **Recordings are AI-generated.** Kokoro sounds natural, but it isn't a native-speaker recording, and a rare word may come out with an odd stress. Listen to new words before publishing them. The browser voice is used only when a recording is missing.
 - **Progress is per browser and per device.** It isn't synced and is lost if site data is cleared. The dashboard has a reset button.
 - **The quiz always has 10 questions,** drawn randomly from the chosen topic, and there is no spaced repetition yet.

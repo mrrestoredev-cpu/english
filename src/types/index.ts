@@ -76,6 +76,8 @@ export interface DailyStat {
   studied: number;
   /** quizzes finished that day */
   quizzes: number;
+  /** speaking attempts graded correct that day */
+  spoken: number;
 }
 
 export interface ProgressState {

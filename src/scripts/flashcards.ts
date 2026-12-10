@@ -131,6 +131,7 @@ export function initFlashcards(): void {
     el.next.disabled = index === words.length - 1;
     renderProgress();
     recordStudy(w.id);
+    window.dispatchEvent(new CustomEvent('ek:card', { detail: w }));
     history.replaceState(null, '', `#${w.id}`);
     // Preload neighbours for instant navigation.
     for (const n of [index + 1, index - 1]) if (words[n]) new Image().src = words[n].image;

@@ -97,7 +97,10 @@ export const ui = {
   'learning.statStreak': { vi: 'Chuỗi ngày học', en: 'Learning streak' },
   'learning.statToday': { vi: 'Hôm nay', en: 'Today' },
   'learning.days': { vi: 'ngày', en: 'days' },
-  'learning.todayDetail': { vi: '{words} từ mới · {quizzes} bài đố', en: 'New words: {words} · Quizzes: {quizzes}' },
+  'learning.todayDetail': {
+    vi: '{words} từ mới · {quizzes} bài đố · {spoken} lần nói đúng',
+    en: 'New words: {words} · Quizzes: {quizzes} · Spoken right: {spoken}',
+  },
   'learning.categoriesTitle': { vi: 'Chủ đề học', en: 'Learning topics' },
   'learning.recentWordsTitle': { vi: 'Từ vừa học', en: 'Recently studied words' },
   'learning.recentWordsEmpty': { vi: 'Chưa có từ nào. Hãy mở một chủ đề để bắt đầu!', en: 'No words yet. Open a topic to start!' },
@@ -144,8 +147,8 @@ export const ui = {
   'lesson.meaning': { vi: 'Nghĩa', en: 'Meaning' },
   'lesson.example': { vi: 'Ví dụ', en: 'Example' },
   'lesson.keyboardHint': {
-    vi: 'Phím tắt: ← → chuyển thẻ · F lật thẻ · S nghe · L đánh dấu đã thuộc',
-    en: 'Shortcuts: ← → change card · F flip · S listen · L mark learned',
+    vi: 'Phím tắt: ← → chuyển thẻ · F lật thẻ · S nghe · M nói · L đánh dấu đã thuộc',
+    en: 'Shortcuts: ← → change card · F flip · S listen · M speak · L mark learned',
   },
   'lesson.wordList': { vi: 'Danh sách từ trong bài', en: 'Words in this lesson' },
   'lesson.quizThis': { vi: 'Đố vui chủ đề này', en: 'Quiz this topic' },
@@ -154,6 +157,42 @@ export const ui = {
   'lesson.learnedToast': { vi: 'Giỏi lắm! Đã thuộc “{word}”', en: 'Great job! You learned “{word}”' },
   'lesson.goToCard': { vi: 'Mở thẻ {word}', en: 'Open card {word}' },
   'lesson.otherTopics': { vi: 'Chủ đề khác', en: 'Other topics' },
+
+  // Speaking practice
+  'speak.title': { vi: 'Luyện nói', en: 'Speaking practice' },
+  'speak.word': { vi: 'Từ', en: 'Word' },
+  'speak.sentence': { vi: 'Câu', en: 'Sentence' },
+  'speak.instruction': { vi: 'Bấm micro rồi đọc to:', en: 'Tap the microphone and read aloud:' },
+  'speak.listenModel': { vi: 'Nghe mẫu', en: 'Listen first' },
+  'speak.tapToSpeak': { vi: 'Bấm để nói', en: 'Tap to speak' },
+  'speak.listening': { vi: 'Đang nghe… nói đi bé!', en: 'Listening… speak now!' },
+  'speak.stop': { vi: 'Dừng', en: 'Stop' },
+  'speak.youSaid': { vi: 'Bé đã nói:', en: 'You said:' },
+  'speak.perfect': { vi: 'Tuyệt vời! Phát âm rất chuẩn! 🌟', en: 'Excellent! Great pronunciation! 🌟' },
+  'speak.close': { vi: 'Gần đúng rồi! Nghe mẫu rồi thử lại nhé 💪', en: 'Almost! Listen again and have another try 💪' },
+  'speak.retry': { vi: 'Chưa đúng. Nghe mẫu và nói chậm, to, rõ nhé 🙂', en: 'Not yet. Listen, then speak slowly and clearly 🙂' },
+  'speak.score': { vi: 'Điểm: {n}/100', en: 'Score: {n}/100' },
+  'speak.missedHint': { vi: 'Từ gạch chân là từ chưa nghe rõ.', en: 'Underlined words were not heard clearly.' },
+  'speak.noSpeech': { vi: 'Không nghe thấy gì. Bé nói to hơn một chút nhé!', en: 'I didn’t hear anything. Try speaking a bit louder!' },
+  'speak.notAllowed': {
+    vi: 'Chưa có quyền dùng micro. Bấm biểu tượng ổ khóa trên thanh địa chỉ và cho phép Micro.',
+    en: 'Microphone permission is blocked. Click the lock icon in the address bar and allow the microphone.',
+  },
+  'speak.noMic': { vi: 'Không tìm thấy micro trên thiết bị.', en: 'No microphone was found on this device.' },
+  'speak.network': { vi: 'Nhận dạng giọng nói cần kết nối mạng. Kiểm tra Internet rồi thử lại.', en: 'Speech recognition needs an internet connection. Check it and try again.' },
+  'speak.error': { vi: 'Có lỗi khi nhận giọng nói. Thử lại nhé.', en: 'Something went wrong. Please try again.' },
+  'speak.unsupported': {
+    vi: 'Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy dùng Chrome, Edge hoặc Safari.',
+    en: 'This browser can’t recognise speech yet. Please use Chrome, Edge or Safari.',
+  },
+  'speak.consentTitle': { vi: 'Dành cho phụ huynh', en: 'For parents' },
+  'speak.consentText': {
+    vi: 'Phần luyện nói dùng micro. English Kids không ghi âm và không lưu giọng nói. Tuy nhiên, để chuyển giọng nói thành chữ, một số trình duyệt (như Chrome, Safari) có thể gửi âm thanh tới dịch vụ nhận dạng của Google/Apple. Khi trình duyệt hỗ trợ, web sẽ ưu tiên xử lý ngay trên máy.',
+    en: 'Speaking practice uses the microphone. English Kids never records or stores voices. However, to turn speech into text some browsers (e.g. Chrome, Safari) may send the audio to Google’s/Apple’s recognition service. When supported, on-device recognition is used instead.',
+  },
+  'speak.consentOk': { vi: 'Phụ huynh đồng ý, bật luyện nói', en: 'I’m a parent – enable speaking' },
+  'speak.onDevice': { vi: 'Đang nhận dạng ngay trên máy 🔒', en: 'Recognising on this device 🔒' },
+  'speak.shortcut': { vi: 'Phím M: bật micro', en: 'Key M: microphone' },
 
   // Quiz
   'quiz.title': { vi: 'Đố vui tiếng Anh', en: 'English quiz' },
@@ -244,6 +283,10 @@ export const ui = {
   'parents.privacy1': { vi: 'Không cần đăng ký tài khoản, không thu thập tên, email hay thông tin cá nhân của trẻ.', en: 'No sign-up. We never collect a child’s name, email or personal data.' },
   'parents.privacy2': { vi: 'Tiến độ học chỉ lưu trong trình duyệt (LocalStorage) trên thiết bị này.', en: 'Progress is stored only in this browser (LocalStorage) on this device.' },
   'parents.privacy3': { vi: 'Không quảng cáo, không trò chuyện công khai, không mạng xã hội, không mã theo dõi bên thứ ba.', en: 'No ads, no public chat, no social features, no third-party trackers.' },
+  'parents.privacy5': {
+    vi: 'Luyện nói dùng nhận dạng giọng nói của trình duyệt, chỉ bật khi phụ huynh đồng ý. Web không ghi âm, không lưu giọng nói; một số trình duyệt có thể xử lý âm thanh trên máy chủ của Google/Apple.',
+    en: 'Speaking practice uses the browser’s speech recognition and is enabled only with parental consent. We never record or store voices; some browsers may process the audio on Google/Apple servers.',
+  },
   'parents.privacy4': {
     vi: 'Giọng đọc tự nhiên được tạo sẵn bằng AI mã nguồn mở (Kokoro) và lưu ngay trên website – không gửi dữ liệu ra ngoài.',
     en: 'Natural voice recordings are pre-generated with open-source AI (Kokoro) and hosted on this site – nothing is sent elsewhere.',
