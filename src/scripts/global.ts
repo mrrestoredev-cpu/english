@@ -42,6 +42,48 @@ if (menuBtn && menu) {
   window.matchMedia('(min-width: 1280px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
 }
 
+/* ---------- Desktop dropdown menus ---------- */
+const dropdowns = Array.from(document.querySelectorAll<HTMLElement>('[data-dropdown]'));
+const setDropdown = (dd: HTMLElement, open: boolean) => {
+  dd.toggleAttribute('data-open', open);
+  dd.querySelector('[data-dropdown-toggle]')?.setAttribute('aria-expanded', String(open));
+  // Closing while the mouse is over the menu keeps it hidden until the mouse leaves.
+  if (!open && dd.matches(':hover')) dd.setAttribute('data-closed', '');
+  else if (open) dd.removeAttribute('data-closed');
+};
+for (const dd of dropdowns) {
+  const toggle = dd.querySelector<HTMLButtonElement>('[data-dropdown-toggle]')!;
+  toggle.addEventListener('click', () => {
+    const open = !dd.hasAttribute('data-open');
+    dropdowns.forEach((o) => o !== dd && setDropdown(o, false));
+    setDropdown(dd, open);
+  });
+  dd.addEventListener('mouseleave', () => dd.removeAttribute('data-closed'));
+  dd.addEventListener('focusout', (e) => {
+    if (!dd.contains(e.relatedTarget as Node | null) && dd.hasAttribute('data-open')) setDropdown(dd, false);
+  });
+  dd.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && (dd.hasAttribute('data-open') || dd.matches(':hover'))) {
+      setDropdown(dd, false);
+      toggle.focus();
+    }
+    if (e.key === 'ArrowDown' && e.target === toggle) {
+      e.preventDefault();
+      setDropdown(dd, true);
+      // Force a style recalc so the submenu is visible (hidden links can't take focus).
+      const first = dd.querySelector<HTMLAnchorElement>('.nav-submenu a');
+      if (first) {
+        void getComputedStyle(first).visibility;
+        first.focus();
+        if (document.activeElement !== first) setTimeout(() => first.focus(), 30);
+      }
+    }
+  });
+}
+document.addEventListener('click', (e) => {
+  for (const dd of dropdowns) if (!dd.contains(e.target as Node) && dd.hasAttribute('data-open')) setDropdown(dd, false);
+});
+
 /* ---------- Pronunciation buttons ---------- */
 if (!isSpeechSupported()) document.documentElement.classList.add('no-speech');
 document.addEventListener('click', (e) => {
