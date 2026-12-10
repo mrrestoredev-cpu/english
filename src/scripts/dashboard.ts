@@ -2,7 +2,7 @@
 import type { CategorySlug, Localized, ProgressState } from '../types';
 import type { WordSummary as ClientWord } from '../data/vocabulary';
 import { bi, biLocalized, biText, escapeHtml, getLang, tr } from './i18n';
-import { getLastDays, getStreak, getTodayStats, loadProgress, PROGRESS_EVENT, resetProgress } from './progress';
+import { getLastDays, getSrsStats, getStreak, getTodayStats, loadProgress, PROGRESS_EVENT, resetProgress } from './progress';
 import { toast } from './toast';
 import { loadWords } from './words';
 
@@ -50,6 +50,12 @@ export function initDashboard(): void {
     q('[data-stat="streak"]').textContent = String(getStreak(state));
     q('[data-stat="today"]').textContent = String(today.words);
     q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes, grammar: today.grammar, spoken: today.spoken });
+
+    // Spaced repetition
+    const srs = getSrsStats(state);
+    q('[data-review-summary]').innerHTML = srs.dueToday
+      ? bi('review.dashboardText', { n: srs.dueToday })
+      : bi('review.dashboardNone', { n: srs.dueTomorrow });
 
     // Continue learning: last studied topic if not finished, else first unfinished topic.
     const lastId = state.recentWords.find((id) => validIds.has(id));
@@ -108,6 +114,9 @@ export function initDashboard(): void {
           const w = wordById.get(a.ref);
           if (!w) return '';
           text = bi('learning.activityWord', { word: w.english });
+        } else if (a.type === 'review') {
+          icon = '🧠';
+          text = bi('learning.activityReview', { score: a.detail ?? '' });
         } else if (a.type === 'grammar') {
           icon = '🧩';
           const g = data.grammar.find((x) => x.slug === a.ref);

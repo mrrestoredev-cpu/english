@@ -47,7 +47,7 @@ export interface VocabularyItem {
 /* ---------- Progress / LocalStorage ---------- */
 
 export interface ActivityEntry {
-  type: 'word' | 'lesson' | 'quiz' | 'grammar';
+  type: 'word' | 'lesson' | 'quiz' | 'grammar' | 'review';
   /** word id, category slug or quiz id */
   ref: string;
   /** ISO timestamp */
@@ -75,6 +75,8 @@ export interface DailyStat {
   spoken: number;
   /** grammar practice sessions finished that day */
   grammar: number;
+  /** spaced-repetition cards reviewed that day */
+  reviewed: number;
 }
 
 export interface ProgressState {
@@ -88,6 +90,19 @@ export interface ProgressState {
   daily: Record<string, DailyStat>;
   /** Best grammar practice result per lesson slug */
   grammar: Record<string, GrammarResult>;
+  /** Spaced-repetition schedule per word id */
+  srs: Record<string, SrsCard>;
+}
+
+/**
+ * Leitner box for one word. box 1–6 → next review after 1, 3, 7, 14, 30, 60 days.
+ * `due` is a local date (YYYY-MM-DD).
+ */
+export interface SrsCard {
+  box: number;
+  due: string;
+  reps: number;
+  lapses: number;
 }
 
 export interface GrammarResult {

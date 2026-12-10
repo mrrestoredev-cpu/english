@@ -10,7 +10,7 @@ import type { CategorySlug, Localized, QuizResult } from '../types';
 import type { WordSummary as ClientWord } from '../data/vocabulary';
 import { bi, biText, escapeHtml, tr } from './i18n';
 import { toast } from './toast';
-import { addQuizResult, loadProgress } from './progress';
+import { addQuizResult, loadProgress, srsLapse } from './progress';
 import { preloadClip, say } from './speech';
 import { loadWords } from './words';
 
@@ -229,7 +229,10 @@ export function initQuiz(): void {
     const item = questions[current]!;
     const correct = btn.dataset.id === item.answer.id;
     if (correct) score++;
-    else mistakes.push(item);
+    else {
+      mistakes.push(item);
+      srsLapse(item.answer.id); // review this word today
+    }
 
     optionBtns.forEach((b) => {
       b.disabled = true;

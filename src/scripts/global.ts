@@ -10,7 +10,7 @@ import { isSpeechSupported, say } from './speech';
 import { getSettings, saveSettings } from './settings';
 import { SAMPLE_CLIP, SAMPLE_TEXT, voices } from '../data/voices';
 import { toast } from './toast';
-import { loadProgress, PROGRESS_EVENT } from './progress';
+import { getSrsStats, loadProgress, PROGRESS_EVENT } from './progress';
 import type { ProgressState } from '../types';
 
 /* ---------- Language ---------- */
@@ -129,6 +129,13 @@ function hydrate(state: ProgressState) {
     if (fill) fill.style.width = `${pct}%`;
     el.querySelectorAll<HTMLElement>('[data-progress-text]').forEach((t) => (t.textContent = `${done}/${ids.length}`));
     el.querySelector<HTMLElement>('[data-complete-badge]')?.toggleAttribute('hidden', !(ids.length && done === ids.length));
+  });
+
+  const due = getSrsStats(state).dueToday;
+  document.querySelectorAll<HTMLElement>('[data-review-count]').forEach((el) => {
+    el.hidden = due === 0;
+    el.textContent = due > 99 ? '99+' : String(due);
+    el.title = `${due}`;
   });
 
   document.querySelectorAll<HTMLElement>('[data-grammar-status]').forEach((el) => {

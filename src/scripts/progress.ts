@@ -8,7 +8,7 @@
  * Future: this module is the single place to swap for a Cloudflare D1-backed
  * API (e.g. POST /api/progress) once accounts exist.
  */
-import type { ActivityEntry, CategorySlug, DailyStat, GrammarResult, ProgressState, QuizResult } from '../types';
+import type { ActivityEntry, CategorySlug, DailyStat, GrammarResult, ProgressState, QuizResult, SrsCard } from '../types';
 
 export const PROGRESS_KEY = 'ek:progress:v1';
 export const PROGRESS_EVENT = 'ek:progress';
@@ -18,10 +18,15 @@ const MAX_ACTIVITY = 50;
 const MAX_QUIZ_HISTORY = 50;
 const MAX_DAYS = 120;
 
+/** Days until the next review for Leitner boxes 1…6. */
+export const SRS_INTERVALS = [1, 3, 7, 14, 30, 60] as const;
+/** Words reviewed per session at most (keeps sessions short for children). */
+export const SRS_SESSION_SIZE = 15;
+
 let memoryState: ProgressState | null = null;
 
 export function defaultState(): ProgressState {
-  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {}, grammar: {} };
+  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {}, grammar: {}, srs: {} };
 }
 
 /** Local calendar date as YYYY-MM-DD. */
@@ -59,7 +64,7 @@ export function sanitize(raw: unknown): ProgressState {
     s.activity = raw.activity
       .filter(
         (a): a is ActivityEntry =>
-          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
+          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar' || a.type === 'review') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
       )
       .slice(0, MAX_ACTIVITY);
   }
@@ -72,6 +77,7 @@ export function sanitize(raw: unknown): ProgressState {
         quizzes: isNum(stat.quizzes) ? Math.floor(stat.quizzes) : 0,
         spoken: isNum(stat.spoken) ? Math.floor(stat.spoken) : 0,
         grammar: isNum(stat.grammar) ? Math.floor(stat.grammar) : 0,
+        reviewed: isNum(stat.reviewed) ? Math.floor(stat.reviewed) : 0,
       };
     }
   }
@@ -79,6 +85,18 @@ export function sanitize(raw: unknown): ProgressState {
     for (const [slug, r] of Object.entries(raw.grammar)) {
       if (/^[a-z0-9-]{1,40}$/.test(slug) && isObj(r) && isNum(r.best) && isNum(r.total) && r.total > 0 && r.best <= r.total && isDate(r.at)) {
         s.grammar[slug] = { best: r.best, total: r.total, completed: r.completed === true, at: r.at };
+      }
+    }
+  }
+  if (isObj(raw.srs)) {
+    for (const [id, c] of Object.entries(raw.srs)) {
+      if (isStr(id) && isObj(c) && isNum(c.box) && typeof c.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.due)) {
+        s.srs[id] = {
+          box: Math.min(SRS_INTERVALS.length, Math.max(1, Math.floor(c.box))),
+          due: c.due,
+          reps: isNum(c.reps) ? Math.floor(c.reps) : 0,
+          lapses: isNum(c.lapses) ? Math.floor(c.lapses) : 0,
+        };
       }
     }
   }
@@ -121,7 +139,7 @@ function update(fn: (s: ProgressState) => void): ProgressState {
 
 function today(s: ProgressState): DailyStat {
   const k = dateKey();
-  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 });
+  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0, reviewed: 0 });
 }
 
 function log(s: ProgressState, entry: Omit<ActivityEntry, 'at'>): void {
@@ -160,9 +178,12 @@ export function toggleLearned(id: string, category: CategorySlug, lessonWordIds:
       // remove matching recent "learned" activity so stats stay truthful
       const idx = s.activity.findIndex((a) => a.type === 'word' && a.ref === id);
       if (idx !== -1) s.activity.splice(idx, 1);
+      delete s.srs[id];
     } else {
       s.learnedWords.push(id);
       learned = true;
+      // First review tomorrow.
+      s.srs[id] ??= { box: 1, due: addDays(dateKey(), 1), reps: 0, lapses: 0 };
       today(s).words += 1;
       log(s, { type: 'word', ref: id });
       const allDone = lessonWordIds.length > 0 && lessonWordIds.every((w) => s.learnedWords.includes(w));
@@ -193,7 +214,7 @@ export function addQuizResult(category: CategorySlug | 'all', score: number, tot
   return result;
 }
 
-const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes + d.spoken + d.grammar > 0;
+const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes + d.spoken + d.grammar + d.reviewed > 0;
 
 /** Consecutive active days ending today (or yesterday, so the streak isn't lost before today's lesson). */
 export function getStreak(s: ProgressState = loadProgress(), now: Date = new Date()): number {
@@ -208,7 +229,7 @@ export function getStreak(s: ProgressState = loadProgress(), now: Date = new Dat
 }
 
 export function getTodayStats(s: ProgressState = loadProgress()): DailyStat {
-  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 };
+  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0, reviewed: 0 };
 }
 
 /** Learned words per day for the last `days` days (oldest first). */
@@ -218,7 +239,7 @@ export function getLastDays(days = 7, s: ProgressState = loadProgress()): { date
   d.setDate(d.getDate() - (days - 1));
   for (let i = 0; i < days; i++) {
     const k = dateKey(d);
-    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 } });
+    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0, reviewed: 0 } });
     d.setDate(d.getDate() + 1);
   }
   return out;
@@ -244,6 +265,81 @@ export function addGrammarResult(slug: string, score: number, total: number): Gr
     log(s, { type: 'grammar', ref: slug, detail: `${score}/${total}` });
   });
   return result;
+}
+
+/* --------------------------- spaced repetition --------------------------- */
+
+export function addDays(day: string, n: number): string {
+  const [y, m, d] = day.split('-').map(Number);
+  return dateKey(new Date(y!, m! - 1, d! + n));
+}
+
+/** Learned words that have no schedule yet (e.g. learned before this feature) are due today. */
+function withAllLearned(s: ProgressState): Record<string, SrsCard> {
+  const out = { ...s.srs };
+  for (const id of s.learnedWords) out[id] ??= { box: 1, due: dateKey(), reps: 0, lapses: 0 };
+  return out;
+}
+
+/** Word ids due today (most overdue first, then lowest box), limited to `limit`. */
+export function getDueIds(s: ProgressState = loadProgress(), limit = SRS_SESSION_SIZE): string[] {
+  const today = dateKey();
+  return Object.entries(withAllLearned(s))
+    .filter(([, c]) => c.due <= today)
+    .sort(([, a], [, b]) => (a.due === b.due ? a.box - b.box : a.due < b.due ? -1 : 1))
+    .slice(0, limit)
+    .map(([id]) => id);
+}
+
+export interface SrsStats {
+  dueToday: number;
+  dueTomorrow: number;
+  total: number;
+  /** count per box 1…6 */
+  boxes: number[];
+}
+
+export function getSrsStats(s: ProgressState = loadProgress()): SrsStats {
+  const today = dateKey();
+  const tomorrow = addDays(today, 1);
+  const cards = Object.values(withAllLearned(s));
+  const boxes = SRS_INTERVALS.map((_, i) => cards.filter((c) => c.box === i + 1).length);
+  return {
+    dueToday: cards.filter((c) => c.due <= today).length,
+    dueTomorrow: cards.filter((c) => c.due === tomorrow).length,
+    total: cards.length,
+    boxes,
+  };
+}
+
+/** Grade one review: right → next box (longer wait); wrong → back to box 1 (tomorrow). */
+export function srsAnswer(id: string, correct: boolean): SrsCard {
+  let card!: SrsCard;
+  update((s) => {
+    const prev = s.srs[id] ?? { box: 1, due: dateKey(), reps: 0, lapses: 0 };
+    const box = correct ? Math.min(prev.box + 1, SRS_INTERVALS.length) : 1;
+    card = {
+      box,
+      due: addDays(dateKey(), correct ? SRS_INTERVALS[box - 1]! : 1),
+      reps: prev.reps + 1,
+      lapses: prev.lapses + (correct ? 0 : 1),
+    };
+    s.srs[id] = card;
+    today(s).reviewed += 1;
+  });
+  return card;
+}
+
+/** A word answered wrong elsewhere (e.g. in a quiz) is scheduled for review today. */
+export function srsLapse(id: string): void {
+  update((s) => {
+    const prev = s.srs[id];
+    s.srs[id] = { box: 1, due: dateKey(), reps: prev?.reps ?? 0, lapses: (prev?.lapses ?? 0) + 1 };
+  });
+}
+
+export function logReviewSession(score: number, total: number): void {
+  update((s) => log(s, { type: 'review', ref: 'review', detail: `${score}/${total}` }));
 }
 
 /** Count a speaking attempt that was graded correct (only real successes). */

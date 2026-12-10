@@ -38,6 +38,7 @@ const isActive = (href: string) =>
                 ]}
               >
                 <T k={l.key} />
+                {l.href === '/learning' && <span data-review-count hidden class="ml-1 rounded-full bg-tangerine-500 px-1.5 py-0.5 text-xs font-black text-white" />}
               </a>
             </li>
           ))
@@ -87,6 +88,7 @@ const isActive = (href: string) =>
             >
               <span aria-hidden="true">{l.icon}</span>
               <T k={l.key} />
+              {l.href === '/learning' && <span data-review-count hidden class="ml-auto rounded-full bg-tangerine-500 px-2 py-0.5 text-sm font-black text-white" />}
             </a>
           </li>
         ))

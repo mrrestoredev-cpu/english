@@ -1,0 +1,134 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Button from '../components/Button.astro';
+import T from '../components/T.astro';
+import { SRS_INTERVALS } from '../scripts/progress';
+---
+<MainLayout
+  title="Ôn tập thông minh · Smart Review"
+  description="Ôn tập ngắt quãng (spaced repetition) cho trẻ: mỗi ngày ôn lại những từ sắp quên, từ nhớ tốt được ôn thưa dần sau 1, 3, 7, 14, 30, 60 ngày."
+>
+  <section class="bg-gradient-to-b from-leaf-50 to-white">
+    <div class="container-page py-10 sm:py-14">
+      <span class="eyebrow bg-leaf-100 text-leaf-700"><span aria-hidden="true">🧠</span> Spaced repetition</span>
+      <h1 class="mt-4 text-h1 font-black"><T k="review.title" /></h1>
+      <p class="section-lead"><T k="review.lead" /></p>
+    </div>
+  </section>
+
+  <div class="container-page space-y-10 pb-16" data-review>
+    <!-- Overview -->
+    <section data-review-screen="overview" class="space-y-8">
+      <ul class="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        {
+          [
+            { id: 'due', key: 'review.dueToday' as const, icon: '⏰', bg: 'bg-tangerine-100' },
+            { id: 'tomorrow', key: 'review.dueTomorrow' as const, icon: '📅', bg: 'bg-brand-100' },
+            { id: 'total', key: 'review.total' as const, icon: '🗂️', bg: 'bg-sun-100' },
+            { id: 'mastered', key: 'review.mastered' as const, icon: '🏆', bg: 'bg-leaf-100' },
+          ].map((s) => (
+            <li class="card p-4 sm:p-5">
+              <div class="flex items-center gap-3">
+                <span class={`grid size-10 place-items-center rounded-2xl text-xl ${s.bg}`} aria-hidden="true">
+                  {s.icon}
+                </span>
+                <h2 class="text-sm font-extrabold text-ink-500">
+                  <T k={s.key} />
+                </h2>
+              </div>
+              <p class="stat-value mt-2" data-srs-stat={s.id}>
+                0
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+
+      <div class="card p-6 text-center sm:p-8">
+        <div data-review-ready>
+          <p class="text-5xl" aria-hidden="true">🧠</p>
+          <button type="button" class="btn btn-success btn-lg mt-4" data-review-start disabled>
+            <span data-review-start-label>…</span>
+          </button>
+        </div>
+        <div data-review-empty hidden>
+          <p class="text-5xl" aria-hidden="true">🎉</p>
+          <p class="mt-3 text-lead font-black text-leaf-700"><T k="review.empty" /></p>
+          <p class="mx-auto mt-2 max-w-lg text-ink-600"><T k="review.emptyNew" /></p>
+          <Button href="/vocabulary" class="mt-5"><T k="common.startLearning" /> →</Button>
+        </div>
+      </div>
+
+      <section aria-labelledby="boxes-title">
+        <h2 id="boxes-title" class="text-h3 font-black"><T k="review.boxesTitle" /></h2>
+        <p class="mt-1 text-ink-500"><T k="review.boxesHint" /></p>
+        <ol class="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-6">
+          {
+            SRS_INTERVALS.map((d, i) => (
+              <li class="rounded-2xl border-2 border-ink-100 bg-white p-3 text-center shadow-soft">
+                <p class="text-xs font-black uppercase tracking-wider text-ink-400">
+                  <T k="review.box" vars={{ n: i + 1 }} />
+                </p>
+                <p class="mt-1 text-3xl" aria-hidden="true">
+                  {['📦', '📦', '🎁', '🎁', '💎', '👑'][i]}
+                </p>
+                <p class="text-2xl font-black text-ink-900" data-srs-box={i + 1}>
+                  0
+                </p>
+                <p class="text-xs font-bold text-brand-600">⏱ <T k="review.every" vars={{ d }} /></p>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section class="rounded-card bg-sun-50 p-6" aria-labelledby="how-title">
+        <h2 id="how-title" class="text-h3 font-black"><T k="review.howTitle" /></h2>
+        <ul class="mt-3 space-y-2 text-ink-700">
+          <li>⭐ <T k="review.how1" /></li>
+          <li>🎯 <T k="review.how2" /></li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- Session -->
+    <section data-review-screen="play" hidden class="mx-auto max-w-2xl">
+      <div class="card p-5 sm:p-8">
+        <div class="flex items-center justify-between gap-3 text-sm font-extrabold text-ink-500">
+          <span data-rv-counter></span>
+          <span class="badge bg-leaf-100 text-sm text-leaf-700" data-rv-left></span>
+        </div>
+        <div class="mt-3 h-2.5 overflow-hidden rounded-full bg-ink-100">
+          <div data-rv-bar class="h-full rounded-full bg-leaf-500 transition-[width] duration-500" style="width:0%"></div>
+        </div>
+        <div class="mt-6 text-center" data-rv-prompt></div>
+        <div class="mt-6 grid gap-3 sm:grid-cols-2" role="group" aria-label="Answers" data-rv-options></div>
+        <div class="mt-6" aria-live="polite">
+          <div data-rv-feedback hidden class="flex flex-col items-start justify-between gap-3 rounded-2xl p-4 sm:flex-row sm:items-center">
+            <div data-rv-feedback-text></div>
+            <button type="button" class="btn btn-primary shrink-0" data-rv-next></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section data-review-screen="result" hidden class="mx-auto max-w-2xl">
+      <div class="card p-6 text-center sm:p-10">
+        <p class="text-6xl" aria-hidden="true">🌟</p>
+        <h2 class="mt-3 text-h2 font-black" tabindex="-1" data-rv-result-title><T k="review.doneTitle" /></h2>
+        <p class="mt-2 text-lead font-bold text-ink-700" data-rv-result-text></p>
+        <div class="mt-3 flex justify-center gap-2 text-4xl" aria-hidden="true" data-rv-result-stars></div>
+        <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+          <button type="button" class="btn btn-success btn-lg" data-rv-more hidden></button>
+          <button type="button" class="btn btn-secondary btn-lg" data-rv-overview>← <T k="review.title" /></button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { initReview } from '../scripts/review';
+    initReview();
+  </script>
+</MainLayout>

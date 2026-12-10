@@ -9,6 +9,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - Warm, natural pronunciation: about 2,100 pre-recorded MP3s (every word, example sentence and grammar sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
+- **Smart review (spaced repetition)** (`/review`): Leitner boxes with intervals of 1, 3, 7, 14, 30 and 60 days. Learned words and quiz mistakes are scheduled automatically. Each session has up to 15 auto-graded questions, and the question type gets harder as a word moves up the boxes (picture → meaning → listening). A wrong answer sends the word back to box 1 and repeats it later in the same session. The number of due words shows as a badge on “Góc học tập” and on a dashboard card
 - **Voice settings** (🔊 in the header): choose between 3 natural AI voices (Heart, the warm default female voice; Bella, a bright female voice; Michael, a calm male voice) or the device’s own voice, plus a reading speed (slow, normal, fast). Saved per device and applied to every listen button
 - **Alphabet** (`/alphabet`): 26 letters with letter-name IPA, a recorded letter name, an example word with picture and audio, and a 10-round game (listen and pick the letter, match small to capital, pick the first letter of a word)
 - **IPA sounds** (`/ipa`): 45 American-English sounds grouped into short vowels, long vowels, diphthongs, r-vowels and consonants. Each card has an example word with the letters that make the sound highlighted, audio, and a Vietnamese pronunciation tip. A “read the IPA, pick the word” game draws on all 1000 words
@@ -99,6 +100,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── learning.astro          # /learning   (dashboard)
     │   ├── vocabulary/index.astro  # /vocabulary
     │   ├── vocabulary/[slug].astro # /vocabulary/<category>  (flashcards)
+    │   ├── review.astro            # /review  (spaced repetition)
     │   ├── alphabet.astro          # /alphabet
     │   ├── ipa.astro               # /ipa
     │   ├── grammar/index.astro     # /grammar
@@ -123,6 +125,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── quiz.ts           # quiz engine + UI
     │   ├── grammar-practice.ts # grammar exercises (choose / order / picture / speak)
     │   ├── pick-game.ts      # small reusable 4-option game (alphabet + IPA pages)
+    │   ├── review.ts         # spaced-repetition session (/review)
     │   ├── dashboard.ts      # /learning
     │   └── toast.ts
     ├── styles/global.css     # design tokens (@theme) + component classes
@@ -141,6 +144,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 - **Pronunciation audio.** Each speaker button carries `data-audio` (the MP3) and `data-speak` (the text). `say()` in `src/scripts/speech.ts` plays the recording. If the file is missing or can't play, it falls back to `speechSynthesis` with an en-US voice, and shows a message if neither works.
 - **Speaking practice.** `speaking.ts` uses the browser's `SpeechRecognition` (en-US, up to 5 alternatives), and `pronunciation.ts` grades the result. Grading normalises numbers (“4” → four, “6:00” → six o'clock), contractions and singular/plural, and accepts common recogniser homophones (two/to, eight/ate, red/read…). Single words are graded by exact match, otherwise by Levenshtein similarity (≥ 60% counts as “almost”). Sentences are aligned word by word with the longest-common-subsequence method (≥ 90% is perfect, ≥ 60% is almost). Only correct attempts count toward the streak and the dashboard's “spoken right” figure.
   - **Privacy:** the site never records or stores audio. On-device recognition (`processLocally`) is used when the browser reports it as available. Otherwise Chrome and Safari may send the audio to Google's or Apple's recognition service, so the panel stays locked until a parent accepts a one-time notice (`ek:mic-consent` in LocalStorage). `public/_headers` allows the microphone only for this site (`microphone=(self)`).
+- **Spaced repetition.** `ProgressState.srs` maps each word id to `{ box, due, reps, lapses }`. `progress.ts` exposes `getDueIds`, `getSrsStats`, `srsAnswer` (right → next box, wrong → box 1 due tomorrow) and `srsLapse` (a quiz mistake makes the word due today). Words learned before this feature are added on first use, due today. Everything stays in LocalStorage, and no files are added per learner.
 - **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to an API route in a Worker script (`main` in `wrangler.toml`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
 
 ## 5. How to add vocabulary
