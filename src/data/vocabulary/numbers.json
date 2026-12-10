@@ -1,0 +1,142 @@
+[
+  {
+    "id": "one-001",
+    "english": "One",
+    "vietnamese": "Số một",
+    "phonetic": "/wʌn/",
+    "example": "I have one nose.",
+    "exampleTranslation": "Tôi có một cái mũi.",
+    "image": "/images/vocabulary/numbers/one.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 1
+    }
+  },
+  {
+    "id": "two-002",
+    "english": "Two",
+    "vietnamese": "Số hai",
+    "phonetic": "/tuː/",
+    "example": "I have two eyes.",
+    "exampleTranslation": "Tôi có hai con mắt.",
+    "image": "/images/vocabulary/numbers/two.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 2
+    }
+  },
+  {
+    "id": "three-003",
+    "english": "Three",
+    "vietnamese": "Số ba",
+    "phonetic": "/θriː/",
+    "example": "There are three cats.",
+    "exampleTranslation": "Có ba con mèo.",
+    "image": "/images/vocabulary/numbers/three.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 3
+    }
+  },
+  {
+    "id": "four-004",
+    "english": "Four",
+    "vietnamese": "Số bốn",
+    "phonetic": "/fɔːr/",
+    "example": "A dog has four legs.",
+    "exampleTranslation": "Con chó có bốn chân.",
+    "image": "/images/vocabulary/numbers/four.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 4
+    }
+  },
+  {
+    "id": "five-005",
+    "english": "Five",
+    "vietnamese": "Số năm",
+    "phonetic": "/faɪv/",
+    "example": "I am five years old.",
+    "exampleTranslation": "Tôi lên năm tuổi.",
+    "image": "/images/vocabulary/numbers/five.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 5
+    }
+  },
+  {
+    "id": "six-006",
+    "english": "Six",
+    "vietnamese": "Số sáu",
+    "phonetic": "/sɪks/",
+    "example": "I see six birds.",
+    "exampleTranslation": "Tôi thấy sáu con chim.",
+    "image": "/images/vocabulary/numbers/six.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 6
+    }
+  },
+  {
+    "id": "seven-007",
+    "english": "Seven",
+    "vietnamese": "Số bảy",
+    "phonetic": "/ˈsevn/",
+    "example": "There are seven days in a week.",
+    "exampleTranslation": "Một tuần có bảy ngày.",
+    "image": "/images/vocabulary/numbers/seven.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 7
+    }
+  },
+  {
+    "id": "eight-008",
+    "english": "Eight",
+    "vietnamese": "Số tám",
+    "phonetic": "/eɪt/",
+    "example": "A spider has eight legs.",
+    "exampleTranslation": "Con nhện có tám chân.",
+    "image": "/images/vocabulary/numbers/eight.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 8
+    }
+  },
+  {
+    "id": "nine-009",
+    "english": "Nine",
+    "vietnamese": "Số chín",
+    "phonetic": "/naɪn/",
+    "example": "I have nine pencils.",
+    "exampleTranslation": "Tôi có chín cây bút chì.",
+    "image": "/images/vocabulary/numbers/nine.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 9
+    }
+  },
+  {
+    "id": "ten-010",
+    "english": "Ten",
+    "vietnamese": "Số mười",
+    "phonetic": "/ten/",
+    "example": "I have ten fingers.",
+    "exampleTranslation": "Tôi có mười ngón tay.",
+    "image": "/images/vocabulary/numbers/ten.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 10
+    }
+  }
+]

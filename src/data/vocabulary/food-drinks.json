@@ -1,0 +1,170 @@
+[
+  {
+    "id": "rice-001",
+    "english": "Rice",
+    "vietnamese": "Cơm",
+    "phonetic": "/raɪs/",
+    "example": "We eat rice for dinner.",
+    "exampleTranslation": "Chúng tôi ăn cơm vào bữa tối.",
+    "image": "/images/vocabulary/food-drinks/rice.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍚"
+    }
+  },
+  {
+    "id": "bread-002",
+    "english": "Bread",
+    "vietnamese": "Bánh mì",
+    "phonetic": "/bred/",
+    "example": "I eat bread for breakfast.",
+    "exampleTranslation": "Tôi ăn bánh mì vào bữa sáng.",
+    "image": "/images/vocabulary/food-drinks/bread.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍞"
+    }
+  },
+  {
+    "id": "milk-003",
+    "english": "Milk",
+    "vietnamese": "Sữa",
+    "phonetic": "/mɪlk/",
+    "example": "I drink milk every morning.",
+    "exampleTranslation": "Tôi uống sữa mỗi sáng.",
+    "image": "/images/vocabulary/food-drinks/milk.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥛"
+    }
+  },
+  {
+    "id": "water-004",
+    "english": "Water",
+    "vietnamese": "Nước",
+    "phonetic": "/ˈwɔːtɚ/",
+    "example": "Please give me some water.",
+    "exampleTranslation": "Làm ơn cho tôi một ít nước.",
+    "image": "/images/vocabulary/food-drinks/water.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "💧"
+    }
+  },
+  {
+    "id": "egg-005",
+    "english": "Egg",
+    "vietnamese": "Quả trứng",
+    "phonetic": "/eɡ/",
+    "example": "The hen lays an egg.",
+    "exampleTranslation": "Con gà mái đẻ một quả trứng.",
+    "image": "/images/vocabulary/food-drinks/egg.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥚"
+    }
+  },
+  {
+    "id": "noodles-006",
+    "english": "Noodles",
+    "vietnamese": "Mì sợi",
+    "phonetic": "/ˈnuːdlz/",
+    "example": "My mom cooks noodles.",
+    "exampleTranslation": "Mẹ tôi nấu mì.",
+    "image": "/images/vocabulary/food-drinks/noodles.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍜"
+    }
+  },
+  {
+    "id": "cake-007",
+    "english": "Cake",
+    "vietnamese": "Bánh ngọt",
+    "phonetic": "/keɪk/",
+    "example": "We have a cake for my birthday.",
+    "exampleTranslation": "Chúng tôi có một chiếc bánh cho sinh nhật của tôi.",
+    "image": "/images/vocabulary/food-drinks/cake.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍰"
+    }
+  },
+  {
+    "id": "juice-008",
+    "english": "Juice",
+    "vietnamese": "Nước ép",
+    "phonetic": "/dʒuːs/",
+    "example": "Orange juice is yummy.",
+    "exampleTranslation": "Nước cam ép rất ngon.",
+    "image": "/images/vocabulary/food-drinks/juice.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🧃"
+    }
+  },
+  {
+    "id": "chicken-009",
+    "english": "Chicken",
+    "vietnamese": "Thịt gà",
+    "phonetic": "/ˈtʃɪkɪn/",
+    "example": "Grandma cooks chicken.",
+    "exampleTranslation": "Bà nấu thịt gà.",
+    "image": "/images/vocabulary/food-drinks/chicken.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍗"
+    }
+  },
+  {
+    "id": "ice-cream-010",
+    "english": "Ice cream",
+    "vietnamese": "Kem",
+    "phonetic": "/ˈaɪs kriːm/",
+    "example": "I like chocolate ice cream.",
+    "exampleTranslation": "Tôi thích kem sô-cô-la.",
+    "image": "/images/vocabulary/food-drinks/ice-cream.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍦"
+    }
+  },
+  {
+    "id": "candy-011",
+    "english": "Candy",
+    "vietnamese": "Kẹo",
+    "phonetic": "/ˈkændi/",
+    "example": "Don't eat too much candy.",
+    "exampleTranslation": "Đừng ăn quá nhiều kẹo.",
+    "image": "/images/vocabulary/food-drinks/candy.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍬"
+    }
+  },
+  {
+    "id": "soup-012",
+    "english": "Soup",
+    "vietnamese": "Món súp",
+    "phonetic": "/suːp/",
+    "example": "The soup is hot.",
+    "exampleTranslation": "Món súp nóng.",
+    "image": "/images/vocabulary/food-drinks/soup.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍲"
+    }
+  }
+]

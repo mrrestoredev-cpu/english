@@ -1,0 +1,156 @@
+[
+  {
+    "id": "head-001",
+    "english": "Head",
+    "vietnamese": "Cái đầu",
+    "phonetic": "/hed/",
+    "example": "I nod my head.",
+    "exampleTranslation": "Tôi gật đầu.",
+    "image": "/images/vocabulary/body-parts/head.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🙂"
+    }
+  },
+  {
+    "id": "eye-002",
+    "english": "Eye",
+    "vietnamese": "Mắt",
+    "phonetic": "/aɪ/",
+    "example": "Close your eyes.",
+    "exampleTranslation": "Hãy nhắm mắt lại.",
+    "image": "/images/vocabulary/body-parts/eye.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👀"
+    }
+  },
+  {
+    "id": "ear-003",
+    "english": "Ear",
+    "vietnamese": "Tai",
+    "phonetic": "/ɪr/",
+    "example": "I hear with my ears.",
+    "exampleTranslation": "Tôi nghe bằng tai.",
+    "image": "/images/vocabulary/body-parts/ear.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👂"
+    }
+  },
+  {
+    "id": "nose-004",
+    "english": "Nose",
+    "vietnamese": "Mũi",
+    "phonetic": "/noʊz/",
+    "example": "I smell with my nose.",
+    "exampleTranslation": "Tôi ngửi bằng mũi.",
+    "image": "/images/vocabulary/body-parts/nose.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👃"
+    }
+  },
+  {
+    "id": "mouth-005",
+    "english": "Mouth",
+    "vietnamese": "Miệng",
+    "phonetic": "/maʊθ/",
+    "example": "Open your mouth, please.",
+    "exampleTranslation": "Hãy há miệng ra nào.",
+    "image": "/images/vocabulary/body-parts/mouth.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👄"
+    }
+  },
+  {
+    "id": "hand-006",
+    "english": "Hand",
+    "vietnamese": "Bàn tay",
+    "phonetic": "/hænd/",
+    "example": "Wash your hands.",
+    "exampleTranslation": "Hãy rửa tay.",
+    "image": "/images/vocabulary/body-parts/hand.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "✋"
+    }
+  },
+  {
+    "id": "foot-007",
+    "english": "Foot",
+    "vietnamese": "Bàn chân",
+    "phonetic": "/fʊt/",
+    "example": "My foot is in the shoe.",
+    "exampleTranslation": "Bàn chân của tôi ở trong giày.",
+    "image": "/images/vocabulary/body-parts/foot.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🦶"
+    }
+  },
+  {
+    "id": "leg-008",
+    "english": "Leg",
+    "vietnamese": "Cái chân",
+    "phonetic": "/leɡ/",
+    "example": "I stand on one leg.",
+    "exampleTranslation": "Tôi đứng bằng một chân.",
+    "image": "/images/vocabulary/body-parts/leg.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🦵"
+    }
+  },
+  {
+    "id": "arm-009",
+    "english": "Arm",
+    "vietnamese": "Cánh tay",
+    "phonetic": "/ɑːrm/",
+    "example": "Raise your arm.",
+    "exampleTranslation": "Hãy giơ cánh tay lên.",
+    "image": "/images/vocabulary/body-parts/arm.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "💪"
+    }
+  },
+  {
+    "id": "tooth-010",
+    "english": "Tooth",
+    "vietnamese": "Răng",
+    "phonetic": "/tuːθ/",
+    "example": "I have a loose tooth.",
+    "exampleTranslation": "Tôi có một chiếc răng bị lung lay.",
+    "image": "/images/vocabulary/body-parts/tooth.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🦷"
+    }
+  },
+  {
+    "id": "hair-011",
+    "english": "Hair",
+    "vietnamese": "Tóc",
+    "phonetic": "/her/",
+    "example": "Her hair is long.",
+    "exampleTranslation": "Tóc của cô ấy dài.",
+    "image": "/images/vocabulary/body-parts/hair.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "💇"
+    }
+  }
+]

@@ -1,0 +1,244 @@
+# English Kids 🦉
+
+**Learn English the Fun Way! · Học tiếng Anh mỗi ngày theo cách vui nhộn.**
+
+A free, ad-free English vocabulary website for Vietnamese children aged 6–12, with picture flashcards, pronunciation, quizzes and progress tracking. Built with Astro, TypeScript and Tailwind CSS as a fully static site for Cloudflare Pages.
+
+- 113 words across 10 topics, each with a Vietnamese translation, IPA, a picture, and an example sentence with its translation
+- Flashcards: flip, previous/next, swipe, keyboard shortcuts, "mark as learned"
+- Pronunciation through the Web Speech API (en-US voice), with a fallback message where it isn't supported
+- Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
+- A learning dashboard (words learned, lessons done, streak, last 7 days, recent activity, quiz history)
+- Vietnamese/English interface (Vietnamese by default)
+- No accounts, tracking, ads or chat. Progress stays in the browser (LocalStorage)
+
+---
+
+## 1. Prerequisites
+
+| Tool | Version |
+| --- | --- |
+| Node.js | **22.23.4+** (Astro 7 needs it; **24 LTS** is recommended, see `.nvmrc`) |
+| npm | 9.6.5+ (comes with Node) |
+| Git | any recent version |
+
+### macOS install
+
+```bash
+# 1. Homebrew (skip if installed)
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# 2. nvm + Node 24
+brew install nvm
+mkdir -p ~/.nvm
+echo 'export NVM_DIR="$HOME/.nvm"; . "$(brew --prefix nvm)/nvm.sh"' >> ~/.zshrc
+source ~/.zshrc
+nvm install 24
+nvm use        # reads .nvmrc in the project folder
+node -v        # v24.x
+```
+
+> If `node -v` still shows an old version, run `nvm alias default 24` and open a new terminal.
+
+## 2. Installation
+
+```bash
+git clone <your-repo-url> english-kids
+cd english-kids
+nvm use
+npm install
+```
+
+## 3. Local development
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Dev server with hot reload at http://localhost:4321 |
+| `npm run build` | Production build into `dist/` |
+| `npm run preview` | Serve the built `dist/` locally |
+| `npm run check` | TypeScript and Astro diagnostics (`astro check`) |
+| `npm run validate` | Validate vocabulary data (fields, duplicates, images, minimum counts) |
+| `npm run images` | Regenerate the SVG illustrations, the OG image and the touch icon from the data |
+
+Before you push, run `npm run validate && npm run check && npm run build`.
+
+## 4. Project architecture
+
+```
+.
+├── astro.config.mjs          # static output, Tailwind (Vite plugin), sitemap
+├── wrangler.toml             # Cloudflare Pages config (pages_build_output_dir = dist)
+├── .nvmrc                    # Node 24
+├── public/
+│   ├── _headers              # security headers + caching for Cloudflare Pages
+│   ├── robots.txt
+│   ├── favicon.svg
+│   └── images/
+│       ├── logo.svg, og-image.png, apple-touch-icon.png
+│       ├── illustrations/    # hero.svg + category-<slug>.svg
+│       └── vocabulary/<category>/<word>.svg   # 113 generated illustrations
+├── scripts/
+│   ├── generate-vocab-images.mjs   # builds the SVG/PNG assets from the data
+│   └── validate-data.mjs           # data integrity checks
+└── src/
+    ├── components/           # Header, Footer, Button, Card, CategoryCard, VocabularyCard,
+    │                         # ProgressBar, QuizQuestion, LanguageSwitcher, T (bilingual text)
+    ├── layouts/MainLayout.astro    # <head>, SEO/OG meta, header/footer, toast region
+    ├── pages/
+    │   ├── index.astro             # /
+    │   ├── learning.astro          # /learning   (dashboard)
+    │   ├── vocabulary/index.astro  # /vocabulary
+    │   ├── vocabulary/[slug].astro # /vocabulary/<category>  (flashcards)
+    │   ├── quiz.astro              # /quiz  (?category=<slug> preselects a topic)
+    │   ├── parents.astro           # /parents
+    │   └── 404.astro
+    ├── data/
+    │   ├── categories.json + categories.ts
+    │   └── vocabulary/<category>.json + vocabulary.ts
+    ├── i18n/ui.ts            # every interface string in vi + en
+    ├── scripts/              # browser code (vanilla TS, bundled by Vite)
+    │   ├── global.ts         # language switch, mobile menu, speak buttons, progress hydration
+    │   ├── i18n.ts           # getLang / setLang / bilingual HTML helpers
+    │   ├── progress.ts       # LocalStorage store (sanitizes stored data)
+    │   ├── speech.ts         # Web Speech API wrapper
+    │   ├── flashcards.ts     # lesson page
+    │   ├── quiz.ts           # quiz engine + UI
+    │   ├── dashboard.ts      # /learning
+    │   └── toast.ts
+    ├── styles/global.css     # design tokens (@theme) + component classes
+    └── types/index.ts        # shared TypeScript types
+```
+
+### Key decisions
+
+- **Static first.** Every page is pre-rendered HTML, and each page only gets the JavaScript it needs. No server, database or adapter is involved.
+- **Bilingual without a flash.** Every interface string is rendered in both languages (`<T k="..."/>`) and CSS hides the inactive one, based on `html[data-lang]`. A small inline script in `<head>` applies the saved language before the first paint. Text created at runtime uses `bi()`, which produces the same two-span markup, so switching language never needs a re-render. English learning content is never translated away.
+- **Design system.** `src/styles/global.css` defines the tokens: colours (`brand` blue, `leaf` green, `sun` yellow, `tangerine` orange, `ink` neutrals), a fluid type scale (`text-display`, `text-h1`…), radii and shadows. It also defines the reusable classes `.btn-*`, `.card`, `.section`, `.eyebrow` and so on. Nunito (variable) is self-hosted through `@fontsource-variable/nunito` and includes the Vietnamese subset, so the site makes no requests to Google Fonts.
+- **Progress storage.** `src/scripts/progress.ts` is the only module that touches LocalStorage (key `ek:progress:v1`). Every read goes through `sanitize()`, which drops invalid entries, de-duplicates and clamps numbers. If storage is unavailable, progress is kept in memory. Other tabs stay in sync through the `storage` event.
+  - A **lesson** counts as completed when every word in its category is marked as learned.
+  - The **streak** is the number of consecutive days with any activity (viewing cards, learning words or finishing a quiz). It ends today, or yesterday if you haven't studied yet today.
+- **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to a Pages Function (`functions/api/progress.ts`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
+
+## 5. How to add vocabulary
+
+1. Open `src/data/vocabulary/<category>.json` and add an item:
+
+   ```json
+   {
+     "id": "zebra-013",
+     "english": "Zebra",
+     "vietnamese": "Con ngựa vằn",
+     "phonetic": "/ˈziːbrə/",
+     "example": "The zebra has black and white stripes.",
+     "exampleTranslation": "Con ngựa vằn có sọc đen và trắng.",
+     "image": "/images/vocabulary/animals/zebra.svg",
+     "category": "animals",
+     "art": { "type": "emoji", "value": "🦓" }
+   }
+   ```
+
+   - `id` must be unique and must **never change** once published, because learners' progress is stored by id. The convention is `<word-slug>-<3-digit number>`.
+   - `art` controls the generated picture: `emoji` (any emoji), `swatch` (a hex colour, for colour words) or `number` (draws the numeral plus that many dots). If you'd rather use your own artwork, leave `art` out and put a licensed SVG/PNG at the `image` path. The generator never overwrites an existing file for an item without `art`; it only draws a placeholder (the category icon) when the file is missing.
+2. Run `npm run images` to create the illustration.
+3. Run `npm run validate`, which reports duplicates, missing fields and missing images.
+4. The word now shows up in the lesson, the quiz and the dashboard automatically.
+
+## 6. How to add a category
+
+1. Add an entry to `src/data/categories.json`:
+
+   ```json
+   { "slug": "transport", "order": 11, "icon": "🚌", "accent": "#0891B2", "tint": "#CFFAFE", "level": "elementary",
+     "name": { "en": "Transport", "vi": "Phương tiện giao thông" },
+     "description": { "en": "Cars, buses, trains and planes.", "vi": "Ô tô, xe buýt, tàu hỏa và máy bay." } }
+   ```
+
+2. Add the slug to the `CategorySlug` union in `src/types/index.ts`.
+3. Create `src/data/vocabulary/transport.json` with at least 10 words.
+4. Import it and register it in `vocabularyByCategory` in `src/data/vocabulary.ts`.
+5. Run `npm run images && npm run validate && npm run check`.
+
+The new page `/vocabulary/transport` is generated automatically, and the category appears in the homepage, vocabulary page, dashboard and quiz.
+
+## 7. Deploy to Cloudflare Pages
+
+The site is fully static, so no adapter is needed.
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | Astro |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
+| Environment variable | `NODE_VERSION` = `24` (Cloudflare also reads `.nvmrc`) |
+| Optional env variable | `SITE_URL` = `https://your-domain.com` (used for canonical, OG and sitemap URLs) |
+
+### Option A: Git integration (recommended)
+
+1. Push the project to GitHub:
+
+   ```bash
+   git init
+   git add .
+   git commit -m "English Kids MVP"
+   git branch -M main
+   git remote add origin git@github.com:<you>/english-kids.git
+   git push -u origin main
+   ```
+
+2. In the Cloudflare dashboard, go to **Workers & Pages → Create → Pages → Connect to Git** and pick the repository.
+3. Enter the settings from the table above and click **Save and Deploy**.
+4. Every push to `main` deploys to production, and every other branch or pull request gets its own preview URL.
+
+### Option B: Wrangler CLI (direct upload)
+
+```bash
+npm run build
+npx wrangler login
+npx wrangler pages project create english-kids --production-branch main   # first time only
+npx wrangler pages deploy dist --project-name english-kids
+```
+
+### Custom domain
+
+1. Open **Workers & Pages → english-kids → Custom domains → Set up a custom domain**.
+2. Enter `englishkids.example.com` (or the apex domain).
+   - If the domain's DNS is on Cloudflare, the record is created automatically.
+   - Otherwise, add a `CNAME` that points `englishkids` to `english-kids.pages.dev` at your DNS provider.
+3. SSL is issued automatically, usually within a few minutes.
+4. Set the `SITE_URL` env var to the new domain, update the `Sitemap:` line in `public/robots.txt`, and redeploy.
+
+`public/_headers` sets a strict Content-Security-Policy, `X-Frame-Options` and a `Permissions-Policy`, plus long-lived caching for hashed assets.
+
+## 8. Testing checklist
+
+These checks were run against the MVP:
+
+- `npm run build`: all 16 pages build with no errors
+- `npm run check`: 0 errors, 0 warnings
+- `npm run validate`: 113 words, 10 categories, every image present
+- Link check: all internal `href` and `src` references in `dist/` resolve
+- In the browser: flashcard flip, next/previous, keyboard shortcuts, mark learned, lesson completion, the speech call, language switch and its persistence, a full quiz round (all 4 question types, scoring, results, retry, saved history), dashboard stats, corrupted LocalStorage recovery, the mobile menu, and a 375 px layout with no horizontal scroll
+
+## 9. Known limitations
+
+- **Illustrations are emoji-based SVGs.** They need no network, but each operating system draws emoji in its own style, and very old systems may lack some newer emoji (🪥 🪑). You can swap in hand-drawn art later through the `image` field.
+- **Voice quality depends on the device.** Speech uses the browser's installed voices. Some Linux and Firefox setups have no en-US voice (a default voice or a message is used instead), and some in-app browsers block speech altogether.
+- **Progress is per browser and per device.** It isn't synced and is lost if site data is cleared. The dashboard has a reset button.
+- **The quiz always has 10 questions,** drawn randomly from the chosen topic, and there is no spaced repetition yet.
+- **No audio recordings or speech recognition,** so children's pronunciation isn't assessed.
+
+## 10. Suggested next steps
+
+1. **Optional parent accounts.** Cloudflare D1 plus Pages Functions for cross-device sync and several child profiles per parent, with no child PII.
+2. **Spaced repetition.** Schedule reviews from quiz mistakes, with a "words to review today" list.
+3. **Native-speaker audio** stored in R2 as MP3s, with Web Speech kept as a fallback.
+4. **Hand-drawn illustration set** in one consistent style to replace the emoji.
+5. **More content.** Phrases and sentences, phonics, and topics such as clothes, weather, transport and feelings.
+6. **More games.** Matching pairs, spelling with letter tiles, listen-and-type.
+7. **PWA and offline mode** with a service worker, so the app can be installed on tablets.
+8. **Automated tests.** Vitest for `progress.ts` and `quiz.ts` (both are written to be testable), and Playwright for end-to-end flows.
+9. **Privacy-friendly analytics,** for example Cloudflare Web Analytics, only after a parent-facing privacy notice is in place.
+
+---
+
+© English Kids. A non-profit educational project. No ads and no tracking.

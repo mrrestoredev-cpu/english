@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sun-001",
+    "english": "Sun",
+    "vietnamese": "Mặt trời",
+    "phonetic": "/sʌn/",
+    "example": "The sun is hot.",
+    "exampleTranslation": "Mặt trời nóng.",
+    "image": "/images/vocabulary/nature/sun.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "☀️"
+    }
+  },
+  {
+    "id": "moon-002",
+    "english": "Moon",
+    "vietnamese": "Mặt trăng",
+    "phonetic": "/muːn/",
+    "example": "The moon is bright tonight.",
+    "exampleTranslation": "Tối nay mặt trăng rất sáng.",
+    "image": "/images/vocabulary/nature/moon.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌙"
+    }
+  },
+  {
+    "id": "star-003",
+    "english": "Star",
+    "vietnamese": "Ngôi sao",
+    "phonetic": "/stɑːr/",
+    "example": "I see a star in the sky.",
+    "exampleTranslation": "Tôi thấy một ngôi sao trên bầu trời.",
+    "image": "/images/vocabulary/nature/star.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "⭐"
+    }
+  },
+  {
+    "id": "tree-004",
+    "english": "Tree",
+    "vietnamese": "Cái cây",
+    "phonetic": "/triː/",
+    "example": "The tree is tall.",
+    "exampleTranslation": "Cái cây rất cao.",
+    "image": "/images/vocabulary/nature/tree.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌳"
+    }
+  },
+  {
+    "id": "flower-005",
+    "english": "Flower",
+    "vietnamese": "Bông hoa",
+    "phonetic": "/ˈflaʊɚ/",
+    "example": "This flower smells nice.",
+    "exampleTranslation": "Bông hoa này rất thơm.",
+    "image": "/images/vocabulary/nature/flower.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌸"
+    }
+  },
+  {
+    "id": "rain-006",
+    "english": "Rain",
+    "vietnamese": "Mưa",
+    "phonetic": "/reɪn/",
+    "example": "I like to play in the rain.",
+    "exampleTranslation": "Tôi thích chơi dưới mưa.",
+    "image": "/images/vocabulary/nature/rain.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌧️"
+    }
+  },
+  {
+    "id": "cloud-007",
+    "english": "Cloud",
+    "vietnamese": "Đám mây",
+    "phonetic": "/klaʊd/",
+    "example": "The cloud is white.",
+    "exampleTranslation": "Đám mây màu trắng.",
+    "image": "/images/vocabulary/nature/cloud.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "☁️"
+    }
+  },
+  {
+    "id": "river-008",
+    "english": "River",
+    "vietnamese": "Dòng sông",
+    "phonetic": "/ˈrɪvɚ/",
+    "example": "The river is long.",
+    "exampleTranslation": "Dòng sông rất dài.",
+    "image": "/images/vocabulary/nature/river.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🏞️"
+    }
+  },
+  {
+    "id": "mountain-009",
+    "english": "Mountain",
+    "vietnamese": "Ngọn núi",
+    "phonetic": "/ˈmaʊntn/",
+    "example": "The mountain is very high.",
+    "exampleTranslation": "Ngọn núi rất cao.",
+    "image": "/images/vocabulary/nature/mountain.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "⛰️"
+    }
+  },
+  {
+    "id": "sea-010",
+    "english": "Sea",
+    "vietnamese": "Biển",
+    "phonetic": "/siː/",
+    "example": "We swim in the sea.",
+    "exampleTranslation": "Chúng tôi bơi ở biển.",
+    "image": "/images/vocabulary/nature/sea.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌊"
+    }
+  },
+  {
+    "id": "rainbow-011",
+    "english": "Rainbow",
+    "vietnamese": "Cầu vồng",
+    "phonetic": "/ˈreɪnboʊ/",
+    "example": "Look at the rainbow!",
+    "exampleTranslation": "Nhìn cầu vồng kìa!",
+    "image": "/images/vocabulary/nature/rainbow.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌈"
+    }
+  },
+  {
+    "id": "leaf-012",
+    "english": "Leaf",
+    "vietnamese": "Chiếc lá",
+    "phonetic": "/liːf/",
+    "example": "The leaf falls from the tree.",
+    "exampleTranslation": "Chiếc lá rơi từ trên cây xuống.",
+    "image": "/images/vocabulary/nature/leaf.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🍃"
+    }
+  }
+]

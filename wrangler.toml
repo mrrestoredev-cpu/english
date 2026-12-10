@@ -1,0 +1,15 @@
+# Cloudflare Pages configuration (static site).
+# Used by `npx wrangler pages deploy` and by Pages when the project is linked to Git.
+name = "english-kids"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "./dist"
+
+# Future (not used by the MVP):
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "english-kids"
+# database_id = "<your-d1-id>"
+#
+# [[r2_buckets]]
+# binding = "MEDIA"
+# bucket_name = "english-kids-media"

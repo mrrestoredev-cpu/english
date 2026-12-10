@@ -1,0 +1,170 @@
+[
+  {
+    "id": "apple-001",
+    "english": "Apple",
+    "vietnamese": "Quả táo",
+    "phonetic": "/ˈæpl/",
+    "example": "I eat an apple every day.",
+    "exampleTranslation": "Tôi ăn một quả táo mỗi ngày.",
+    "image": "/images/vocabulary/fruits/apple.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍎"
+    }
+  },
+  {
+    "id": "banana-002",
+    "english": "Banana",
+    "vietnamese": "Quả chuối",
+    "phonetic": "/bəˈnænə/",
+    "example": "Monkeys love bananas.",
+    "exampleTranslation": "Những con khỉ rất thích chuối.",
+    "image": "/images/vocabulary/fruits/banana.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍌"
+    }
+  },
+  {
+    "id": "mango-003",
+    "english": "Mango",
+    "vietnamese": "Quả xoài",
+    "phonetic": "/ˈmæŋɡoʊ/",
+    "example": "This mango is sweet.",
+    "exampleTranslation": "Quả xoài này ngọt.",
+    "image": "/images/vocabulary/fruits/mango.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🥭"
+    }
+  },
+  {
+    "id": "grapes-004",
+    "english": "Grapes",
+    "vietnamese": "Quả nho",
+    "phonetic": "/ɡreɪps/",
+    "example": "I like green grapes.",
+    "exampleTranslation": "Tôi thích nho xanh.",
+    "image": "/images/vocabulary/fruits/grapes.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍇"
+    }
+  },
+  {
+    "id": "watermelon-005",
+    "english": "Watermelon",
+    "vietnamese": "Quả dưa hấu",
+    "phonetic": "/ˈwɔːtɚmelən/",
+    "example": "Watermelon is juicy.",
+    "exampleTranslation": "Dưa hấu rất mọng nước.",
+    "image": "/images/vocabulary/fruits/watermelon.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍉"
+    }
+  },
+  {
+    "id": "strawberry-006",
+    "english": "Strawberry",
+    "vietnamese": "Quả dâu tây",
+    "phonetic": "/ˈstrɔːberi/",
+    "example": "The strawberry is red.",
+    "exampleTranslation": "Quả dâu tây màu đỏ.",
+    "image": "/images/vocabulary/fruits/strawberry.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍓"
+    }
+  },
+  {
+    "id": "pineapple-007",
+    "english": "Pineapple",
+    "vietnamese": "Quả dứa",
+    "phonetic": "/ˈpaɪnæpl/",
+    "example": "A pineapple is yellow inside.",
+    "exampleTranslation": "Bên trong quả dứa màu vàng.",
+    "image": "/images/vocabulary/fruits/pineapple.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍍"
+    }
+  },
+  {
+    "id": "lemon-008",
+    "english": "Lemon",
+    "vietnamese": "Quả chanh vàng",
+    "phonetic": "/ˈlemən/",
+    "example": "The lemon is sour.",
+    "exampleTranslation": "Quả chanh vàng chua.",
+    "image": "/images/vocabulary/fruits/lemon.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍋"
+    }
+  },
+  {
+    "id": "peach-009",
+    "english": "Peach",
+    "vietnamese": "Quả đào",
+    "phonetic": "/piːtʃ/",
+    "example": "The peach is soft.",
+    "exampleTranslation": "Quả đào mềm.",
+    "image": "/images/vocabulary/fruits/peach.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍑"
+    }
+  },
+  {
+    "id": "pear-010",
+    "english": "Pear",
+    "vietnamese": "Quả lê",
+    "phonetic": "/per/",
+    "example": "I want a pear, please.",
+    "exampleTranslation": "Làm ơn cho tôi một quả lê.",
+    "image": "/images/vocabulary/fruits/pear.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍐"
+    }
+  },
+  {
+    "id": "coconut-011",
+    "english": "Coconut",
+    "vietnamese": "Quả dừa",
+    "phonetic": "/ˈkoʊkənʌt/",
+    "example": "Coconut water is cool.",
+    "exampleTranslation": "Nước dừa rất mát.",
+    "image": "/images/vocabulary/fruits/coconut.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🥥"
+    }
+  },
+  {
+    "id": "cherry-012",
+    "english": "Cherry",
+    "vietnamese": "Quả anh đào",
+    "phonetic": "/ˈtʃeri/",
+    "example": "Cherries are small and red.",
+    "exampleTranslation": "Quả anh đào nhỏ và màu đỏ.",
+    "image": "/images/vocabulary/fruits/cherry.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍒"
+    }
+  }
+]

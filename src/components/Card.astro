@@ -1,0 +1,14 @@
+---
+interface Props {
+  as?: 'div' | 'article' | 'section' | 'li';
+  hover?: boolean;
+  padding?: 'none' | 'sm' | 'md' | 'lg';
+  class?: string;
+  [key: string]: unknown;
+}
+const { as: Tag = 'div', hover = false, padding = 'md', class: className = '', ...rest } = Astro.props;
+const pad = { none: '', sm: 'p-4', md: 'p-6', lg: 'p-8' }[padding];
+---
+<Tag class:list={['card', pad, hover && 'card-hover', className]} {...rest}>
+  <slot />
+</Tag>

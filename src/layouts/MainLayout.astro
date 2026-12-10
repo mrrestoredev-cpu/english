@@ -1,0 +1,80 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import T from '../components/T.astro';
+import { DEFAULT_LANG, LANG_STORAGE_KEY } from '../i18n/ui';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Path to an Open Graph image in /public */
+  ogImage?: string;
+  noindex?: boolean;
+}
+
+const { title, description, ogImage = '/images/og-image.png', noindex = false } = Astro.props;
+const fullTitle = title.includes('English Kids') ? title : `${title} | English Kids`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImageUrl = new URL(ogImage, Astro.site);
+---
+<!doctype html>
+<html lang={DEFAULT_LANG} data-lang={DEFAULT_LANG}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Apply saved language before first paint (no flash of wrong language). -->
+    <script is:inline define:vars={{ key: LANG_STORAGE_KEY }}>
+      try {
+        var l = localStorage.getItem(key);
+        if (l === 'en' || l === 'vi') {
+          document.documentElement.dataset.lang = l;
+          document.documentElement.lang = l;
+        }
+      } catch (e) {}
+    </script>
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="English Kids" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-brand-600 focus:px-4 focus:py-3 focus:font-bold focus:text-white"
+    >
+      <T k="nav.skip" />
+    </a>
+    <Header />
+    <main id="main" class="flex-1" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+    <div id="toast-region" role="status" aria-live="polite" class="pointer-events-none fixed inset-x-0 bottom-5 z-50 flex justify-center px-4"></div>
+    <script>
+      import '../scripts/global';
+    </script>
+  </body>
+</html>

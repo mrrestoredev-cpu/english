@@ -1,0 +1,142 @@
+[
+  {
+    "id": "red-001",
+    "english": "Red",
+    "vietnamese": "Màu đỏ",
+    "phonetic": "/red/",
+    "example": "The apple is red.",
+    "exampleTranslation": "Quả táo màu đỏ.",
+    "image": "/images/vocabulary/colors/red.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#EF4444"
+    }
+  },
+  {
+    "id": "blue-002",
+    "english": "Blue",
+    "vietnamese": "Màu xanh dương",
+    "phonetic": "/bluː/",
+    "example": "The sky is blue.",
+    "exampleTranslation": "Bầu trời màu xanh dương.",
+    "image": "/images/vocabulary/colors/blue.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#3B82F6"
+    }
+  },
+  {
+    "id": "green-003",
+    "english": "Green",
+    "vietnamese": "Màu xanh lá cây",
+    "phonetic": "/ɡriːn/",
+    "example": "The leaf is green.",
+    "exampleTranslation": "Chiếc lá màu xanh lá cây.",
+    "image": "/images/vocabulary/colors/green.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#22C55E"
+    }
+  },
+  {
+    "id": "yellow-004",
+    "english": "Yellow",
+    "vietnamese": "Màu vàng",
+    "phonetic": "/ˈjeloʊ/",
+    "example": "The sun is yellow.",
+    "exampleTranslation": "Mặt trời màu vàng.",
+    "image": "/images/vocabulary/colors/yellow.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#FACC15"
+    }
+  },
+  {
+    "id": "orange-005",
+    "english": "Orange",
+    "vietnamese": "Màu cam",
+    "phonetic": "/ˈɔːrɪndʒ/",
+    "example": "My ball is orange.",
+    "exampleTranslation": "Quả bóng của tôi màu cam.",
+    "image": "/images/vocabulary/colors/orange.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#F97316"
+    }
+  },
+  {
+    "id": "purple-006",
+    "english": "Purple",
+    "vietnamese": "Màu tím",
+    "phonetic": "/ˈpɝːpl/",
+    "example": "Grapes can be purple.",
+    "exampleTranslation": "Nho có thể có màu tím.",
+    "image": "/images/vocabulary/colors/purple.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#A855F7"
+    }
+  },
+  {
+    "id": "pink-007",
+    "english": "Pink",
+    "vietnamese": "Màu hồng",
+    "phonetic": "/pɪŋk/",
+    "example": "Her dress is pink.",
+    "exampleTranslation": "Váy của cô ấy màu hồng.",
+    "image": "/images/vocabulary/colors/pink.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#EC4899"
+    }
+  },
+  {
+    "id": "black-008",
+    "english": "Black",
+    "vietnamese": "Màu đen",
+    "phonetic": "/blæk/",
+    "example": "My cat is black.",
+    "exampleTranslation": "Con mèo của tôi màu đen.",
+    "image": "/images/vocabulary/colors/black.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#1F2937"
+    }
+  },
+  {
+    "id": "white-009",
+    "english": "White",
+    "vietnamese": "Màu trắng",
+    "phonetic": "/waɪt/",
+    "example": "Snow is white.",
+    "exampleTranslation": "Tuyết màu trắng.",
+    "image": "/images/vocabulary/colors/white.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#FFFFFF"
+    }
+  },
+  {
+    "id": "brown-010",
+    "english": "Brown",
+    "vietnamese": "Màu nâu",
+    "phonetic": "/braʊn/",
+    "example": "The bear is brown.",
+    "exampleTranslation": "Con gấu màu nâu.",
+    "image": "/images/vocabulary/colors/brown.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#92400E"
+    }
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "cat-001",
+    "english": "Cat",
+    "vietnamese": "Con mèo",
+    "phonetic": "/kæt/",
+    "example": "I have a cat.",
+    "exampleTranslation": "Tôi có một con mèo.",
+    "image": "/images/vocabulary/animals/cat.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐱"
+    }
+  },
+  {
+    "id": "dog-002",
+    "english": "Dog",
+    "vietnamese": "Con chó",
+    "phonetic": "/dɔːɡ/",
+    "example": "The dog runs fast.",
+    "exampleTranslation": "Con chó chạy nhanh.",
+    "image": "/images/vocabulary/animals/dog.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐶"
+    }
+  },
+  {
+    "id": "bird-003",
+    "english": "Bird",
+    "vietnamese": "Con chim",
+    "phonetic": "/bɝːd/",
+    "example": "The bird can fly.",
+    "exampleTranslation": "Con chim có thể bay.",
+    "image": "/images/vocabulary/animals/bird.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐦"
+    }
+  },
+  {
+    "id": "fish-004",
+    "english": "Fish",
+    "vietnamese": "Con cá",
+    "phonetic": "/fɪʃ/",
+    "example": "The fish swims in the water.",
+    "exampleTranslation": "Con cá bơi trong nước.",
+    "image": "/images/vocabulary/animals/fish.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐟"
+    }
+  },
+  {
+    "id": "rabbit-005",
+    "english": "Rabbit",
+    "vietnamese": "Con thỏ",
+    "phonetic": "/ˈræbɪt/",
+    "example": "The rabbit likes carrots.",
+    "exampleTranslation": "Con thỏ thích cà rốt.",
+    "image": "/images/vocabulary/animals/rabbit.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐰"
+    }
+  },
+  {
+    "id": "elephant-006",
+    "english": "Elephant",
+    "vietnamese": "Con voi",
+    "phonetic": "/ˈelɪfənt/",
+    "example": "The elephant is very big.",
+    "exampleTranslation": "Con voi rất to.",
+    "image": "/images/vocabulary/animals/elephant.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐘"
+    }
+  },
+  {
+    "id": "lion-007",
+    "english": "Lion",
+    "vietnamese": "Con sư tử",
+    "phonetic": "/ˈlaɪən/",
+    "example": "The lion is strong.",
+    "exampleTranslation": "Con sư tử rất khỏe.",
+    "image": "/images/vocabulary/animals/lion.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦁"
+    }
+  },
+  {
+    "id": "tiger-008",
+    "english": "Tiger",
+    "vietnamese": "Con hổ",
+    "phonetic": "/ˈtaɪɡɚ/",
+    "example": "The tiger has stripes.",
+    "exampleTranslation": "Con hổ có sọc vằn.",
+    "image": "/images/vocabulary/animals/tiger.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐯"
+    }
+  },
+  {
+    "id": "monkey-009",
+    "english": "Monkey",
+    "vietnamese": "Con khỉ",
+    "phonetic": "/ˈmʌŋki/",
+    "example": "The monkey eats a banana.",
+    "exampleTranslation": "Con khỉ ăn một quả chuối.",
+    "image": "/images/vocabulary/animals/monkey.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐵"
+    }
+  },
+  {
+    "id": "duck-010",
+    "english": "Duck",
+    "vietnamese": "Con vịt",
+    "phonetic": "/dʌk/",
+    "example": "The duck says quack.",
+    "exampleTranslation": "Con vịt kêu cạp cạp.",
+    "image": "/images/vocabulary/animals/duck.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦆"
+    }
+  },
+  {
+    "id": "cow-011",
+    "english": "Cow",
+    "vietnamese": "Con bò",
+    "phonetic": "/kaʊ/",
+    "example": "The cow gives us milk.",
+    "exampleTranslation": "Con bò cho chúng ta sữa.",
+    "image": "/images/vocabulary/animals/cow.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐮"
+    }
+  },
+  {
+    "id": "horse-012",
+    "english": "Horse",
+    "vietnamese": "Con ngựa",
+    "phonetic": "/hɔːrs/",
+    "example": "I can ride a horse.",
+    "exampleTranslation": "Tôi có thể cưỡi ngựa.",
+    "image": "/images/vocabulary/animals/horse.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐴"
+    }
+  }
+]

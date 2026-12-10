@@ -1,0 +1,50 @@
+---
+import type { VocabularyItem } from '../types';
+import T from './T.astro';
+
+interface Props {
+  word: VocabularyItem;
+  /** Link the card to its flashcard in the lesson page. */
+  href?: string;
+  /** Use a data attribute instead of a link (lesson page jumps to the card). */
+  jumpIndex?: number;
+  showExample?: boolean;
+  lazy?: boolean;
+}
+const { word: w, href, jumpIndex, showExample = false, lazy = true } = Astro.props;
+const Tag = href ? 'a' : jumpIndex !== undefined ? 'button' : 'div';
+const tagProps =
+  Tag === 'a'
+    ? { href }
+    : Tag === 'button'
+      ? { type: 'button' as const, 'data-jump': jumpIndex, 'aria-label': `${w.english} – ${w.vietnamese}` }
+      : {};
+---
+<article class="card card-hover relative flex h-full flex-col items-center p-4 text-center">
+  <Tag {...tagProps} class="flex w-full flex-1 cursor-pointer flex-col items-center rounded-2xl text-center">
+    <img
+      src={w.image}
+      alt={w.english}
+      width="140"
+      height="140"
+      loading={lazy ? 'lazy' : 'eager'}
+      decoding="async"
+      class="size-28 sm:size-32"
+    />
+    <h3 class="mt-3 text-xl font-black text-ink-900" lang="en">{w.english}</h3>
+    <p class="text-sm font-semibold text-ink-400" lang="en">{w.phonetic}</p>
+    <p class="mt-1 font-bold text-brand-700" lang="vi">{w.vietnamese}</p>
+    {showExample && <p class="mt-2 text-sm text-ink-600" lang="en">“{w.example}”</p>}
+  </Tag>
+  <button
+    type="button"
+    class="btn btn-secondary btn-sm mt-3"
+    data-speak={w.english}
+    aria-label={`Nghe phát âm / Listen: ${w.english}`}
+  >
+    <span aria-hidden="true">🔊</span> <T k="common.listen" />
+  </button>
+  <span data-learned-badge={w.id} hidden class="badge absolute right-3 top-3 bg-leaf-100 text-leaf-700">
+    ✓ <T k="common.learned" />
+  </span>
+</article>

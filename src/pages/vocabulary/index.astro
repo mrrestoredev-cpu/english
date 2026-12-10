@@ -1,0 +1,42 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import CategoryCard from '../../components/CategoryCard.astro';
+import T from '../../components/T.astro';
+import { categories } from '../../data/categories';
+import { vocabulary, vocabularyByCategory } from '../../data/vocabulary';
+
+const beginner = categories.filter((c) => c.level === 'beginner');
+const elementary = categories.filter((c) => c.level === 'elementary');
+---
+<MainLayout
+  title="Từ vựng theo chủ đề · Vocabulary"
+  description={`${vocabulary.length} từ vựng tiếng Anh cho trẻ em trong ${categories.length} chủ đề: động vật, màu sắc, số đếm, trái cây, gia đình, trường học… với hình ảnh và phát âm.`}
+>
+  <section class="bg-gradient-to-b from-brand-50 to-white">
+    <div class="container-page py-12 sm:py-16">
+      <span class="eyebrow"><span aria-hidden="true">📚</span> <T k="vocab.totalWords" vars={{ n: vocabulary.length, c: categories.length }} /></span>
+      <h1 class="mt-4 text-h1 font-black"><T k="vocab.title" /></h1>
+      <p class="section-lead"><T k="vocab.lead" /></p>
+    </div>
+  </section>
+
+  {
+    [
+      { key: 'common.beginner' as const, list: beginner, icon: '🌱' },
+      { key: 'common.elementary' as const, list: elementary, icon: '🚀' },
+    ].map((group) => (
+      <section class="container-page pb-14" aria-labelledby={`lvl-${group.key}`}>
+        <h2 id={`lvl-${group.key}`} class="flex items-center gap-2 text-h3 font-black">
+          <span aria-hidden="true">{group.icon}</span> <T k={group.key} />
+        </h2>
+        <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {group.list.map((c) => (
+            <li>
+              <CategoryCard category={c} wordIds={vocabularyByCategory[c.slug].map((w) => w.id)} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</MainLayout>

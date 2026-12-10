@@ -1,0 +1,156 @@
+[
+  {
+    "id": "mother-001",
+    "english": "Mother",
+    "vietnamese": "Mẹ",
+    "phonetic": "/ˈmʌðɚ/",
+    "example": "My mother cooks dinner.",
+    "exampleTranslation": "Mẹ tôi nấu bữa tối.",
+    "image": "/images/vocabulary/family/mother.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👩"
+    }
+  },
+  {
+    "id": "father-002",
+    "english": "Father",
+    "vietnamese": "Bố",
+    "phonetic": "/ˈfɑːðɚ/",
+    "example": "My father reads books.",
+    "exampleTranslation": "Bố tôi đọc sách.",
+    "image": "/images/vocabulary/family/father.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👨"
+    }
+  },
+  {
+    "id": "brother-003",
+    "english": "Brother",
+    "vietnamese": "Anh trai / em trai",
+    "phonetic": "/ˈbrʌðɚ/",
+    "example": "My brother plays football.",
+    "exampleTranslation": "Anh trai tôi chơi bóng đá.",
+    "image": "/images/vocabulary/family/brother.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👦"
+    }
+  },
+  {
+    "id": "sister-004",
+    "english": "Sister",
+    "vietnamese": "Chị gái / em gái",
+    "phonetic": "/ˈsɪstɚ/",
+    "example": "My sister likes to sing.",
+    "exampleTranslation": "Chị gái tôi thích hát.",
+    "image": "/images/vocabulary/family/sister.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👧"
+    }
+  },
+  {
+    "id": "grandmother-005",
+    "english": "Grandmother",
+    "vietnamese": "Bà",
+    "phonetic": "/ˈɡrænmʌðɚ/",
+    "example": "My grandmother tells stories.",
+    "exampleTranslation": "Bà tôi kể chuyện.",
+    "image": "/images/vocabulary/family/grandmother.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👵"
+    }
+  },
+  {
+    "id": "grandfather-006",
+    "english": "Grandfather",
+    "vietnamese": "Ông",
+    "phonetic": "/ˈɡrænfɑːðɚ/",
+    "example": "My grandfather has a garden.",
+    "exampleTranslation": "Ông tôi có một khu vườn.",
+    "image": "/images/vocabulary/family/grandfather.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👴"
+    }
+  },
+  {
+    "id": "baby-007",
+    "english": "Baby",
+    "vietnamese": "Em bé",
+    "phonetic": "/ˈbeɪbi/",
+    "example": "The baby is sleeping.",
+    "exampleTranslation": "Em bé đang ngủ.",
+    "image": "/images/vocabulary/family/baby.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👶"
+    }
+  },
+  {
+    "id": "uncle-008",
+    "english": "Uncle",
+    "vietnamese": "Chú / bác / cậu",
+    "phonetic": "/ˈʌŋkl/",
+    "example": "My uncle drives a car.",
+    "exampleTranslation": "Chú tôi lái ô tô.",
+    "image": "/images/vocabulary/family/uncle.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🧔"
+    }
+  },
+  {
+    "id": "aunt-009",
+    "english": "Aunt",
+    "vietnamese": "Cô / dì / bác gái",
+    "phonetic": "/ænt/",
+    "example": "My aunt makes cakes.",
+    "exampleTranslation": "Cô tôi làm bánh.",
+    "image": "/images/vocabulary/family/aunt.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👩‍🦱"
+    }
+  },
+  {
+    "id": "cousin-010",
+    "english": "Cousin",
+    "vietnamese": "Anh chị em họ",
+    "phonetic": "/ˈkʌzn/",
+    "example": "My cousin is eight years old.",
+    "exampleTranslation": "Em họ tôi tám tuổi.",
+    "image": "/images/vocabulary/family/cousin.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🧒"
+    }
+  },
+  {
+    "id": "family-011",
+    "english": "Family",
+    "vietnamese": "Gia đình",
+    "phonetic": "/ˈfæməli/",
+    "example": "I love my family.",
+    "exampleTranslation": "Tôi yêu gia đình của tôi.",
+    "image": "/images/vocabulary/family/family.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👪"
+    }
+  }
+]

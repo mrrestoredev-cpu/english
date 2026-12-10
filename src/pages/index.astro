@@ -1,0 +1,189 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Button from '../components/Button.astro';
+import Card from '../components/Card.astro';
+import CategoryCard from '../components/CategoryCard.astro';
+import VocabularyCard from '../components/VocabularyCard.astro';
+import T from '../components/T.astro';
+import { categories } from '../data/categories';
+import { vocabulary, vocabularyByCategory } from '../data/vocabulary';
+import type { UIKey } from '../i18n/ui';
+
+const featuredIds = ['cat-001', 'apple-001', 'rainbow-011', 'red-001', 'school-bag-006', 'mother-001', 'ice-cream-010', 'elephant-006'];
+const featured = featuredIds.map((id) => vocabulary.find((w) => w.id === id)).filter((w) => w !== undefined);
+
+const steps: { icon: string; title: UIKey; text: UIKey; color: string }[] = [
+  { icon: '🗂️', title: 'home.how1Title', text: 'home.how1Text', color: 'bg-brand-100' },
+  { icon: '🔊', title: 'home.how2Title', text: 'home.how2Text', color: 'bg-leaf-100' },
+  { icon: '🎯', title: 'home.how3Title', text: 'home.how3Text', color: 'bg-sun-100' },
+  { icon: '📈', title: 'home.how4Title', text: 'home.how4Text', color: 'bg-tangerine-100' },
+];
+const benefits: { icon: string; title: UIKey; text: UIKey }[] = [
+  { icon: '🖼️', title: 'home.benefit1Title', text: 'home.benefit1Text' },
+  { icon: '🗣️', title: 'home.benefit2Title', text: 'home.benefit2Text' },
+  { icon: '⏱️', title: 'home.benefit3Title', text: 'home.benefit3Text' },
+  { icon: '🛡️', title: 'home.benefit4Title', text: 'home.benefit4Text' },
+];
+---
+<MainLayout
+  title="English Kids – Learn English the Fun Way! | Học tiếng Anh vui nhộn"
+  description="Website học tiếng Anh miễn phí cho trẻ 6–12 tuổi: thẻ từ có hình ảnh, phát âm, đố vui và theo dõi tiến độ. Free English vocabulary for Vietnamese kids."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white">
+    <div aria-hidden="true" class="pointer-events-none absolute -left-24 top-20 size-72 rounded-full bg-sun-100 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -right-20 -top-10 size-80 rounded-full bg-leaf-100 blur-3xl"></div>
+    <div class="container-page relative grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-2 lg:py-24">
+      <div class="text-center lg:text-left">
+        <span class="eyebrow"><span aria-hidden="true">🎈</span> <T k="home.eyebrow" /></span>
+        <h1 class="mt-5 text-display font-black" lang="en">
+          Learn English <span class="text-brand-600">the Fun Way!</span>
+        </h1>
+        <p class="mt-4 text-h3 font-extrabold text-tangerine-600" lang="vi">Học tiếng Anh mỗi ngày theo cách vui nhộn.</p>
+        <p class="mx-auto mt-4 max-w-xl text-lead text-ink-600 lg:mx-0"><T k="home.heroText" /></p>
+        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
+          <Button href="/vocabulary" size="lg"><span lang="en">Start Learning</span> <span aria-hidden="true">🚀</span></Button>
+          <Button href="/parents" variant="secondary" size="lg"><T k="home.heroSecondary" /></Button>
+        </div>
+        <dl class="mt-10 grid grid-cols-3 gap-3 sm:max-w-md lg:max-w-lg">
+          <div class="flex flex-col-reverse rounded-2xl bg-white p-3 shadow-soft">
+            <dt class="text-sm font-bold text-ink-500"><T k="home.statWords" /></dt>
+            <dd class="text-2xl font-black text-brand-600">{vocabulary.length}+</dd>
+          </div>
+          <div class="flex flex-col-reverse rounded-2xl bg-white p-3 shadow-soft">
+            <dt class="text-sm font-bold text-ink-500"><T k="home.statTopics" /></dt>
+            <dd class="text-2xl font-black text-leaf-600">{categories.length}</dd>
+          </div>
+          <div class="flex flex-col-reverse rounded-2xl bg-white p-3 shadow-soft">
+            <dt class="text-sm font-bold text-ink-500"><T k="home.statFree" /></dt>
+            <dd class="text-2xl font-black text-tangerine-500">100%</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="mx-auto w-full max-w-md lg:max-w-none">
+        <img
+          src="/images/illustrations/hero.svg"
+          alt="Owl mascot reading an English book, saying Hello and Xin chào"
+          width="520"
+          height="460"
+          fetchpriority="high"
+          class="h-auto w-full"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section" aria-labelledby="cat-title">
+    <div class="container-page">
+      <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <h2 id="cat-title" class="section-title"><T k="home.categoriesTitle" /></h2>
+          <p class="section-lead"><T k="home.categoriesLead" /></p>
+        </div>
+        <Button href="/vocabulary" variant="secondary" size="sm"><T k="common.seeAll" /> →</Button>
+      </div>
+      <ul class="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-5">
+        {
+          categories.map((c) => (
+            <li>
+              <CategoryCard category={c} wordIds={vocabularyByCategory[c.slug].map((w) => w.id)} showProgress={false} />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- Featured words -->
+  <section class="section bg-ink-50" aria-labelledby="featured-title">
+    <div class="container-page">
+      <h2 id="featured-title" class="section-title"><T k="home.featuredTitle" /></h2>
+      <p class="section-lead"><T k="home.featuredLead" /></p>
+      <ul class="mt-10 grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-4">
+        {
+          featured.map((w) => (
+            <li>
+              <VocabularyCard word={w} href={`/vocabulary/${w.category}#${w.id}`} />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" aria-labelledby="how-title">
+    <div class="container-page">
+      <h2 id="how-title" class="section-title text-center"><T k="home.howTitle" /></h2>
+      <ol class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          steps.map((s, i) => (
+            <li>
+              <Card class="h-full text-center">
+                <div class={`mx-auto grid size-16 place-items-center rounded-2xl text-3xl ${s.color}`} aria-hidden="true">
+                  {s.icon}
+                </div>
+                <p class="mt-4 text-sm font-black uppercase tracking-wider text-ink-400">
+                  {String(i + 1).padStart(2, '0')}
+                </p>
+                <h3 class="mt-1 text-h3 font-black">
+                  <T k={s.title} />
+                </h3>
+                <p class="mt-2 text-ink-600">
+                  <T k={s.text} />
+                </p>
+              </Card>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section bg-gradient-to-br from-leaf-50 to-brand-50" aria-labelledby="benefits-title">
+    <div class="container-page grid items-center gap-10 lg:grid-cols-[1fr_1.4fr]">
+      <div>
+        <h2 id="benefits-title" class="section-title"><T k="home.benefitsTitle" /></h2>
+        <p class="section-lead"><T k="parents.lead" /></p>
+        <Button href="/parents" variant="secondary" class="mt-6"><T k="nav.parents" /> →</Button>
+      </div>
+      <ul class="grid gap-4 sm:grid-cols-2">
+        {
+          benefits.map((b) => (
+            <li class="flex gap-4 rounded-card bg-white p-5 shadow-soft">
+              <span class="grid size-12 shrink-0 place-items-center rounded-2xl bg-sun-100 text-2xl" aria-hidden="true">
+                {b.icon}
+              </span>
+              <div>
+                <h3 class="font-black">
+                  <T k={b.title} />
+                </h3>
+                <p class="mt-1 text-ink-600">
+                  <T k={b.text} />
+                </p>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container-page">
+      <div class="relative overflow-hidden rounded-blob bg-brand-600 px-6 py-12 text-center text-white sm:px-12">
+        <div aria-hidden="true" class="absolute -right-10 -top-10 size-48 rounded-full bg-white/10"></div>
+        <div aria-hidden="true" class="absolute -bottom-16 -left-10 size-56 rounded-full bg-sun-400/20"></div>
+        <h2 class="relative text-h2 font-black text-white"><T k="home.ctaTitle" /></h2>
+        <p class="relative mt-2 text-lead text-brand-100"><T k="home.ctaText" /></p>
+        <div class="relative mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+          <Button href="/vocabulary" variant="accent" size="lg"><span lang="en">Start Learning</span> 🚀</Button>
+          <Button href="/quiz" variant="secondary" size="lg"><T k="common.takeQuiz" /></Button>
+        </div>
+      </div>
+    </div>
+  </section>
+</MainLayout>

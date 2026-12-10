@@ -1,0 +1,170 @@
+[
+  {
+    "id": "wake-up-001",
+    "english": "Wake up",
+    "vietnamese": "Thức dậy",
+    "phonetic": "/weɪk ʌp/",
+    "example": "I wake up at six o'clock.",
+    "exampleTranslation": "Tôi thức dậy lúc sáu giờ.",
+    "image": "/images/vocabulary/daily-activities/wake-up.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "⏰"
+    }
+  },
+  {
+    "id": "brush-teeth-002",
+    "english": "Brush teeth",
+    "vietnamese": "Đánh răng",
+    "phonetic": "/brʌʃ tiːθ/",
+    "example": "I brush my teeth every morning.",
+    "exampleTranslation": "Tôi đánh răng mỗi sáng.",
+    "image": "/images/vocabulary/daily-activities/brush-teeth.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🪥"
+    }
+  },
+  {
+    "id": "eat-003",
+    "english": "Eat",
+    "vietnamese": "Ăn",
+    "phonetic": "/iːt/",
+    "example": "Let's eat lunch together.",
+    "exampleTranslation": "Chúng ta cùng ăn trưa nhé.",
+    "image": "/images/vocabulary/daily-activities/eat.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🍽️"
+    }
+  },
+  {
+    "id": "drink-004",
+    "english": "Drink",
+    "vietnamese": "Uống",
+    "phonetic": "/drɪŋk/",
+    "example": "I drink a glass of water.",
+    "exampleTranslation": "Tôi uống một cốc nước.",
+    "image": "/images/vocabulary/daily-activities/drink.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🥤"
+    }
+  },
+  {
+    "id": "read-005",
+    "english": "Read",
+    "vietnamese": "Đọc",
+    "phonetic": "/riːd/",
+    "example": "I read stories before bed.",
+    "exampleTranslation": "Tôi đọc truyện trước khi đi ngủ.",
+    "image": "/images/vocabulary/daily-activities/read.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "📚"
+    }
+  },
+  {
+    "id": "play-006",
+    "english": "Play",
+    "vietnamese": "Chơi",
+    "phonetic": "/pleɪ/",
+    "example": "We play in the park.",
+    "exampleTranslation": "Chúng tôi chơi ở công viên.",
+    "image": "/images/vocabulary/daily-activities/play.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "⚽"
+    }
+  },
+  {
+    "id": "sleep-007",
+    "english": "Sleep",
+    "vietnamese": "Ngủ",
+    "phonetic": "/sliːp/",
+    "example": "I sleep at nine o'clock.",
+    "exampleTranslation": "Tôi đi ngủ lúc chín giờ.",
+    "image": "/images/vocabulary/daily-activities/sleep.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "😴"
+    }
+  },
+  {
+    "id": "run-008",
+    "english": "Run",
+    "vietnamese": "Chạy",
+    "phonetic": "/rʌn/",
+    "example": "I can run very fast.",
+    "exampleTranslation": "Tôi có thể chạy rất nhanh.",
+    "image": "/images/vocabulary/daily-activities/run.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🏃"
+    }
+  },
+  {
+    "id": "swim-009",
+    "english": "Swim",
+    "vietnamese": "Bơi",
+    "phonetic": "/swɪm/",
+    "example": "I swim in the pool.",
+    "exampleTranslation": "Tôi bơi ở hồ bơi.",
+    "image": "/images/vocabulary/daily-activities/swim.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🏊"
+    }
+  },
+  {
+    "id": "sing-010",
+    "english": "Sing",
+    "vietnamese": "Hát",
+    "phonetic": "/sɪŋ/",
+    "example": "We sing a song.",
+    "exampleTranslation": "Chúng tôi hát một bài hát.",
+    "image": "/images/vocabulary/daily-activities/sing.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🎤"
+    }
+  },
+  {
+    "id": "dance-011",
+    "english": "Dance",
+    "vietnamese": "Nhảy múa",
+    "phonetic": "/dæns/",
+    "example": "She likes to dance.",
+    "exampleTranslation": "Cô ấy thích nhảy múa.",
+    "image": "/images/vocabulary/daily-activities/dance.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "💃"
+    }
+  },
+  {
+    "id": "draw-012",
+    "english": "Draw",
+    "vietnamese": "Vẽ",
+    "phonetic": "/drɔː/",
+    "example": "I draw a house.",
+    "exampleTranslation": "Tôi vẽ một ngôi nhà.",
+    "image": "/images/vocabulary/daily-activities/draw.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🎨"
+    }
+  }
+]

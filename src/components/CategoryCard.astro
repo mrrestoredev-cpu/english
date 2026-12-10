@@ -1,0 +1,71 @@
+---
+import type { Category } from '../types';
+import ProgressBar from './ProgressBar.astro';
+import T from './T.astro';
+
+interface Props {
+  category: Category;
+  wordIds: string[];
+  /** Show the learned-progress bar (hydrated from LocalStorage). */
+  showProgress?: boolean;
+  headingLevel?: 'h2' | 'h3';
+}
+const { category: c, wordIds, showProgress = true, headingLevel: H = 'h3' } = Astro.props;
+---
+<a
+  href={`/vocabulary/${c.slug}`}
+  class="@container card card-hover group flex h-full flex-col overflow-hidden p-0"
+  style={`--accent:${c.accent}`}
+  data-cat-progress={c.slug}
+  data-word-ids={wordIds.join(',')}
+>
+  <!-- Narrow cards (e.g. 5 columns): icon on top, title gets full width and a fixed 2-line height so rows line up. -->
+  <div
+    class="relative flex flex-col items-start gap-3 p-5 @[17rem]:flex-row @[17rem]:items-center @[17rem]:gap-4"
+    style={`background:${c.tint}`}
+  >
+    <img
+      src={`/images/illustrations/category-${c.slug}.svg`}
+      alt=""
+      width="72"
+      height="72"
+      loading="lazy"
+      decoding="async"
+      class="size-18 shrink-0 rounded-2xl bg-white/60 transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
+    />
+    <div class="w-full min-w-0">
+      <H class="min-h-[2lh] text-xl font-black leading-tight text-ink-900 @[17rem]:min-h-0">
+        <span class="i18n-vi" lang="vi">{c.name.vi}</span><span class="i18n-en" lang="en">{c.name.en}</span>
+      </H>
+      <p class="mt-1 text-sm font-bold" style={`color:${c.accent}`} lang="en">
+        <span class="i18n-vi">{c.name.en}</span>
+        <span class="i18n-en">{c.level === 'beginner' ? 'Beginner' : 'Elementary'}</span>
+      </p>
+    </div>
+    <span data-complete-badge hidden class="badge absolute right-3 top-3 bg-leaf-500 text-white">✓ <T k="common.completed" /></span>
+  </div>
+  <div class="flex flex-1 flex-col gap-4 p-5">
+    <p class="text-ink-600">
+      <span class="i18n-vi" lang="vi">{c.description.vi}</span><span class="i18n-en" lang="en">{c.description.en}</span>
+    </p>
+    <div class="mt-auto">
+      {
+        showProgress && (
+          <div class="mb-3 flex items-center justify-between text-sm font-bold text-ink-500">
+            <span>
+              <T k="common.learned" />
+            </span>
+            <span data-progress-text>0/{wordIds.length}</span>
+          </div>
+        )
+      }
+      {showProgress && <ProgressBar label={`${c.name.en} progress`} max={wordIds.length} color={c.accent} size="sm" />}
+      <div class="mt-4 flex items-center justify-between">
+        <span class="badge bg-ink-100 text-ink-600">{wordIds.length} <T k="common.words" /></span>
+        <span class="inline-flex items-center gap-1 font-extrabold text-brand-600 transition-transform group-hover:translate-x-1">
+          <T k="common.open" /> <span aria-hidden="true">→</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</a>

@@ -1,0 +1,82 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import T from './T.astro';
+import type { UIKey } from '../i18n/ui';
+
+const links: { href: string; key: UIKey; icon: string }[] = [
+  { href: '/', key: 'nav.home', icon: '🏠' },
+  { href: '/learning', key: 'nav.learning', icon: '⭐' },
+  { href: '/vocabulary', key: 'nav.vocabulary', icon: '📚' },
+  { href: '/quiz', key: 'nav.quiz', icon: '🎯' },
+  { href: '/parents', key: 'nav.parents', icon: '👨‍👩‍👧' },
+];
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isActive = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`));
+---
+<header class="sticky top-0 z-40 border-b border-ink-100 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75">
+  <div class="container-page flex h-16 items-center justify-between gap-2 sm:h-18 sm:gap-4">
+    <a href="/" class="flex shrink-0 items-center gap-2.5 rounded-xl" aria-label="English Kids – Trang chủ / Home">
+      <img src="/images/logo.svg" alt="" width="40" height="40" class="size-9 sm:size-10" />
+      <span class="text-lg font-black tracking-tight text-ink-900 sm:text-xl">English <span class="text-brand-600">Kids</span></span>
+    </a>
+
+    <nav aria-label="Main" class="hidden md:block">
+      <ul class="flex items-center gap-1">
+        {
+          links.map((l) => (
+            <li>
+              <a
+                href={l.href}
+                aria-current={isActive(l.href) ? 'page' : undefined}
+                class:list={[
+                  'rounded-xl px-3 py-2 font-bold transition-colors lg:px-4',
+                  isActive(l.href) ? 'bg-brand-50 text-brand-700' : 'text-ink-600 hover:bg-ink-50 hover:text-ink-900',
+                ]}
+              >
+                <T k={l.key} />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <LanguageSwitcher />
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon md:hidden"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Menu"
+        data-i18n-attrs="aria-label=nav.menu"
+      >
+        <svg data-icon-open width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <svg data-icon-close class="hidden" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-menu" hidden aria-label="Mobile" class="border-t border-ink-100 bg-white md:hidden">
+    <ul class="container-page grid gap-1 py-3">
+      {
+        links.map((l) => (
+          <li>
+            <a
+              href={l.href}
+              aria-current={isActive(l.href) ? 'page' : undefined}
+              class:list={[
+                'flex items-center gap-3 rounded-2xl px-4 py-3 text-lg font-bold',
+                isActive(l.href) ? 'bg-brand-50 text-brand-700' : 'text-ink-700 hover:bg-ink-50',
+              ]}
+            >
+              <span aria-hidden="true">{l.icon}</span>
+              <T k={l.key} />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>

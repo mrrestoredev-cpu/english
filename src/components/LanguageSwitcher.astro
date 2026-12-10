@@ -1,0 +1,40 @@
+---
+/** VI / EN toggle. State styling is driven by html[data-lang] (no flash). */
+interface Props {
+  class?: string;
+}
+const { class: className = '' } = Astro.props;
+---
+<div role="group" aria-label="Ngôn ngữ giao diện / Interface language" class:list={['inline-flex rounded-full bg-ink-100 p-1', className]}>
+  <button type="button" class="lang-opt" data-lang-option="vi" aria-pressed="true" lang="vi" title="Tiếng Việt">
+    <span aria-hidden="true" class="hidden sm:inline">🇻🇳</span> VI
+  </button>
+  <button type="button" class="lang-opt" data-lang-option="en" aria-pressed="false" lang="en" title="English">
+    <span aria-hidden="true" class="hidden sm:inline">🇬🇧</span> EN
+  </button>
+</div>
+
+<style>
+  .lang-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    min-height: 2.25rem;
+    padding: 0 0.6rem;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 0.875rem;
+    color: var(--color-ink-500);
+    transition: background-color 0.2s, color 0.2s;
+    cursor: pointer;
+  }
+  .lang-opt:hover {
+    color: var(--color-ink-900);
+  }
+  :global(html:not([data-lang='en'])) .lang-opt[data-lang-option='vi'],
+  :global(html[data-lang='en']) .lang-opt[data-lang-option='en'] {
+    background: #fff;
+    color: var(--color-brand-700);
+    box-shadow: var(--shadow-soft);
+  }
+</style>

@@ -1,0 +1,45 @@
+---
+/**
+ * Markup shell for one quiz question. The quiz script (src/scripts/quiz.ts)
+ * fills the prompt and the 4 options; keeping markup here keeps styling in
+ * one place and the HTML usable before JavaScript loads.
+ */
+import ProgressBar from './ProgressBar.astro';
+import T from './T.astro';
+---
+<div class="card mx-auto max-w-2xl p-5 sm:p-8" data-quiz-question>
+  <div class="flex items-center justify-between gap-3 text-sm font-extrabold text-ink-500">
+    <span data-quiz-counter></span>
+    <span class="badge bg-sun-100 text-sun-700 text-sm" data-quiz-score></span>
+  </div>
+  <ProgressBar label="Quiz progress" max={10} color="var(--color-brand-500)" size="sm" class="mt-3" id="quiz-progress" />
+
+  <div class="mt-6 text-center">
+    <p class="text-lg font-extrabold text-ink-700" data-quiz-prompt-text></p>
+    <div class="mt-4 flex min-h-36 items-center justify-center" data-quiz-prompt></div>
+  </div>
+
+  <div class="mt-6 grid gap-3 sm:grid-cols-2" role="group" aria-label="Answers" data-quiz-options>
+    {
+      [0, 1, 2, 3].map((i) => (
+        <button
+          type="button"
+          class="quiz-option flex min-h-16 items-center gap-3 rounded-2xl border-2 border-ink-200 bg-white px-4 py-3 text-left text-lg font-extrabold text-ink-800 shadow-[0_3px_0_var(--color-ink-200)] transition hover:border-brand-400 hover:bg-brand-50 disabled:cursor-default disabled:hover:border-ink-200 disabled:hover:bg-white"
+          data-quiz-option={i}
+        >
+          <span class="grid size-8 shrink-0 place-items-center rounded-lg bg-ink-100 text-sm font-black text-ink-500" aria-hidden="true">
+            {['A', 'B', 'C', 'D'][i]}
+          </span>
+          <span data-option-label />
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="mt-6 min-h-14" aria-live="polite">
+    <div data-quiz-feedback hidden class="flex flex-col items-center justify-between gap-3 rounded-2xl p-4 sm:flex-row">
+      <p class="font-extrabold" data-feedback-text></p>
+      <button type="button" class="btn btn-primary" data-quiz-next><T k="quiz.next" /> <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</div>

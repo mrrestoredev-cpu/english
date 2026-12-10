@@ -1,0 +1,16 @@
+---
+/**
+ * Bilingual text. Renders both languages; CSS shows the active one.
+ * <T k="nav.home" />   <T k="vocab.totalWords" vars={{ n: 113, c: 10 }} />
+ */
+import { ui, type UIKey } from '../i18n/ui';
+
+interface Props {
+  k: UIKey;
+  vars?: Record<string, string | number>;
+}
+const { k, vars } = Astro.props;
+const fmt = (s: string) =>
+  vars ? Object.entries(vars).reduce((acc, [key, v]) => acc.replaceAll(`{${key}}`, String(v)), s) : s;
+---
+<span class="i18n-vi" lang="vi">{fmt(ui[k].vi)}</span><span class="i18n-en" lang="en">{fmt(ui[k].en)}</span>

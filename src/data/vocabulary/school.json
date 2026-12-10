@@ -1,0 +1,156 @@
+[
+  {
+    "id": "book-001",
+    "english": "Book",
+    "vietnamese": "Quyển sách",
+    "phonetic": "/bʊk/",
+    "example": "I read a book.",
+    "exampleTranslation": "Tôi đọc một quyển sách.",
+    "image": "/images/vocabulary/school/book.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📖"
+    }
+  },
+  {
+    "id": "notebook-002",
+    "english": "Notebook",
+    "vietnamese": "Quyển vở",
+    "phonetic": "/ˈnoʊtbʊk/",
+    "example": "I write in my notebook.",
+    "exampleTranslation": "Tôi viết vào quyển vở của tôi.",
+    "image": "/images/vocabulary/school/notebook.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📓"
+    }
+  },
+  {
+    "id": "pen-003",
+    "english": "Pen",
+    "vietnamese": "Cây bút",
+    "phonetic": "/pen/",
+    "example": "Can I borrow your pen?",
+    "exampleTranslation": "Tôi có thể mượn cây bút của bạn không?",
+    "image": "/images/vocabulary/school/pen.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🖊️"
+    }
+  },
+  {
+    "id": "pencil-004",
+    "english": "Pencil",
+    "vietnamese": "Bút chì",
+    "phonetic": "/ˈpensl/",
+    "example": "I draw with a pencil.",
+    "exampleTranslation": "Tôi vẽ bằng bút chì.",
+    "image": "/images/vocabulary/school/pencil.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "✏️"
+    }
+  },
+  {
+    "id": "ruler-005",
+    "english": "Ruler",
+    "vietnamese": "Thước kẻ",
+    "phonetic": "/ˈruːlɚ/",
+    "example": "I use a ruler to draw lines.",
+    "exampleTranslation": "Tôi dùng thước kẻ để kẻ đường thẳng.",
+    "image": "/images/vocabulary/school/ruler.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📏"
+    }
+  },
+  {
+    "id": "school-bag-006",
+    "english": "School bag",
+    "vietnamese": "Cặp sách",
+    "phonetic": "/ˈskuːl bæɡ/",
+    "example": "My school bag is heavy.",
+    "exampleTranslation": "Cặp sách của tôi nặng.",
+    "image": "/images/vocabulary/school/school-bag.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🎒"
+    }
+  },
+  {
+    "id": "teacher-007",
+    "english": "Teacher",
+    "vietnamese": "Giáo viên",
+    "phonetic": "/ˈtiːtʃɚ/",
+    "example": "My teacher is kind.",
+    "exampleTranslation": "Giáo viên của tôi rất tốt bụng.",
+    "image": "/images/vocabulary/school/teacher.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🏫"
+    }
+  },
+  {
+    "id": "chair-008",
+    "english": "Chair",
+    "vietnamese": "Cái ghế",
+    "phonetic": "/tʃer/",
+    "example": "Please sit on the chair.",
+    "exampleTranslation": "Hãy ngồi lên ghế.",
+    "image": "/images/vocabulary/school/chair.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🪑"
+    }
+  },
+  {
+    "id": "school-009",
+    "english": "School",
+    "vietnamese": "Trường học",
+    "phonetic": "/skuːl/",
+    "example": "I go to school every day.",
+    "exampleTranslation": "Tôi đi học mỗi ngày.",
+    "image": "/images/vocabulary/school/school.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🏫"
+    }
+  },
+  {
+    "id": "crayon-010",
+    "english": "Crayon",
+    "vietnamese": "Bút sáp màu",
+    "phonetic": "/ˈkreɪɑːn/",
+    "example": "I color the picture with crayons.",
+    "exampleTranslation": "Tôi tô màu bức tranh bằng bút sáp màu.",
+    "image": "/images/vocabulary/school/crayon.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🖍️"
+    }
+  },
+  {
+    "id": "scissors-011",
+    "english": "Scissors",
+    "vietnamese": "Cái kéo",
+    "phonetic": "/ˈsɪzɚz/",
+    "example": "Be careful with the scissors.",
+    "exampleTranslation": "Hãy cẩn thận với cái kéo.",
+    "image": "/images/vocabulary/school/scissors.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "✂️"
+    }
+  }
+]

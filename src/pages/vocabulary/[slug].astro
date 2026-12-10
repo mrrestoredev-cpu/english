@@ -1,0 +1,168 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Button from '../../components/Button.astro';
+import CategoryCard from '../../components/CategoryCard.astro';
+import ProgressBar from '../../components/ProgressBar.astro';
+import VocabularyCard from '../../components/VocabularyCard.astro';
+import T from '../../components/T.astro';
+import { categories, getCategory } from '../../data/categories';
+import { getWordsByCategory, toClientWord } from '../../data/vocabulary';
+import type { CategorySlug } from '../../types';
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { slug: c.slug } }));
+}
+
+const slug = Astro.params.slug as CategorySlug;
+const category = getCategory(slug);
+if (!category) throw new Error(`Unknown category ${slug}`);
+const words = getWordsByCategory(slug);
+const first = words[0]!;
+const idx = categories.findIndex((c) => c.slug === slug);
+const others = [1, 2, 3].map((n) => categories[(idx + n) % categories.length]!);
+const lessonData = { category: slug, words: words.map(toClientWord) };
+---
+<MainLayout
+  title={`${category.name.vi} · ${category.name.en} – Flashcards`}
+  description={`Học ${words.length} từ vựng tiếng Anh chủ đề ${category.name.vi} (${category.name.en}) bằng thẻ từ có hình ảnh, phiên âm và phát âm: ${words
+    .slice(0, 6)
+    .map((w) => w.english)
+    .join(', ')}…`}
+  ogImage="/images/og-image.png"
+>
+  <section style={`background:linear-gradient(180deg, ${category.tint} 0%, #fff 100%)`}>
+    <div class="container-page pb-6 pt-8 sm:pt-10">
+      <a href="/vocabulary" class="inline-flex items-center gap-1 rounded-lg font-bold text-ink-600 hover:text-brand-700">
+        <span aria-hidden="true">←</span> <T k="lesson.allTopics" />
+      </a>
+      <div class="mt-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div class="flex items-center gap-4">
+          <img src={`/images/illustrations/category-${slug}.svg`} alt="" width="72" height="72" class="size-16 rounded-2xl sm:size-18" />
+          <div>
+            <h1 class="text-h1 font-black">
+              <span class="i18n-vi" lang="vi">{category.name.vi}</span><span class="i18n-en" lang="en">{category.name.en}</span>
+            </h1>
+            <p class="font-bold" style={`color:${category.accent}`} lang="en">{category.name.en} · {words.length} words</p>
+          </div>
+        </div>
+        <Button href={`/quiz?category=${slug}`} variant="accent"><span aria-hidden="true">🎯</span> <T k="lesson.quizThis" /></Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-page pb-10" aria-label="Flashcards">
+    <div class="mx-auto max-w-xl">
+      <!-- Progress -->
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <div class="mb-1.5 flex justify-between text-sm font-extrabold text-ink-500">
+            <span data-fc-position-text><T k="lesson.cardOf" vars={{ i: 1, n: words.length }} /></span>
+          </div>
+          <ProgressBar id="fc-position" label="Card position" value={1} max={words.length} color="var(--color-brand-500)" size="sm" />
+        </div>
+        <div>
+          <div class="mb-1.5 flex justify-between text-sm font-extrabold text-ink-500">
+            <span data-fc-learned-text><T k="lesson.learnedOf" vars={{ i: 0, n: words.length }} /></span>
+          </div>
+          <ProgressBar id="fc-learned" label="Learned words" value={0} max={words.length} color={category.accent} size="sm" />
+        </div>
+      </div>
+
+      <!-- Flashcard -->
+      <div class="flashcard mt-6 h-[27rem] cursor-pointer select-none sm:h-[29rem]" data-flashcard aria-live="polite">
+        <div class="flashcard-inner">
+          <!-- Front -->
+          <div class="flashcard-face flashcard-front card flex flex-col items-center justify-center p-6 text-center" data-fc-front>
+            <span data-fc-learned-badge hidden class="badge absolute right-4 top-4 bg-leaf-100 text-leaf-700">✓ <T k="common.learned" /></span>
+            <img data-fc-image src={first.image} alt={first.english} width="200" height="200" class="size-40 sm:size-48" />
+            <p class="mt-4 text-5xl font-black tracking-tight text-ink-900" lang="en" data-fc-english>{first.english}</p>
+            <p class="mt-1 text-lg font-semibold text-ink-400" lang="en" data-fc-phonetic>{first.phonetic}</p>
+            <button type="button" class="btn btn-primary btn-sm mt-4" data-speak={first.english} data-fc-speak-word>
+              <span aria-hidden="true">🔊</span> <T k="common.listenWord" />
+            </button>
+            <p class="mt-4 text-sm font-bold text-ink-400"><span aria-hidden="true">👆</span> <T k="lesson.tapToFlip" /></p>
+          </div>
+          <!-- Back -->
+          <div
+            class="flashcard-face flashcard-back card flex flex-col items-center justify-center p-6 text-center"
+            style={`background:${category.tint}`}
+            data-fc-back
+            inert
+          >
+            <p class="text-sm font-black uppercase tracking-wider text-ink-500"><T k="lesson.meaning" /></p>
+            <p class="mt-1 text-4xl font-black text-brand-700" lang="vi" data-fc-vietnamese>{first.vietnamese}</p>
+            <p class="mt-1 text-lg font-bold text-ink-500" lang="en"><span data-fc-english-back>{first.english}</span></p>
+            <div class="mt-6 w-full rounded-2xl bg-white p-5 shadow-soft">
+              <p class="text-sm font-black uppercase tracking-wider text-ink-500"><T k="lesson.example" /></p>
+              <p class="mt-2 text-xl font-extrabold text-ink-900" lang="en" data-fc-example>{first.example}</p>
+              <p class="mt-1 text-ink-600" lang="vi" data-fc-example-vi>{first.exampleTranslation}</p>
+              <button type="button" class="btn btn-secondary btn-sm mt-4" data-speak={first.example} data-speak-rate="0.8" data-fc-speak-example>
+                <span aria-hidden="true">🔊</span> <T k="common.listenExample" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="mt-6 grid grid-cols-[auto_1fr_auto] items-center gap-3">
+        <button type="button" class="btn btn-secondary btn-icon size-14 rounded-full text-2xl" data-fc-prev aria-label="Thẻ trước" data-i18n-attrs="aria-label=lesson.prev">
+          <span aria-hidden="true">←</span>
+        </button>
+        <button type="button" class="btn btn-secondary" data-fc-flip aria-pressed="false">
+          <span aria-hidden="true">🔄</span> <T k="lesson.flip" />
+        </button>
+        <button type="button" class="btn btn-secondary btn-icon size-14 rounded-full text-2xl" data-fc-next aria-label="Thẻ tiếp" data-i18n-attrs="aria-label=lesson.next">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <button type="button" class="btn btn-success mt-3 w-full" data-fc-learn aria-pressed="false">
+        <span data-fc-learn-off><span aria-hidden="true">⭐</span> <T k="lesson.markLearned" /></span>
+        <span data-fc-learn-on hidden><T k="lesson.unmark" /></span>
+      </button>
+      <p class="mt-4 hidden text-center text-sm text-ink-400 md:block"><T k="lesson.keyboardHint" /></p>
+
+      <!-- Completion -->
+      <div data-fc-complete hidden class="mt-6 rounded-card border-2 border-leaf-200 bg-leaf-50 p-5 text-center">
+        <p class="text-lg font-black text-leaf-700"><T k="lesson.completeTitle" /></p>
+        <p class="mt-1 text-ink-600"><T k="lesson.completeText" /></p>
+        <Button href={`/quiz?category=${slug}`} variant="primary" class="mt-4"><T k="lesson.quizThis" /> →</Button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Word list -->
+  <section class="bg-ink-50 py-12" aria-labelledby="wordlist-title">
+    <div class="container-page">
+      <h2 id="wordlist-title" class="section-title"><T k="lesson.wordList" /></h2>
+      <ul class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        {
+          words.map((w, i) => (
+            <li>
+              <VocabularyCard word={w} jumpIndex={i} showExample />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="container-page py-12" aria-labelledby="other-title">
+    <h2 id="other-title" class="text-h3 font-black"><T k="lesson.otherTopics" /></h2>
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        others.map((c) => (
+          <li>
+            <CategoryCard category={c} wordIds={getWordsByCategory(c.slug).map((w) => w.id)} />
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <script type="application/json" id="lesson-data" set:html={JSON.stringify(lessonData).replace(/</g, '\\u003c')} />
+  <script>
+    import { initFlashcards } from '../../scripts/flashcards';
+    initFlashcards();
+  </script>
+</MainLayout>
