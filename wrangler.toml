@@ -4,6 +4,10 @@
 name = "english"
 compatibility_date = "2026-12-01"
 
+# Free URL: https://english.<account-subdomain>.workers.dev (+ preview URLs for branches)
+workers_dev = true
+preview_urls = true
+
 [assets]
 directory = "./dist"
 # Serve dist/404.html for unknown URLs and handle /page vs /page/ automatically.
