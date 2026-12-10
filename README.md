@@ -9,6 +9,8 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - Warm, natural pronunciation: about 2,100 pre-recorded MP3s (every word, example sentence and grammar sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
+- **Alphabet** (`/alphabet`): 26 letters with letter-name IPA, a recorded letter name, an example word with picture and audio, and a 10-round game (listen and pick the letter, match small to capital, pick the first letter of a word)
+- **IPA sounds** (`/ipa`): 45 American-English sounds grouped into short vowels, long vowels, diphthongs, r-vowels and consonants. Each card has an example word with the letters that make the sound highlighted, audio, and a Vietnamese pronunciation tip. A “read the IPA, pick the word” game draws on all 1000 words
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
 - A learning dashboard (words learned, lessons done, streak, last 7 days, recent activity, quiz history)
 - Vietnamese/English interface (Vietnamese by default)
@@ -96,6 +98,8 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── learning.astro          # /learning   (dashboard)
     │   ├── vocabulary/index.astro  # /vocabulary
     │   ├── vocabulary/[slug].astro # /vocabulary/<category>  (flashcards)
+    │   ├── alphabet.astro          # /alphabet
+    │   ├── ipa.astro               # /ipa
     │   ├── grammar/index.astro     # /grammar
     │   ├── grammar/[slug].astro    # /grammar/<lesson>  (rule, examples, practice)
     │   ├── quiz.astro              # /quiz  (?category=<slug> preselects a topic)
@@ -104,7 +108,8 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     ├── data/
     │   ├── categories.json + categories.ts
     │   ├── vocabulary/<category>.json + vocabulary.ts
-    │   └── grammar.ts              # grammar lessons, exercises and scene recipes
+    │   ├── grammar.ts              # grammar lessons, exercises and scene recipes
+    │   └── phonics.ts              # alphabet + IPA sound chart (example words checked at build)
     ├── i18n/ui.ts            # every interface string in vi + en
     ├── scripts/              # browser code (vanilla TS, bundled by Vite)
     │   ├── global.ts         # language switch, mobile menu, speak buttons, progress hydration
@@ -116,6 +121,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── flashcards.ts     # lesson page
     │   ├── quiz.ts           # quiz engine + UI
     │   ├── grammar-practice.ts # grammar exercises (choose / order / picture / speak)
+    │   ├── pick-game.ts      # small reusable 4-option game (alphabet + IPA pages)
     │   ├── dashboard.ts      # /learning
     │   └── toast.ts
     ├── styles/global.css     # design tokens (@theme) + component classes
@@ -189,6 +195,10 @@ The new page `/vocabulary/musical-instruments` is generated automatically, and t
 4. Run `npm run validate && npm run check`. The validator checks gaps, answers, pictures and audio.
 
 The page `/grammar/<slug>` is generated automatically. A lesson counts as **completed** at 70% or higher. A skipped speaking exercise is not counted, so children without a microphone are never penalised. The best score is stored in LocalStorage (`grammar` in `ek:progress:v1`) and shown on the lesson cards and the dashboard.
+
+## 6a-2. Alphabet and IPA data
+
+`src/data/phonics.ts` holds the alphabet (letter, letter-name IPA, the text the TTS reads such as `"Bee."`, and an example word) and the IPA chart (symbol, example word, the letters to highlight, and a Vietnamese/English tip). Example words must exist in the vocabulary. At build time, the pages check that each word exists, that its IPA contains the symbol, and that the highlighted letters are in the word. Letter-name recordings are saved to `public/audio/alphabet/<letter>.mp3` by `tools/tts`.
 
 ## 6b. Pronunciation audio
 

@@ -1,0 +1,48 @@
+---
+/** Shell for src/scripts/pick-game.ts */
+import T from './T.astro';
+import type { UIKey } from '../i18n/ui';
+
+interface Props {
+  id: string;
+  title: UIKey;
+  lead: UIKey;
+  icon: string;
+}
+const { id, title, lead, icon } = Astro.props;
+---
+<section id={id} class="scroll-mt-24" data-pick-game aria-labelledby={`${id}-title`}>
+  <div data-pg-screen="intro" class="card p-6 text-center sm:p-8">
+    <p class="text-5xl" aria-hidden="true">{icon}</p>
+    <h2 id={`${id}-title`} class="mt-3 text-h2 font-black"><T k={title} /></h2>
+    <p class="mx-auto mt-2 max-w-lg text-lead text-ink-600"><T k={lead} /></p>
+    <button type="button" class="btn btn-primary btn-lg mt-5" data-pg-start><T k="grammar.start" /> <span aria-hidden="true">🚀</span></button>
+  </div>
+
+  <div data-pg-screen="play" hidden class="card p-5 sm:p-8">
+    <div class="flex items-center justify-between gap-3 text-sm font-extrabold text-ink-500">
+      <span data-pg-counter></span>
+      <span class="badge bg-sun-100 text-sm text-sun-700" data-pg-score></span>
+    </div>
+    <div class="mt-3 h-2.5 overflow-hidden rounded-full bg-ink-100">
+      <div data-pg-bar class="h-full rounded-full bg-brand-500 transition-[width] duration-500" style="width:0%"></div>
+    </div>
+    <div class="mt-6 text-center" data-pg-prompt></div>
+    <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4" role="group" aria-label="Answers" data-pg-options></div>
+    <div class="mt-6" aria-live="polite">
+      <div data-pg-feedback hidden class="flex flex-col items-start justify-between gap-3 rounded-2xl p-4 sm:flex-row sm:items-center">
+        <div data-pg-feedback-text></div>
+        <button type="button" class="btn btn-primary shrink-0" data-pg-next></button>
+      </div>
+    </div>
+  </div>
+
+  <div data-pg-screen="result" hidden class="card p-6 text-center sm:p-10">
+    <p class="text-6xl" aria-hidden="true">🏆</p>
+    <p class="mt-3 text-h3 font-black"><T k="quiz.resultTitle" /></p>
+    <p class="mt-2 text-lead font-bold text-ink-700" data-pg-result-score></p>
+    <div class="mt-3 flex justify-center gap-2 text-4xl" aria-hidden="true" data-pg-result-stars></div>
+    <p class="mt-3 text-lg font-extrabold text-brand-700" data-pg-result-message></p>
+    <button type="button" class="btn btn-primary btn-lg mt-6" data-pg-start><span aria-hidden="true">🔁</span> <T k="quiz.retry" /></button>
+  </div>
+</section>

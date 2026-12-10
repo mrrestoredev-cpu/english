@@ -36,7 +36,7 @@ if (menuBtn && menu) {
       menuBtn.focus();
     }
   });
-  window.matchMedia('(min-width: 1024px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
+  window.matchMedia('(min-width: 1280px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
 }
 
 /* ---------- Pronunciation buttons ---------- */

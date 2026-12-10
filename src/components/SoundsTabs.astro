@@ -1,0 +1,27 @@
+---
+import T from './T.astro';
+interface Props {
+  active: 'alphabet' | 'ipa';
+}
+const { active } = Astro.props;
+const tabs = [
+  { id: 'alphabet', href: '/alphabet', key: 'sounds.tabAlphabet' as const, icon: '🔤' },
+  { id: 'ipa', href: '/ipa', key: 'sounds.tabIpa' as const, icon: '🗣️' },
+];
+---
+<nav aria-label="Sounds" class="inline-flex rounded-full bg-white p-1 shadow-soft">
+  {
+    tabs.map((t) => (
+      <a
+        href={t.href}
+        aria-current={t.id === active ? 'page' : undefined}
+        class:list={[
+          'inline-flex min-h-10 items-center gap-1.5 rounded-full px-4 font-extrabold transition',
+          t.id === active ? 'bg-brand-600 text-white' : 'text-ink-600 hover:text-brand-700',
+        ]}
+      >
+        <span aria-hidden="true">{t.icon}</span> <T k={t.key} />
+      </a>
+    ))
+  }
+</nav>

@@ -15,6 +15,7 @@ export const ui = {
   'nav.vocabulary': { vi: 'Từ vựng', en: 'Vocabulary' },
   'nav.quiz': { vi: 'Đố vui', en: 'Quiz' },
   'nav.grammar': { vi: 'Ngữ pháp', en: 'Grammar' },
+  'nav.sounds': { vi: 'Phát âm', en: 'Sounds' },
   'nav.parents': { vi: 'Phụ huynh', en: 'Parents' },
   'nav.menu': { vi: 'Mở menu', en: 'Open menu' },
   'nav.close': { vi: 'Đóng menu', en: 'Close menu' },
@@ -159,6 +160,38 @@ export const ui = {
   'lesson.learnedToast': { vi: 'Giỏi lắm! Đã thuộc “{word}”', en: 'Great job! You learned “{word}”' },
   'lesson.goToCard': { vi: 'Mở thẻ {word}', en: 'Open card {word}' },
   'lesson.otherTopics': { vi: 'Chủ đề khác', en: 'Other topics' },
+
+  // Alphabet & IPA
+  'sounds.tabAlphabet': { vi: 'Bảng chữ cái', en: 'Alphabet' },
+  'sounds.tabIpa': { vi: 'Phiên âm IPA', en: 'IPA sounds' },
+  'alphabet.title': { vi: 'Bảng chữ cái tiếng Anh', en: 'The English alphabet' },
+  'alphabet.lead': {
+    vi: '26 chữ cái, mỗi chữ có cách đọc tên, phiên âm và một từ ví dụ. Bấm loa để nghe nhé!',
+    en: '26 letters, each with its name, IPA and an example word. Tap the speaker to listen!',
+  },
+  'alphabet.vowelNote': { vi: 'Chữ màu cam là nguyên âm: A, E, I, O, U. Các chữ còn lại là phụ âm.', en: 'Orange letters are vowels: A, E, I, O, U. The others are consonants.' },
+  'alphabet.letter': { vi: 'Chữ', en: 'Letter' },
+  'alphabet.word': { vi: 'Từ', en: 'Word' },
+  'alphabet.gameTitle': { vi: 'Trò chơi chữ cái', en: 'Alphabet game' },
+  'alphabet.gameLead': { vi: 'Nghe tên chữ cái hoặc nhìn chữ thường, rồi chọn chữ đúng. 10 câu!', en: 'Listen to a letter or look at a small letter, then pick the right one. 10 rounds!' },
+  'alphabet.qListen': { vi: 'Nghe và chọn chữ cái đúng:', en: 'Listen and choose the letter:' },
+  'alphabet.qUpper': { vi: 'Chữ in hoa của chữ này là gì?', en: 'Which capital letter is this?' },
+  'alphabet.qFirst': { vi: 'Từ này bắt đầu bằng chữ cái nào?', en: 'Which letter does this word start with?' },
+  'ipa.title': { vi: 'Phiên âm quốc tế IPA', en: 'IPA – the sounds of English' },
+  'ipa.lead': {
+    vi: 'IPA giúp bé đọc đúng mọi từ mới. Dưới đây là {n} âm của tiếng Anh – bấm vào từng thẻ để nghe từ ví dụ.',
+    en: 'IPA helps you read any new word. Here are {n} English sounds – tap a card to hear the example word.',
+  },
+  'ipa.howTo': { vi: 'Cách đọc phiên âm', en: 'How to read IPA' },
+  'ipa.accent': { vi: 'Phiên âm theo giọng Anh – Mỹ, giống phần Từ vựng của English Kids.', en: 'American English IPA, the same as in the vocabulary lessons.' },
+  'ipa.example': { vi: 'Ví dụ', en: 'Example' },
+  'ipa.gameTitle': { vi: 'Đọc phiên âm, chọn từ', en: 'Read the IPA' },
+  'ipa.gameLead': { vi: 'Nhìn phiên âm và chọn đúng từ tiếng Anh. Luyện đọc IPA với 1000 từ!', en: 'Look at the IPA and pick the English word. Practise with 1000 words!' },
+  'ipa.qRead': { vi: 'Phiên âm này là của từ nào?', en: 'Which word has this IPA?' },
+  'ipa.parentsTip': {
+    vi: 'Mẹo cho phụ huynh: không cần học thuộc tất cả các âm. Hãy cho bé nghe – nhìn – nói theo từng thẻ, mỗi ngày vài âm.',
+    en: 'Tip for parents: no need to memorise every sound. Listen, look and repeat a few cards each day.',
+  },
 
   // Grammar
   'grammar.title': { vi: 'Ngữ pháp tiếng Anh', en: 'English grammar' },

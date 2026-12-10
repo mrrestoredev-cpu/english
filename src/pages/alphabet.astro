@@ -1,0 +1,144 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import PickGame from '../components/PickGame.astro';
+import SoundsTabs from '../components/SoundsTabs.astro';
+import T from '../components/T.astro';
+import { alphabet, letterAudio } from '../data/phonics';
+import { audioFor, vocabulary } from '../data/vocabulary';
+
+const byWord = new Map(vocabulary.map((w) => [w.english, w]));
+const letters = alphabet.map((l) => {
+  const w = byWord.get(l.word);
+  if (!w) throw new Error(`alphabet: example word "${l.word}" is not in the vocabulary`);
+  if (!w.english.toUpperCase().startsWith(l.upper)) throw new Error(`alphabet: "${l.word}" does not start with ${l.upper}`);
+  return { ...l, lower: l.upper.toLowerCase(), audio: letterAudio(l), w, wordAudio: audioFor(w).word };
+});
+const gameData = letters.map((l) => ({
+  upper: l.upper,
+  say: l.say,
+  audio: l.audio,
+  word: l.w.english,
+  image: l.w.image,
+  wordAudio: l.wordAudio,
+}));
+---
+<MainLayout
+  title="Bảng chữ cái tiếng Anh · The Alphabet"
+  description="Học 26 chữ cái tiếng Anh cho trẻ em: cách đọc tên chữ, phiên âm IPA, từ ví dụ có hình và giọng đọc, kèm trò chơi nghe và chọn chữ cái."
+>
+  <section class="bg-gradient-to-b from-tangerine-50 to-white">
+    <div class="container-page py-10 sm:py-14">
+      <SoundsTabs active="alphabet" />
+      <h1 class="mt-6 text-h1 font-black"><T k="alphabet.title" /></h1>
+      <p class="section-lead"><T k="alphabet.lead" /></p>
+      <p class="mt-3 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-sm font-bold text-ink-600 shadow-soft">
+        <span class="font-black text-tangerine-600">A E I O U</span> · <T k="alphabet.vowelNote" />
+      </p>
+    </div>
+  </section>
+
+  <section class="container-page pb-12" aria-label="Letters">
+    <ul class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+      {
+        letters.map((l) => (
+          <li class="card card-hover flex flex-col items-center p-4 text-center" id={`letter-${l.lower}`}>
+            <p class:list={['text-6xl font-black leading-none tracking-tight', l.vowel ? 'text-tangerine-500' : 'text-brand-600']} lang="en">
+              {l.upper}
+              <span class="text-5xl opacity-80">{l.lower}</span>
+            </p>
+            <p class="mt-1 text-sm font-semibold text-ink-400" lang="en">{l.name}</p>
+            <img src={l.w.image} alt="" width="96" height="96" loading="lazy" class="mt-3 size-20" />
+            <p class="mt-2 font-extrabold text-ink-800" lang="en">
+              <span class:list={[l.vowel ? 'text-tangerine-600' : 'text-brand-700']}>{l.w.english.slice(0, 1)}</span>
+              {l.w.english.slice(1)}
+            </p>
+            <p class="text-sm text-ink-500" lang="vi">{l.w.vietnamese}</p>
+            <div class="mt-3 flex gap-2">
+              <button
+                type="button"
+                class="btn btn-primary btn-sm px-3"
+                data-speak={l.say}
+                data-audio={l.audio}
+                aria-label={`Letter ${l.upper}`}
+              >
+                🔊 <T k="alphabet.letter" />
+              </button>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm px-3"
+                data-speak={l.w.english}
+                data-audio={l.wordAudio}
+                aria-label={`Word ${l.w.english}`}
+              >
+                🔊 <T k="alphabet.word" />
+              </button>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <div class="container-page pb-16">
+    <div class="mx-auto max-w-2xl">
+      <PickGame id="alphabet-game" title="alphabet.gameTitle" lead="alphabet.gameLead" icon="🔤" />
+    </div>
+  </div>
+
+  <script type="application/json" id="alphabet-data" set:html={JSON.stringify(gameData).replace(/</g, '\\u003c')} />
+  <script>
+    import { initPickGame, type PickRound } from '../scripts/pick-game';
+    import { bi, escapeHtml } from '../scripts/i18n';
+    import { say } from '../scripts/speech';
+    import { shuffle } from '../scripts/quiz';
+
+    interface L {
+      upper: string;
+      say: string;
+      audio: string;
+      word: string;
+      image: string;
+      wordAudio: string;
+    }
+    const letters = JSON.parse(document.getElementById('alphabet-data')!.textContent!) as L[];
+    const root = document.querySelector<HTMLElement>('[data-pick-game]')!;
+
+    const options = (answer: L, fmt: (l: L) => string) => {
+      const opts = shuffle([answer, ...shuffle(letters.filter((x) => x !== answer)).slice(0, 3)]);
+      return { options: opts.map((o) => ({ html: fmt(o), lang: 'en' })), answer: opts.indexOf(answer) };
+    };
+    const replayBtn = (l: L) =>
+      `<button type="button" class="btn btn-primary btn-lg size-24 rounded-full text-4xl" data-speak="${escapeHtml(l.say)}" data-audio="${escapeHtml(l.audio)}" aria-label="Play">🔊</button>`;
+
+    initPickGame(root, {
+      rounds: 10,
+      makeRounds: (n) =>
+        shuffle(letters)
+          .slice(0, n)
+          .map((l, i): PickRound => {
+            const type = i % 3;
+            if (type === 0) {
+              return {
+                prompt: `<p class="font-extrabold text-ink-700">${bi('alphabet.qListen')}</p><div class="mt-4 flex justify-center">${replayBtn(l)}</div>`,
+                ...options(l, (o) => `${o.upper}${o.upper.toLowerCase()}`),
+                onShow: () => window.setTimeout(() => say(l.say, l.audio), 300),
+                explain: `<p class="mt-1 text-ink-700" lang="en"><b>${l.upper}${l.upper.toLowerCase()}</b> – ${escapeHtml(l.word)}</p>`,
+              };
+            }
+            if (type === 1) {
+              return {
+                prompt: `<p class="font-extrabold text-ink-700">${bi('alphabet.qUpper')}</p><p class="mt-3 text-8xl font-black text-brand-600" lang="en">${l.upper.toLowerCase()}</p>`,
+                ...options(l, (o) => o.upper),
+                onAnswer: () => say(l.say, l.audio),
+              };
+            }
+            return {
+              prompt: `<p class="font-extrabold text-ink-700">${bi('alphabet.qFirst')}</p><img src="${escapeHtml(l.image)}" alt="" width="128" height="128" class="mx-auto mt-3 size-28" /><p class="mt-1 text-2xl font-black" lang="en">_${escapeHtml(l.word.slice(1))}</p>`,
+              ...options(l, (o) => o.upper),
+              onAnswer: () => say(l.word, l.wordAudio),
+              explain: `<p class="mt-1 text-ink-700" lang="en"><b>${escapeHtml(l.word)}</b></p>`,
+            };
+          }),
+    });
+  </script>
+</MainLayout>

@@ -80,6 +80,10 @@ for (const file of readdirSync(vocabDir).filter((f) => f.endsWith('.json')).sort
     jobs.push({ key: `${base}-example.mp3`, text: w.example, speed: SENTENCE_SPEED });
   }
 }
+const phonics = await import('../../src/data/phonics.ts');
+for (const l of phonics.alphabet) {
+  jobs.push({ key: phonics.letterAudio(l).replace(/^\/audio\//, ''), text: l.say, speed: WORD_SPEED });
+}
 const grammar = await import('../../src/data/grammar.ts');
 for (const sentence of grammar.allGrammarSentences()) {
   jobs.push({ key: grammar.sentenceAudio(sentence).replace(/^\/audio\//, ''), text: sentence, speed: SENTENCE_SPEED });
