@@ -86,6 +86,74 @@ for (const c of categories) {
 }
 console.log(`Generated ${count} vocabulary images and ${categories.length} category images.`);
 
+/* ---------- Grammar scenes (recipes live in src/data/grammar.ts) ---------- */
+function text(e, x, y, size) {
+  return `<text x="${x}" y="${y}" font-size="${size}" text-anchor="middle" dominant-baseline="central" font-family="${EMOJI_FONT}">${e}</text>`;
+}
+const COUNT_LAYOUT = {
+  1: { size: 104, pts: [[120, 126]] },
+  2: { size: 80, pts: [[74, 126], [166, 126]] },
+  3: { size: 62, pts: [[58, 126], [120, 126], [182, 126]] },
+  4: { size: 60, pts: [[82, 88], [158, 88], [82, 166], [158, 166]] },
+  5: { size: 52, pts: [[58, 90], [120, 90], [182, 90], [88, 166], [152, 166]] },
+};
+function sceneArt(sc, accent) {
+  switch (sc.kind) {
+    case 'emoji':
+      return emojiArt(sc.emoji);
+    case 'count': {
+      const l = COUNT_LAYOUT[Math.min(5, Math.max(1, sc.n))];
+      return l.pts.map(([x, y]) => text(sc.emoji, x, y, l.size)).join('');
+    }
+    case 'place':
+      if (sc.pos === 'on') return text(sc.ref, 120, 172, 100) + text(sc.obj, 120, 78, 62);
+      if (sc.pos === 'in' && sc.ref === '📦') {
+        // Open cardboard box drawn as shapes: back wall → object → front panel.
+        return `<path d="M58 132 L74 104 L166 104 L182 132 Z" fill="#92400E"/>` +
+          text(sc.obj, 120, 112, 66) +
+          `<path d="M58 132 L32 104" stroke="#B45309" stroke-width="12" stroke-linecap="round"/>
+<path d="M182 132 L208 104" stroke="#B45309" stroke-width="12" stroke-linecap="round"/>
+<rect x="56" y="128" width="128" height="76" rx="6" fill="#D97706"/>
+<rect x="108" y="128" width="24" height="76" fill="#FCD34D" fill-opacity=".55"/>`;
+      }
+      if (sc.pos === 'in') return text(sc.obj, 120, 104, 72) + text(sc.ref, 120, 160, 108);
+      return text(sc.ref, 120, 88, 104) + text(sc.obj, 120, 196, 52);
+    case 'point': {
+      const n = Math.min(3, sc.n);
+      if (sc.far) {
+        const xs = [[176], [160, 196], [146, 178, 210]][n - 1];
+        return `<path d="M0 196 Q120 168 240 190 L240 240 L0 240 Z" fill="#BBF7D0"/>
+<path d="M78 150 L150 84" stroke="${accent}" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>` +
+          xs.map((x) => text(sc.emoji, x, 64, 34)).join('') + text('👉', 50, 168, 56);
+      }
+      const near = [{ size: 92, xs: [150] }, { size: 66, xs: [124, 186] }, { size: 50, xs: [110, 156, 202] }][n - 1];
+      return near.xs.map((x) => text(sc.emoji, x, 122, near.size)).join('') + text('👉', 44, 124, 50);
+    }
+    case 'ability': {
+      const badge = sc.ok
+        ? `<circle cx="182" cy="182" r="24" fill="#22C55E"/><path d="M170 182l8 8 16-17" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`
+        : `<circle cx="182" cy="182" r="24" fill="#EF4444"/><path d="M172 172l20 20M192 172l-20 20" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`;
+      return text(sc.emoji, 116, 116, 104) + badge;
+    }
+    case 'pair':
+      return text(sc.a, 82, 126, 86) + text(sc.b, 170, 146, 62);
+    default:
+      throw new Error(`Unknown scene ${JSON.stringify(sc)}`);
+  }
+}
+try {
+  const grammar = await import('../src/data/grammar.ts');
+  const scenes = grammar.allGrammarScenes();
+  mkdirSync(join(pub, 'images/grammar'), { recursive: true });
+  for (const { scene, src, accent, tint } of scenes) {
+    writeFileSync(join(pub, src), frame(tint, accent, sceneArt(scene, accent), scene.kind));
+  }
+  console.log(`Generated ${scenes.length} grammar scene images.`);
+} catch (err) {
+  console.error('Grammar scenes failed (needs Node 22.18+ for .ts imports):', err.message);
+  process.exitCode = 1;
+}
+
 /* ---------- Social preview + touch icon (PNG, needs `sharp`, bundled with Astro) ---------- */
 try {
   const { default: sharp } = await import('sharp');

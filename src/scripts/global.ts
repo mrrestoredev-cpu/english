@@ -5,7 +5,7 @@
  *  - [data-speak] pronunciation buttons
  *  - hydrating progress UI ([data-learned-badge], [data-cat-progress])
  */
-import { applyI18nAttrs, getLang, setLang } from './i18n';
+import { applyI18nAttrs, bi, getLang, setLang } from './i18n';
 import { isSpeechSupported, say } from './speech';
 import { loadProgress, PROGRESS_EVENT } from './progress';
 import type { ProgressState } from '../types';
@@ -36,7 +36,7 @@ if (menuBtn && menu) {
       menuBtn.focus();
     }
   });
-  window.matchMedia('(min-width: 768px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
+  window.matchMedia('(min-width: 1024px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
 }
 
 /* ---------- Pronunciation buttons ---------- */
@@ -77,6 +77,21 @@ function hydrate(state: ProgressState) {
     if (fill) fill.style.width = `${pct}%`;
     el.querySelectorAll<HTMLElement>('[data-progress-text]').forEach((t) => (t.textContent = `${done}/${ids.length}`));
     el.querySelector<HTMLElement>('[data-complete-badge]')?.toggleAttribute('hidden', !(ids.length && done === ids.length));
+  });
+
+  document.querySelectorAll<HTMLElement>('[data-grammar-status]').forEach((el) => {
+    const r = state.grammar[el.dataset.grammarStatus ?? ''];
+    el.classList.remove('bg-ink-100', 'text-ink-500', 'bg-leaf-100', 'text-leaf-700', 'bg-sun-100', 'text-sun-700');
+    if (!r) {
+      el.classList.add('bg-ink-100', 'text-ink-500');
+      el.innerHTML = bi('grammar.notStarted');
+    } else if (r.completed) {
+      el.classList.add('bg-leaf-100', 'text-leaf-700');
+      el.innerHTML = `✓ ${bi('common.completed')} · ${r.best}/${r.total}`;
+    } else {
+      el.classList.add('bg-sun-100', 'text-sun-700');
+      el.innerHTML = `${bi('grammar.inProgress')} · ${r.best}/${r.total}`;
+    }
   });
 }
 

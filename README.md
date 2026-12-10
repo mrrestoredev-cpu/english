@@ -8,6 +8,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - Flashcards: flip, previous/next, swipe, keyboard shortcuts, "mark as learned"
 - Warm, natural pronunciation: 226 pre-recorded MP3s (every word and example sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
+- Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
 - A learning dashboard (words learned, lessons done, streak, last 7 days, recent activity, quiz history)
 - Vietnamese/English interface (Vietnamese by default)
@@ -78,6 +79,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 │   └── images/
 │       ├── logo.svg, og-image.png, apple-touch-icon.png
 │       ├── illustrations/    # hero.svg + category-<slug>.svg
+│       ├── grammar/          # generated scene SVGs (count, in/on/under, near/far, can ✓/✗…)
 │       └── vocabulary/<category>/<word>.svg   # 113 generated illustrations
 │   └── audio/<category>/<word>[-example].mp3  # 226 natural-voice recordings + manifest.json
 ├── tools/tts/                # offline voice generator (own package.json, not installed by the site build)
@@ -93,12 +95,15 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── learning.astro          # /learning   (dashboard)
     │   ├── vocabulary/index.astro  # /vocabulary
     │   ├── vocabulary/[slug].astro # /vocabulary/<category>  (flashcards)
+    │   ├── grammar/index.astro     # /grammar
+    │   ├── grammar/[slug].astro    # /grammar/<lesson>  (rule, examples, practice)
     │   ├── quiz.astro              # /quiz  (?category=<slug> preselects a topic)
     │   ├── parents.astro           # /parents
     │   └── 404.astro
     ├── data/
     │   ├── categories.json + categories.ts
-    │   └── vocabulary/<category>.json + vocabulary.ts
+    │   ├── vocabulary/<category>.json + vocabulary.ts
+    │   └── grammar.ts              # grammar lessons, exercises and scene recipes
     ├── i18n/ui.ts            # every interface string in vi + en
     ├── scripts/              # browser code (vanilla TS, bundled by Vite)
     │   ├── global.ts         # language switch, mobile menu, speak buttons, progress hydration
@@ -109,6 +114,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── pronunciation.ts  # pure grading logic (normalise, homophones, LCS alignment)
     │   ├── flashcards.ts     # lesson page
     │   ├── quiz.ts           # quiz engine + UI
+    │   ├── grammar-practice.ts # grammar exercises (choose / order / picture / speak)
     │   ├── dashboard.ts      # /learning
     │   └── toast.ts
     ├── styles/global.css     # design tokens (@theme) + component classes
@@ -170,9 +176,22 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 
 The new page `/vocabulary/transport` is generated automatically, and the category appears in the homepage, vocabulary page, dashboard and quiz.
 
+## 6a. How to add a grammar lesson
+
+1. Add a lesson object to `grammarLessons` in `src/data/grammar.ts`. The `GrammarLesson` type in `src/types/index.ts` documents every field.
+   - Wrap words in `**…**` to highlight them in `explain`, `tip`, table cells and examples.
+   - In a `choose` exercise, `___` marks the gap and `answer` must be one of `options`.
+   - In a `picture` exercise, the **first** picture is the correct one; the order is shuffled at runtime.
+   - A picture is either a vocabulary image path, such as `V('animals', 'cat')`, or a scene. The scene helpers are `count('🍎', 3)`, `place('🐱', 'in', '📦')`, `near('🎒')`, `far('⛰️', 3)`, `can('🐟', true)`, `emoji('😊')` and `{ kind: 'pair', a: '👧', b: '🐱' }`.
+2. Run `npm run images` to render the scene SVGs to `public/images/grammar/`.
+3. Run `cd tools/tts && npm run generate` to record the new sentences to `public/audio/sentences/`.
+4. Run `npm run validate && npm run check`. The validator checks gaps, answers, pictures and audio.
+
+The page `/grammar/<slug>` is generated automatically. A lesson counts as **completed** at 70% or higher. A skipped speaking exercise is not counted, so children without a microphone are never penalised. The best score is stored in LocalStorage (`grammar` in `ek:progress:v1`) and shown on the lesson cards and the dashboard.
+
 ## 6b. Pronunciation audio
 
-The recordings are made offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, so the audio can be published freely) through `kokoro-js`. Nothing is called at runtime, and the MP3s (about 2 MB in total, 48 kbps mono) are committed to the repo.
+The recordings cover every word and example sentence, plus every grammar sentence. They are made offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, so the audio can be published freely) through `kokoro-js`. Nothing is called at runtime, and the MP3s (about 2 MB in total, 48 kbps mono) are committed to the repo.
 
 ```bash
 cd tools/tts

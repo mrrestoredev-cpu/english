@@ -8,6 +8,7 @@ import { toast } from './toast';
 interface DashData {
   categories: { slug: CategorySlug; name: Localized; icon: string; wordIds: string[] }[];
   words: ClientWord[];
+  grammar: { slug: string; pattern: string }[];
 }
 
 function timeAgo(iso: string): string {
@@ -45,7 +46,7 @@ export function initDashboard(): void {
     q('[data-stat="lessons"]').textContent = String(lessons.length);
     q('[data-stat="streak"]').textContent = String(getStreak(state));
     q('[data-stat="today"]').textContent = String(today.words);
-    q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes, spoken: today.spoken });
+    q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes, grammar: today.grammar, spoken: today.spoken });
 
     // Continue learning: last studied topic if not finished, else first unfinished topic.
     const lastWord = state.recentWords.map((id) => wordById.get(id)).find(Boolean);
@@ -70,7 +71,7 @@ export function initDashboard(): void {
         const [y, m, d] = date.split('-').map(Number);
         const label = new Date(y!, m! - 1, d!).toLocaleDateString(locale, { weekday: 'short' });
         const h = Math.round((stat.words / max) * 100);
-        const active = stat.words + stat.studied + stat.quizzes + stat.spoken > 0;
+        const active = stat.words + stat.studied + stat.quizzes + stat.spoken + stat.grammar > 0;
         return `<div class="flex h-full flex-col items-center justify-end gap-1.5">
           <span class="text-xs font-black text-ink-600">${stat.words || ''}</span>
           <div class="w-full max-w-10 rounded-t-xl ${active ? 'bg-brand-500' : 'bg-ink-100'}" style="height:${Math.max(h, 6)}%" title="${date}: ${stat.words}"></div>
@@ -104,6 +105,11 @@ export function initDashboard(): void {
           const w = wordById.get(a.ref);
           if (!w) return '';
           text = bi('learning.activityWord', { word: w.english });
+        } else if (a.type === 'grammar') {
+          icon = '🧩';
+          const g = data.grammar.find((x) => x.slug === a.ref);
+          if (!g) return '';
+          text = bi('learning.activityGrammar', { topic: g.pattern, score: a.detail ?? '' });
         } else if (a.type === 'lesson') {
           icon = '🏅';
           const c = catBySlug.get(a.ref as CategorySlug);
@@ -127,6 +133,10 @@ export function initDashboard(): void {
         </li>`;
       })
       .join('');
+
+    // Grammar
+    const doneGrammar = data.grammar.filter((g) => state.grammar[g.slug]?.completed).length;
+    q('[data-grammar-progress]').innerHTML = bi('learning.grammarProgress', { done: doneGrammar, total: data.grammar.length });
 
     // Quiz history
     const quizzes = state.quizHistory.slice(0, 5);

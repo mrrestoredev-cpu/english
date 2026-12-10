@@ -8,7 +8,7 @@
  * Future: this module is the single place to swap for a Cloudflare D1-backed
  * API (e.g. POST /api/progress) once accounts exist.
  */
-import type { ActivityEntry, CategorySlug, DailyStat, ProgressState, QuizResult } from '../types';
+import type { ActivityEntry, CategorySlug, DailyStat, GrammarResult, ProgressState, QuizResult } from '../types';
 
 export const PROGRESS_KEY = 'ek:progress:v1';
 export const PROGRESS_EVENT = 'ek:progress';
@@ -21,7 +21,7 @@ const MAX_DAYS = 120;
 let memoryState: ProgressState | null = null;
 
 export function defaultState(): ProgressState {
-  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {} };
+  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {}, grammar: {} };
 }
 
 /** Local calendar date as YYYY-MM-DD. */
@@ -59,7 +59,7 @@ export function sanitize(raw: unknown): ProgressState {
     s.activity = raw.activity
       .filter(
         (a): a is ActivityEntry =>
-          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
+          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
       )
       .slice(0, MAX_ACTIVITY);
   }
@@ -71,7 +71,15 @@ export function sanitize(raw: unknown): ProgressState {
         studied: isNum(stat.studied) ? Math.floor(stat.studied) : 0,
         quizzes: isNum(stat.quizzes) ? Math.floor(stat.quizzes) : 0,
         spoken: isNum(stat.spoken) ? Math.floor(stat.spoken) : 0,
+        grammar: isNum(stat.grammar) ? Math.floor(stat.grammar) : 0,
       };
+    }
+  }
+  if (isObj(raw.grammar)) {
+    for (const [slug, r] of Object.entries(raw.grammar)) {
+      if (/^[a-z0-9-]{1,40}$/.test(slug) && isObj(r) && isNum(r.best) && isNum(r.total) && r.total > 0 && r.best <= r.total && isDate(r.at)) {
+        s.grammar[slug] = { best: r.best, total: r.total, completed: r.completed === true, at: r.at };
+      }
     }
   }
   return s;
@@ -113,7 +121,7 @@ function update(fn: (s: ProgressState) => void): ProgressState {
 
 function today(s: ProgressState): DailyStat {
   const k = dateKey();
-  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0, spoken: 0 });
+  return (s.daily[k] ??= { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 });
 }
 
 function log(s: ProgressState, entry: Omit<ActivityEntry, 'at'>): void {
@@ -185,7 +193,7 @@ export function addQuizResult(category: CategorySlug | 'all', score: number, tot
   return result;
 }
 
-const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes + d.spoken > 0;
+const isActiveDay = (d?: DailyStat) => !!d && d.words + d.studied + d.quizzes + d.spoken + d.grammar > 0;
 
 /** Consecutive active days ending today (or yesterday, so the streak isn't lost before today's lesson). */
 export function getStreak(s: ProgressState = loadProgress(), now: Date = new Date()): number {
@@ -200,7 +208,7 @@ export function getStreak(s: ProgressState = loadProgress(), now: Date = new Dat
 }
 
 export function getTodayStats(s: ProgressState = loadProgress()): DailyStat {
-  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0 };
+  return s.daily[dateKey()] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 };
 }
 
 /** Learned words per day for the last `days` days (oldest first). */
@@ -210,10 +218,32 @@ export function getLastDays(days = 7, s: ProgressState = loadProgress()): { date
   d.setDate(d.getDate() - (days - 1));
   for (let i = 0; i < days; i++) {
     const k = dateKey(d);
-    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0 } });
+    out.push({ date: k, stat: s.daily[k] ?? { words: 0, studied: 0, quizzes: 0, spoken: 0, grammar: 0 } });
     d.setDate(d.getDate() + 1);
   }
   return out;
+}
+
+export const GRAMMAR_PASS = 0.7;
+
+/** Save a finished grammar practice; keeps the best score per lesson. */
+export function addGrammarResult(slug: string, score: number, total: number): GrammarResult {
+  let result!: GrammarResult;
+  update((s) => {
+    const prev = s.grammar[slug];
+    const passed = total > 0 && score / total >= GRAMMAR_PASS;
+    const better = !prev || score / total > prev.best / prev.total;
+    result = {
+      best: better ? score : prev.best,
+      total: better ? total : prev.total,
+      completed: passed || !!prev?.completed,
+      at: new Date().toISOString(),
+    };
+    s.grammar[slug] = result;
+    today(s).grammar += 1;
+    log(s, { type: 'grammar', ref: slug, detail: `${score}/${total}` });
+  });
+  return result;
 }
 
 /** Count a speaking attempt that was graded correct (only real successes). */

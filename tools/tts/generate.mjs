@@ -68,28 +68,35 @@ if (args.has('--samples')) {
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
 let made = 0;
 let skipped = 0;
+
+/** All recordings: every vocabulary word + example, and every grammar sentence. */
+const jobs = [];
 for (const file of readdirSync(vocabDir).filter((f) => f.endsWith('.json')).sort()) {
   const items = JSON.parse(readFileSync(join(vocabDir, file), 'utf8'));
   for (const w of items) {
     const base = `${w.category}/${slugify(w.english)}`;
     // Ending a single word with "." gives a natural falling intonation.
-    const jobs = [
-      { key: `${base}.mp3`, text: `${w.english}.`, speed: WORD_SPEED },
-      { key: `${base}-example.mp3`, text: w.example, speed: SENTENCE_SPEED },
-    ];
-    for (const job of jobs) {
-      const sig = hash(`${VOICE}|${job.speed}|${job.text}`);
-      const out = join(audioDir, job.key);
-      if (!args.has('--force') && manifest[job.key] === sig && existsSync(out)) {
-        skipped++;
-        continue;
-      }
-      await synth(job.text, job.speed, VOICE, out);
-      manifest[job.key] = sig;
-      made++;
-      process.stdout.write(`\r${made} generated (${job.key})                    `);
-    }
+    jobs.push({ key: `${base}.mp3`, text: `${w.english}.`, speed: WORD_SPEED });
+    jobs.push({ key: `${base}-example.mp3`, text: w.example, speed: SENTENCE_SPEED });
   }
+}
+const grammar = await import('../../src/data/grammar.ts');
+for (const sentence of grammar.allGrammarSentences()) {
+  jobs.push({ key: grammar.sentenceAudio(sentence).replace(/^\/audio\//, ''), text: sentence, speed: SENTENCE_SPEED });
+}
+
+for (const job of jobs) {
+  const sig = hash(`${VOICE}|${job.speed}|${job.text}`);
+  const out = join(audioDir, job.key);
+  if (!args.has('--force') && manifest[job.key] === sig && existsSync(out)) {
+    skipped++;
+    continue;
+  }
+  // Curly apostrophes confuse the phonemizer.
+  await synth(job.text.replace(/[’‘]/g, "'"), job.speed, VOICE, out);
+  manifest[job.key] = sig;
+  made++;
+  process.stdout.write(`\r${made} generated (${job.key})                    `);
 }
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
 rmSync(tmp, { recursive: true, force: true });

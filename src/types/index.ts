@@ -52,7 +52,7 @@ export interface VocabularyItem {
 /* ---------- Progress / LocalStorage ---------- */
 
 export interface ActivityEntry {
-  type: 'word' | 'lesson' | 'quiz';
+  type: 'word' | 'lesson' | 'quiz' | 'grammar';
   /** word id, category slug or quiz id */
   ref: string;
   /** ISO timestamp */
@@ -78,6 +78,8 @@ export interface DailyStat {
   quizzes: number;
   /** speaking attempts graded correct that day */
   spoken: number;
+  /** grammar practice sessions finished that day */
+  grammar: number;
 }
 
 export interface ProgressState {
@@ -89,4 +91,53 @@ export interface ProgressState {
   activity: ActivityEntry[];
   /** Keyed by local date YYYY-MM-DD */
   daily: Record<string, DailyStat>;
+  /** Best grammar practice result per lesson slug */
+  grammar: Record<string, GrammarResult>;
+}
+
+export interface GrammarResult {
+  best: number;
+  total: number;
+  /** passed with ≥ 70 % at least once */
+  completed: boolean;
+  at: string;
+}
+
+/* ---------- Grammar ---------- */
+
+/** Illustration recipe rendered to SVG by scripts/generate-vocab-images.mjs */
+export type Scene =
+  | { kind: 'emoji'; emoji: string }
+  | { kind: 'count'; emoji: string; n: number }
+  | { kind: 'place'; obj: string; ref: string; pos: 'in' | 'on' | 'under' }
+  | { kind: 'point'; emoji: string; n: number; far: boolean }
+  | { kind: 'ability'; emoji: string; ok: boolean }
+  | { kind: 'pair'; a: string; b: string };
+
+/** A picture is either an existing vocabulary image path or a generated scene. */
+export type Picture = string | Scene;
+
+export type GrammarExercise =
+  | { type: 'choose'; prompt: string; options: string[]; answer: string; vi: string; picture?: Picture }
+  | { type: 'order'; sentence: string; vi: string; picture?: Picture }
+  | { type: 'picture'; sentence: string; vi: string; pictures: Picture[] }
+  | { type: 'speak'; sentence: string; vi: string; picture?: Picture };
+
+export interface GrammarLesson {
+  slug: string;
+  order: number;
+  level: 'starters' | 'movers' | 'flyers';
+  icon: string;
+  accent: string;
+  tint: string;
+  /** Short pattern shown as the title, e.g. "Am / Is / Are" */
+  pattern: string;
+  title: Localized;
+  summary: Localized;
+  /** Explanation; **word** marks bold/highlight */
+  explain: Localized;
+  table: { left: string; right: string; note?: Localized }[];
+  tip?: Localized;
+  examples: { en: string; vi: string; picture?: Picture }[];
+  exercises: GrammarExercise[];
 }

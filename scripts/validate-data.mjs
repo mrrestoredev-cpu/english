@@ -42,6 +42,35 @@ for (const file of readdirSync(join(root, 'src/data/vocabulary')).filter((f) => 
 for (const c of categories) if ((perCat[c.slug] ?? 0) < 10) errors.push(`Category ${c.slug} has fewer than 10 words`);
 if (total < 100) errors.push(`Only ${total} words (minimum 100)`);
 
+/* ---------- Grammar lessons ---------- */
+const grammar = await import('../src/data/grammar.ts');
+const slugs2 = new Set();
+let exCount = 0;
+for (const l of grammar.grammarLessons) {
+  if (slugs2.has(l.slug)) errors.push(`Duplicate grammar slug ${l.slug}`);
+  slugs2.add(l.slug);
+  if (l.examples.length < 3) errors.push(`${l.slug}: needs at least 3 examples`);
+  if (l.exercises.length < 6) errors.push(`${l.slug}: needs at least 6 exercises`);
+  const pics = [...l.examples.map((e) => e.picture), ...l.exercises.flatMap((e) => (e.type === 'picture' ? e.pictures : [e.picture]))].filter(Boolean);
+  for (const p of pics) {
+    const src = grammar.pictureSrc(p);
+    if (!existsSync(join(root, 'public', src))) errors.push(`${l.slug}: picture missing ${src} (run npm run images)`);
+  }
+  for (const ex of l.exercises) {
+    exCount++;
+    if (ex.type === 'choose') {
+      if ((ex.prompt.match(/___/g) || []).length !== 1) errors.push(`${l.slug}: prompt needs exactly one ___: "${ex.prompt}"`);
+      if (!ex.options.includes(ex.answer)) errors.push(`${l.slug}: answer "${ex.answer}" not in options`);
+    }
+    if (ex.type === 'picture' && ex.pictures.length < 2) errors.push(`${l.slug}: picture exercise needs 2+ pictures (first = correct)`);
+  }
+  for (const sentence of grammar.allGrammarSentences()) {
+    const a = grammar.sentenceAudio(sentence);
+    if (!existsSync(join(root, 'public', a))) warnings.push(`grammar audio missing ${a} for "${sentence}"`);
+  }
+}
+console.log(`✔ ${grammar.grammarLessons.length} grammar lessons, ${exCount} exercises checked.`);
+
 if (warnings.length) console.warn(`⚠ ${warnings.length} audio file(s) missing:\n` + warnings.slice(0, 10).join('\n'));
 if (errors.length) {
   console.error(errors.join('\n'));

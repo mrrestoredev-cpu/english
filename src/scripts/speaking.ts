@@ -134,11 +134,19 @@ export function abortListening(): void {
   active?.abort();
 }
 
-function hasConsent(): boolean {
+export function hasConsent(): boolean {
   try {
     return localStorage.getItem(CONSENT_KEY) === 'yes';
   } catch {
     return false;
+  }
+}
+
+export function grantConsent(): void {
+  try {
+    localStorage.setItem(CONSENT_KEY, 'yes');
+  } catch {
+    /* session only */
   }
 }
 
@@ -173,11 +181,7 @@ export function initSpeakingPanel(): void {
   consent.hidden = !showConsent;
   body.hidden = showConsent;
   q('[data-sp-consent-ok]').addEventListener('click', () => {
-    try {
-      localStorage.setItem(CONSENT_KEY, 'yes');
-    } catch {
-      /* session only */
-    }
+    grantConsent();
     consent.hidden = true;
     body.hidden = false;
     mic.focus();

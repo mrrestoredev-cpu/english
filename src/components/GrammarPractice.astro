@@ -1,0 +1,59 @@
+---
+/** Shell for the grammar practice engine (src/scripts/grammar-practice.ts). */
+import ProgressBar from './ProgressBar.astro';
+import T from './T.astro';
+
+interface Props {
+  count: number;
+  nextHref?: string;
+}
+const { count, nextHref } = Astro.props;
+---
+<div data-gp>
+  <!-- Intro -->
+  <div data-gp-screen="intro" class="card p-6 text-center sm:p-8">
+    <p class="text-5xl" aria-hidden="true">🎯</p>
+    <p class="mx-auto mt-3 max-w-lg text-lead text-ink-600"><T k="grammar.practiceLead" vars={{ n: count }} /></p>
+    <p class="mt-3 text-sm font-bold text-ink-400" data-gp-best-intro></p>
+    <button type="button" class="btn btn-primary btn-lg mt-5" data-gp-start><T k="grammar.start" /> <span aria-hidden="true">🚀</span></button>
+  </div>
+
+  <!-- Playing -->
+  <div data-gp-screen="play" hidden class="card scroll-mt-24 p-5 sm:p-8">
+    <div class="flex items-center justify-between gap-3 text-sm font-extrabold text-ink-500">
+      <span data-gp-counter></span>
+      <span class="badge bg-sun-100 text-sm text-sun-700" data-gp-score></span>
+    </div>
+    <ProgressBar id="gp-progress" label="Practice progress" max={count} color="var(--color-brand-500)" size="sm" class="mt-3" />
+    <p class="mt-6 text-center text-lg font-extrabold text-ink-700" data-gp-label></p>
+    <img data-gp-image hidden src="" alt="" width="144" height="144" class="mx-auto mt-4 size-32 sm:size-36" />
+    <div class="mt-5" data-gp-area></div>
+    <div class="mt-6" aria-live="polite">
+      <div data-gp-feedback hidden class="flex flex-col items-start justify-between gap-3 rounded-2xl p-4 sm:flex-row sm:items-center">
+        <div data-gp-feedback-text></div>
+        <button type="button" class="btn btn-primary shrink-0" data-gp-next></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Result -->
+  <div data-gp-screen="result" hidden class="scroll-mt-24">
+    <div class="card p-6 text-center sm:p-10">
+      <p class="text-6xl" aria-hidden="true" data-gp-result-emoji>🏆</p>
+      <h3 id="gp-result-title" class="mt-3 text-h2 font-black" tabindex="-1"><T k="quiz.resultTitle" /></h3>
+      <p class="mt-2 text-lead font-bold text-ink-700" data-gp-result-score></p>
+      <div class="mt-3 flex justify-center gap-2 text-4xl" aria-hidden="true" data-gp-result-stars></div>
+      <p class="mt-3 text-lg font-extrabold text-brand-700" data-gp-result-message></p>
+      <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+        <button type="button" class="btn btn-primary btn-lg" data-gp-retry><span aria-hidden="true">🔁</span> <T k="quiz.retry" /></button>
+        <a href="#rule" class="btn btn-secondary btn-lg"><T k="grammar.reviewRule" /></a>
+        {nextHref && <a href={nextHref} class="btn btn-success btn-lg" data-gp-next-lesson hidden><T k="grammar.nextLesson" /> →</a>}
+        {!nextHref && <span data-gp-next-lesson hidden />}
+      </div>
+    </div>
+    <div class="mt-6" data-gp-mistakes-wrap hidden>
+      <h4 class="text-h3 font-black"><T k="grammar.mistakes" /></h4>
+      <ul class="mt-3 space-y-2" data-gp-mistakes></ul>
+    </div>
+  </div>
+</div>

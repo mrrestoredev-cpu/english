@@ -1,0 +1,27 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import GrammarCard from '../../components/GrammarCard.astro';
+import T from '../../components/T.astro';
+import { grammarLessons } from '../../data/grammar';
+---
+<MainLayout
+  title="Ngữ pháp tiếng Anh cho trẻ · English Grammar"
+  description="8 bài ngữ pháp tiếng Anh cấp độ Starters cho trẻ 6–9 tuổi: am/is/are, a/an, số nhiều, this/that, there is/are, have/has, can, in/on/under. Có hình, giọng đọc và bài luyện."
+>
+  <section class="bg-gradient-to-b from-sun-50 to-white">
+    <div class="container-page py-12 sm:py-16">
+      <span class="eyebrow bg-sun-100 text-sun-700"><span aria-hidden="true">🧩</span> <T k="grammar.levelStarters" /></span>
+      <h1 class="mt-4 text-h1 font-black"><T k="grammar.title" /></h1>
+      <p class="section-lead"><T k="grammar.lead" /></p>
+    </div>
+  </section>
+  <section class="container-page pb-16" aria-label="Lessons">
+    <ol class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      {grammarLessons.map((l) => (
+        <li>
+          <GrammarCard lesson={l} headingLevel="h2" />
+        </li>
+      ))}
+    </ol>
+  </section>
+</MainLayout>

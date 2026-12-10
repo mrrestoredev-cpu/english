@@ -1,0 +1,27 @@
+---
+import type { GrammarLesson } from '../types';
+import T from './T.astro';
+
+interface Props {
+  lesson: GrammarLesson;
+  headingLevel?: 'h2' | 'h3';
+}
+const { lesson: l, headingLevel: H = 'h3' } = Astro.props;
+---
+<a href={`/grammar/${l.slug}`} class="card card-hover group flex h-full flex-col overflow-hidden p-0">
+  <div class="flex items-center gap-4 p-5" style={`background:${l.tint}`}>
+    <span class="grid size-14 shrink-0 place-items-center rounded-2xl bg-white/70 text-3xl transition-transform group-hover:-rotate-6" aria-hidden="true">{l.icon}</span>
+    <div class="min-w-0">
+      <p class="text-xs font-black uppercase tracking-wider" style={`color:${l.accent}`}><T k="grammar.lessonN" vars={{ n: l.order }} /></p>
+      <H class="text-xl font-black leading-tight text-ink-900" lang="en">{l.pattern}</H>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col gap-3 p-5">
+    <p class="font-bold text-ink-700"><span class="i18n-vi" lang="vi">{l.title.vi}</span><span class="i18n-en" lang="en">{l.title.en}</span></p>
+    <p class="text-sm text-ink-500"><span class="i18n-vi" lang="vi">{l.summary.vi}</span><span class="i18n-en" lang="en">{l.summary.en}</span></p>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-2">
+      <span data-grammar-status={l.slug} class="badge whitespace-nowrap bg-ink-100 text-ink-500"><T k="grammar.notStarted" /></span>
+      <span class="inline-flex items-center gap-1 whitespace-nowrap font-extrabold text-brand-600 transition-transform group-hover:translate-x-1"><T k="common.open" /> <span aria-hidden="true">→</span></span>
+    </div>
+  </div>
+</a>

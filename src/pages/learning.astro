@@ -6,11 +6,14 @@ import CategoryCard from '../components/CategoryCard.astro';
 import T from '../components/T.astro';
 import { categories } from '../data/categories';
 import { vocabulary, vocabularyByCategory, toClientWord } from '../data/vocabulary';
+import { grammarLessons } from '../data/grammar';
+import GrammarCard from '../components/GrammarCard.astro';
 import type { UIKey } from '../i18n/ui';
 
 const dashData = {
   categories: categories.map((c) => ({ slug: c.slug, name: c.name, icon: c.icon, wordIds: vocabularyByCategory[c.slug].map((w) => w.id) })),
   words: vocabulary.map(toClientWord),
+  grammar: grammarLessons.map((l) => ({ slug: l.slug, pattern: l.pattern })),
 };
 
 const stats: { key: UIKey; id: string; icon: string; bg: string; suffix?: string }[] = [
@@ -100,6 +103,24 @@ const stats: { key: UIKey; id: string; icon: string; bg: string; suffix?: string
             </li>
           ))
         }
+      </ul>
+    </section>
+
+    <!-- Grammar -->
+    <section aria-labelledby="grammar-title">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 id="grammar-title" class="section-title"><T k="learning.grammarTitle" /></h2>
+          <p class="mt-1 font-bold text-ink-500" data-grammar-progress></p>
+        </div>
+        <a href="/grammar" class="font-extrabold text-brand-600 hover:underline"><T k="common.seeAll" /> →</a>
+      </div>
+      <ul class="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        {grammarLessons.map((l) => (
+          <li>
+            <GrammarCard lesson={l} />
+          </li>
+        ))}
       </ul>
     </section>
 

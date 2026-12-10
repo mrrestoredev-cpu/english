@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="place">
+<rect width="240" height="240" rx="36" fill="#CCFBF1"/>
+<circle cx="204" cy="40" r="26" fill="#14B8A6" fill-opacity=".14"/>
+<circle cx="34" cy="206" r="18" fill="#14B8A6" fill-opacity=".12"/>
+<circle cx="214" cy="196" r="8" fill="#14B8A6" fill-opacity=".22"/>
+<circle cx="120" cy="124" r="78" fill="#fff" fill-opacity=".7"/>
+<path d="M58 132 L74 104 L166 104 L182 132 Z" fill="#92400E"/><text x="120" y="112" font-size="66" text-anchor="middle" dominant-baseline="central" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji','Twemoji Mozilla',sans-serif">🐱</text><path d="M58 132 L32 104" stroke="#B45309" stroke-width="12" stroke-linecap="round"/>
+<path d="M182 132 L208 104" stroke="#B45309" stroke-width="12" stroke-linecap="round"/>
+<rect x="56" y="128" width="128" height="76" rx="6" fill="#D97706"/>
+<rect x="108" y="128" width="24" height="76" fill="#FCD34D" fill-opacity=".55"/>
+</svg>
