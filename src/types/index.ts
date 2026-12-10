@@ -47,7 +47,7 @@ export interface VocabularyItem {
 /* ---------- Progress / LocalStorage ---------- */
 
 export interface ActivityEntry {
-  type: 'word' | 'lesson' | 'quiz' | 'grammar' | 'review';
+  type: 'word' | 'lesson' | 'quiz' | 'grammar' | 'review' | 'spelling';
   /** word id, category slug or quiz id */
   ref: string;
   /** ISO timestamp */

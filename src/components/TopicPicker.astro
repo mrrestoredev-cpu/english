@@ -1,0 +1,72 @@
+---
+/** Radio list of topics grouped by level (name="category"); used by quiz and spelling. */
+import T from './T.astro';
+import { categories } from '../data/categories';
+
+const levels = [
+  { key: 'common.beginner' as const, list: categories.filter((c) => c.level === 'beginner') },
+  { key: 'common.elementary' as const, list: categories.filter((c) => c.level === 'elementary') },
+  { key: 'common.intermediate' as const, list: categories.filter((c) => c.level === 'intermediate') },
+];
+---
+<label class="topic-option mt-5 block">
+  <input type="radio" name="category" value="all" checked class="peer sr-only" />
+  <span class="topic-chip"><span aria-hidden="true" class="text-2xl">🌈</span> <T k="quiz.allTopics" /></span>
+</label>
+{
+  levels.map((lv) => (
+    <div class="mt-6">
+      <p class="text-sm font-black uppercase tracking-wider text-ink-500">
+        <T k={lv.key} />
+      </p>
+      <div class="mt-2 grid gap-2 sm:grid-cols-2">
+        {lv.list.map((c) => (
+          <label class="topic-option">
+            <input type="radio" name="category" value={c.slug} class="peer sr-only" />
+            <span class="topic-chip">
+              <span aria-hidden="true" class="text-xl">
+                {c.icon}
+              </span>
+              <span class="i18n-vi" lang="vi">
+                {c.name.vi}
+              </span>
+              <span class="i18n-en" lang="en">
+                {c.name.en}
+              </span>
+            </span>
+          </label>
+        ))}
+      </div>
+    </div>
+  ))
+}
+
+<style>
+  .topic-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 1rem;
+    border: 2px solid var(--color-ink-200);
+    background: #fff;
+    font-weight: 800;
+    color: var(--color-ink-700);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+  .topic-chip:hover {
+    border-color: var(--color-brand-300);
+  }
+  .topic-option input:checked + .topic-chip {
+    border-color: var(--color-brand-500);
+    background: var(--color-brand-50);
+    color: var(--color-brand-700);
+    box-shadow: 0 3px 0 var(--color-brand-200);
+  }
+  .topic-option input:focus-visible + .topic-chip {
+    outline: 3px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+</style>

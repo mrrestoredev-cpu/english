@@ -64,7 +64,7 @@ export function sanitize(raw: unknown): ProgressState {
     s.activity = raw.activity
       .filter(
         (a): a is ActivityEntry =>
-          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar' || a.type === 'review') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
+          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar' || a.type === 'review' || a.type === 'spelling') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
       )
       .slice(0, MAX_ACTIVITY);
   }
@@ -335,6 +335,14 @@ export function srsLapse(id: string): void {
   update((s) => {
     const prev = s.srs[id];
     s.srs[id] = { box: 1, due: dateKey(), reps: prev?.reps ?? 0, lapses: (prev?.lapses ?? 0) + 1 };
+  });
+}
+
+/** A finished spelling round (counted with quizzes in the daily stats). */
+export function addSpellingResult(category: CategorySlug | 'all', score: number, total: number): void {
+  update((s) => {
+    today(s).quizzes += 1;
+    log(s, { type: 'spelling', ref: category, detail: `${score}/${total}` });
   });
 }
 

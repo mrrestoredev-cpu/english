@@ -15,7 +15,11 @@ const links: { href: string; key: UIKey; icon: string }[] = [
 ];
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isActive = (href: string) =>
-  href === '/' ? path === '/' : href === '/alphabet' ? path === '/alphabet' || path === '/ipa' : path === href || path.startsWith(`${href}/`);
+  href === '/' ? path === '/' : href === '/alphabet'
+      ? path === '/alphabet' || path === '/ipa'
+      : href === '/quiz'
+        ? path === '/quiz' || path === '/spelling'
+        : path === href || path.startsWith(`${href}/`);
 ---
 <header class="sticky top-0 z-40 border-b border-ink-100 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75">
   <div class="container-page flex h-16 items-center justify-between gap-2 sm:h-18 sm:gap-4">

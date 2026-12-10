@@ -1,0 +1,207 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Button from '../components/Button.astro';
+import QuizTabs from '../components/QuizTabs.astro';
+import TopicPicker from '../components/TopicPicker.astro';
+import T from '../components/T.astro';
+
+const levels = [
+  { id: 'easy', key: 'spell.easy' as const, hint: 'spell.easyHint' as const, sample: 'C_t', emoji: '🌱' },
+  { id: 'medium', key: 'spell.medium' as const, hint: 'spell.mediumHint' as const, sample: 'R_bb_t', emoji: '🚀' },
+  { id: 'hard', key: 'spell.hard' as const, hint: 'spell.hardHint' as const, sample: '_ _ _', emoji: '🏆' },
+];
+---
+<MainLayout
+  title="Điền chữ còn thiếu · Spelling Practice"
+  description="Luyện viết từ vựng tiếng Anh cho trẻ: nhìn hình, nghe đọc và chạm vào chữ cái để điền chữ còn thiếu. 3 mức độ, hơn 1000 từ."
+>
+  <section class="bg-gradient-to-b from-sun-50 to-white">
+    <div class="container-page py-10 sm:py-14">
+      <QuizTabs active="spelling" />
+      <h1 class="mt-6 text-h1 font-black"><T k="spell.title" /></h1>
+      <p class="section-lead"><T k="spell.lead" /></p>
+    </div>
+  </section>
+
+  <div class="container-page pb-16" data-spell>
+    <!-- Setup -->
+    <section data-sp-screen="setup">
+      <form class="card p-5 sm:p-8" data-sp-setup>
+        <fieldset>
+          <legend class="text-h3 font-black"><T k="spell.level" /></legend>
+          <div class="mt-4 grid gap-3 sm:grid-cols-3">
+            {
+              levels.map((l, i) => (
+                <label class="cursor-pointer">
+                  <input type="radio" name="level" value={l.id} checked={i === 0} class="peer sr-only" />
+                  <span class="flex h-full flex-col items-center rounded-2xl border-2 border-ink-200 p-4 text-center transition peer-checked:border-brand-500 peer-checked:bg-brand-50 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-500">
+                    <span class="text-2xl" aria-hidden="true">
+                      {l.emoji}
+                    </span>
+                    <span class="mt-1 text-lg font-black">
+                      <T k={l.key} />
+                    </span>
+                    <span class="text-sm text-ink-500">
+                      <T k={l.hint} />
+                    </span>
+                    <span class="mt-2 font-mono text-lg font-black tracking-widest text-brand-600" lang="en" aria-hidden="true">
+                      {l.sample}
+                    </span>
+                  </span>
+                </label>
+              ))
+            }
+          </div>
+        </fieldset>
+        <fieldset class="mt-8">
+          <legend class="text-h3 font-black"><T k="quiz.chooseTopic" /></legend>
+          <TopicPicker />
+        </fieldset>
+        <Button type="submit" size="lg" class="mt-6 w-full sm:w-auto"><T k="quiz.start" /> <span aria-hidden="true">✏️</span></Button>
+        <p class="mt-3 text-sm text-ink-500">🧠 <T k="spell.reviewNote" /></p>
+      </form>
+    </section>
+
+    <!-- Play -->
+    <section data-sp-screen="play" hidden class="mx-auto max-w-2xl scroll-mt-24">
+      <div class="card p-5 sm:p-8">
+        <div class="flex items-center justify-between gap-3 text-sm font-extrabold text-ink-500">
+          <span data-sp-counter></span>
+          <span class="badge bg-sun-100 text-sm text-sun-700" data-sp-score></span>
+        </div>
+        <div class="mt-3 h-2.5 overflow-hidden rounded-full bg-ink-100">
+          <div data-sp-bar class="h-full rounded-full bg-brand-500 transition-[width] duration-500" style="width:0%"></div>
+        </div>
+
+        <p class="mt-6 text-center text-lg font-extrabold text-ink-700" data-sp-label></p>
+        <div class="mt-3 flex items-center justify-center gap-4">
+          <img data-sp-image src="" alt="" width="128" height="128" class="size-28 sm:size-32" />
+          <div class="text-left">
+            <p class="text-xl font-black text-brand-700" lang="vi" data-sp-meaning></p>
+            <button type="button" class="btn btn-secondary btn-sm mt-2" data-sp-listen data-speak="" data-audio="">🔊 <T k="spell.listen" /></button>
+          </div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2" data-sp-word aria-live="polite"></div>
+        <p data-sp-hint hidden role="status" class="mt-3 text-center font-extrabold text-tangerine-600"><T k="spell.tryAgain" /></p>
+        <div class="mt-6 flex flex-wrap justify-center gap-2" data-sp-tiles role="group" aria-label="Letters"></div>
+        <div class="mt-4 flex justify-center">
+          <button type="button" class="btn btn-ghost btn-sm" data-sp-undo>⌫ <T k="spell.undo" /></button>
+        </div>
+        <p class="mt-2 hidden text-center text-xs text-ink-400 md:block"><T k="spell.keyboard" /></p>
+
+        <div class="mt-4" aria-live="polite">
+          <div data-sp-feedback hidden class="flex flex-col items-start justify-between gap-3 rounded-2xl p-4 sm:flex-row sm:items-center">
+            <div data-sp-feedback-text></div>
+            <button type="button" class="btn btn-primary shrink-0" data-sp-next></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section data-sp-screen="result" hidden class="mx-auto max-w-2xl scroll-mt-24">
+      <div class="card p-6 text-center sm:p-10">
+        <p class="text-6xl" aria-hidden="true">✏️</p>
+        <h2 class="mt-3 text-h2 font-black"><T k="quiz.resultTitle" /></h2>
+        <p class="mt-2 text-lead font-bold text-ink-700" data-sp-result-score></p>
+        <div class="mt-3 flex justify-center gap-2 text-4xl" aria-hidden="true" data-sp-result-stars></div>
+        <p class="mt-3 text-lg font-extrabold text-brand-700" data-sp-result-message></p>
+        <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+          <button type="button" class="btn btn-primary btn-lg" data-sp-retry>🔁 <T k="quiz.retry" /></button>
+          <button type="button" class="btn btn-secondary btn-lg" data-sp-change><T k="quiz.changeTopic" /></button>
+        </div>
+      </div>
+      <div class="mt-6" data-sp-mistakes-wrap hidden>
+        <h3 class="text-h3 font-black"><T k="spell.mistakesTitle" /></h3>
+        <p class="text-sm text-ink-500">🧠 <T k="spell.reviewNote" /></p>
+        <ul class="mt-3 grid gap-3 sm:grid-cols-2" data-sp-mistakes></ul>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { initSpelling } from '../scripts/spelling';
+    initSpelling();
+  </script>
+</MainLayout>
+
+<style is:global>
+  .sp-slot {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2.75rem;
+    height: 3.25rem;
+    padding: 0 0.25rem;
+    border-radius: 0.75rem;
+    font-size: 1.75rem;
+    font-weight: 900;
+  }
+  .sp-shake {
+    animation: var(--animate-shake);
+  }
+  .sp-fixed {
+    color: var(--color-ink-900);
+  }
+  .sp-blank {
+    border: 3px dashed var(--color-brand-300);
+    background: var(--color-brand-50);
+    color: var(--color-brand-700);
+    cursor: pointer;
+  }
+  .sp-blank.sp-next {
+    border-style: solid;
+    border-color: var(--color-brand-500);
+    box-shadow: 0 0 0 4px var(--color-brand-100);
+  }
+  .sp-blank.sp-ok {
+    border: 3px solid var(--color-leaf-500);
+    background: var(--color-leaf-50);
+    color: var(--color-leaf-700);
+  }
+  .sp-blank.sp-bad {
+    border: 3px solid var(--color-danger-500);
+    background: var(--color-danger-50);
+    color: var(--color-danger-600);
+    text-decoration: line-through;
+  }
+  .sp-tile {
+    display: inline-grid;
+    place-items: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 0.9rem;
+    border: 2px solid var(--color-ink-200);
+    background: #fff;
+    box-shadow: 0 4px 0 var(--color-ink-200);
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--color-ink-800);
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.15s;
+  }
+  .sp-tile:hover:not(:disabled) {
+    border-color: var(--color-brand-400);
+    transform: translateY(-2px);
+  }
+  .sp-tile:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 var(--color-ink-200);
+  }
+  .sp-tile:disabled {
+    opacity: 0.25;
+    cursor: default;
+  }
+  @media (max-width: 400px) {
+    .sp-slot {
+      min-width: 2.25rem;
+      height: 2.75rem;
+      font-size: 1.4rem;
+    }
+    .sp-tile {
+      width: 2.75rem;
+      height: 2.75rem;
+      font-size: 1.35rem;
+    }
+  }
+</style>

@@ -46,7 +46,10 @@ const lessonData = { category: slug, words: words.map(toClientWord) };
             <p class="font-bold" style={`color:${category.accent}`} lang="en">{category.name.en} · {words.length} words</p>
           </div>
         </div>
-        <Button href={`/quiz?category=${slug}`} variant="accent"><span aria-hidden="true">🎯</span> <T k="lesson.quizThis" /></Button>
+        <div class="flex flex-wrap gap-2">
+          <Button href={`/quiz?category=${slug}`} variant="accent"><span aria-hidden="true">🎯</span> <T k="lesson.quizThis" /></Button>
+          <Button href={`/spelling?category=${slug}`} variant="secondary"><span aria-hidden="true">✏️</span> <T k="spell.thisTopic" /></Button>
+        </div>
       </div>
     </div>
   </section>

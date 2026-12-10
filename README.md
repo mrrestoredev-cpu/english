@@ -9,6 +9,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - Warm, natural pronunciation: about 2,100 pre-recorded MP3s (every word, example sentence and grammar sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
+- **Spelling practice** (`/spelling`, the “Điền chữ” tab next to the quiz): look at the picture, hear the word, then tap letter tiles (or type) to fill the gaps. Three levels: 1 missing letter, 2–3 missing letters, or the whole word from shuffled letters. A first wrong attempt gets one retry, which keeps the correct letters. Misspelled words go into today’s review. Each lesson page has a “Luyện viết” button
 - **Smart review (spaced repetition)** (`/review`): Leitner boxes with intervals of 1, 3, 7, 14, 30 and 60 days. Learned words and quiz mistakes are scheduled automatically. Each session has up to 15 auto-graded questions, and the question type gets harder as a word moves up the boxes (picture → meaning → listening). A wrong answer sends the word back to box 1 and repeats it later in the same session. The number of due words shows as a badge on “Góc học tập” and on a dashboard card
 - **Voice settings** (🔊 in the header): choose between 3 natural AI voices (Heart, the warm default female voice; Bella, a bright female voice; Michael, a calm male voice) or the device’s own voice, plus a reading speed (slow, normal, fast). Saved per device and applied to every listen button
 - **Alphabet** (`/alphabet`): 26 letters with letter-name IPA, a recorded letter name, an example word with picture and audio, and a 10-round game (listen and pick the letter, match small to capital, pick the first letter of a word)
@@ -101,6 +102,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── vocabulary/index.astro  # /vocabulary
     │   ├── vocabulary/[slug].astro # /vocabulary/<category>  (flashcards)
     │   ├── review.astro            # /review  (spaced repetition)
+    │   ├── spelling.astro          # /spelling  (fill in the missing letters)
     │   ├── alphabet.astro          # /alphabet
     │   ├── ipa.astro               # /ipa
     │   ├── grammar/index.astro     # /grammar
@@ -126,6 +128,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
     │   ├── grammar-practice.ts # grammar exercises (choose / order / picture / speak)
     │   ├── pick-game.ts      # small reusable 4-option game (alphabet + IPA pages)
     │   ├── review.ts         # spaced-repetition session (/review)
+    │   ├── spelling.ts       # fill-in-the-missing-letters game (/spelling)
     │   ├── dashboard.ts      # /learning
     │   └── toast.ts
     ├── styles/global.css     # design tokens (@theme) + component classes

@@ -162,6 +162,33 @@ export const ui = {
   'lesson.goToCard': { vi: 'Mở thẻ {word}', en: 'Open card {word}' },
   'lesson.otherTopics': { vi: 'Chủ đề khác', en: 'Other topics' },
 
+  // Spelling
+  'quiz.tabChoice': { vi: 'Trắc nghiệm', en: 'Multiple choice' },
+  'quiz.tabSpelling': { vi: 'Điền chữ', en: 'Spelling' },
+  'spell.title': { vi: 'Điền chữ còn thiếu', en: 'Fill in the missing letters' },
+  'spell.lead': {
+    vi: 'Nhìn hình, nghe đọc rồi chạm vào các chữ cái để viết đúng từ. Mỗi lượt 10 từ.',
+    en: 'Look, listen, then tap the letters to spell the word. 10 words per round.',
+  },
+  'spell.level': { vi: 'Mức độ', en: 'Level' },
+  'spell.easy': { vi: 'Dễ', en: 'Easy' },
+  'spell.easyHint': { vi: 'Thiếu 1 chữ', en: '1 missing letter' },
+  'spell.medium': { vi: 'Vừa', en: 'Medium' },
+  'spell.mediumHint': { vi: 'Thiếu 2–3 chữ', en: '2–3 missing letters' },
+  'spell.hard': { vi: 'Khó', en: 'Hard' },
+  'spell.hardHint': { vi: 'Viết cả từ', en: 'Spell the whole word' },
+  'spell.prompt': { vi: 'Điền chữ còn thiếu:', en: 'Fill in the missing letters:' },
+  'spell.promptHard': { vi: 'Xếp các chữ cái thành từ đúng:', en: 'Put the letters in order:' },
+  'spell.listen': { vi: 'Nghe lại', en: 'Listen again' },
+  'spell.tryAgain': { vi: 'Gần đúng rồi! Thử lại nhé 💪', en: 'Almost! Try again 💪' },
+  'spell.undo': { vi: 'Xóa chữ', en: 'Undo' },
+  'spell.keyboard': { vi: 'Có thể gõ bằng bàn phím · Backspace để xóa', en: 'You can type on the keyboard · Backspace to delete' },
+  'spell.correctWord': { vi: 'Viết đúng là:', en: 'Correct spelling:' },
+  'spell.reviewNote': { vi: 'Từ viết sai sẽ được thêm vào Ôn tập hôm nay.', en: 'Misspelled words are added to today’s review.' },
+  'spell.mistakesTitle': { vi: 'Từ cần luyện thêm', en: 'Words to practise' },
+  'spell.thisTopic': { vi: 'Luyện viết', en: 'Spelling practice' },
+  'learning.activitySpelling': { vi: 'Điền chữ {topic}: {score}', en: 'Spelling {topic}: {score}' },
+
   // Spaced repetition
   'review.title': { vi: 'Ôn tập thông minh', en: 'Smart review' },
   'review.lead': {

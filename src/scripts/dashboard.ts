@@ -114,6 +114,13 @@ export function initDashboard(): void {
           const w = wordById.get(a.ref);
           if (!w) return '';
           text = bi('learning.activityWord', { word: w.english });
+        } else if (a.type === 'spelling') {
+          icon = '✏️';
+          const c = catBySlug.get(a.ref as CategorySlug);
+          const score = a.detail ?? '';
+          text = c
+            ? biLocalized('learning.activitySpelling', { vi: { topic: c.name.vi, score }, en: { topic: c.name.en, score } })
+            : biLocalized('learning.activitySpelling', { vi: { topic: 'tất cả chủ đề', score }, en: { topic: 'all topics', score } });
         } else if (a.type === 'review') {
           icon = '🧠';
           text = bi('learning.activityReview', { score: a.detail ?? '' });
