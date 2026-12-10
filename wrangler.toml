@@ -1,10 +1,17 @@
-# Cloudflare Pages configuration (static site).
-# Used by `npx wrangler pages deploy` and by Pages when the project is linked to Git.
-name = "english-kids"
+# Cloudflare Workers (static assets) configuration.
+# Cloudflare runs `npm run build` then `npx wrangler deploy`, which uploads ./dist.
+# `name` must match the Worker/project name in the Cloudflare dashboard.
+name = "english"
 compatibility_date = "2026-12-01"
-pages_build_output_dir = "./dist"
+
+[assets]
+directory = "./dist"
+# Serve dist/404.html for unknown URLs and handle /page vs /page/ automatically.
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
 
 # Future (not used by the MVP):
+# main = "src/worker.ts"          # add a Worker script for API routes
 # [[d1_databases]]
 # binding = "DB"
 # database_name = "english-kids"

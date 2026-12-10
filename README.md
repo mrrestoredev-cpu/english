@@ -67,7 +67,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 ```
 .
 ├── astro.config.mjs          # static output, Tailwind (Vite plugin), sitemap
-├── wrangler.toml             # Cloudflare Pages config (pages_build_output_dir = dist)
+├── wrangler.toml             # Cloudflare Workers static-assets config ([assets] directory = dist)
 ├── .nvmrc                    # Node 24
 ├── public/
 │   ├── _headers              # security headers + caching for Cloudflare Pages
@@ -117,7 +117,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 - **Progress storage.** `src/scripts/progress.ts` is the only module that touches LocalStorage (key `ek:progress:v1`). Every read goes through `sanitize()`, which drops invalid entries, de-duplicates and clamps numbers. If storage is unavailable, progress is kept in memory. Other tabs stay in sync through the `storage` event.
   - A **lesson** counts as completed when every word in its category is marked as learned.
   - The **streak** is the number of consecutive days with any activity (viewing cards, learning words or finishing a quiz). It ends today, or yesterday if you haven't studied yet today.
-- **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to a Pages Function (`functions/api/progress.ts`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
+- **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to an API route in a Worker script (`main` in `wrangler.toml`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
 
 ## 5. How to add vocabulary
 
@@ -160,54 +160,46 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 
 The new page `/vocabulary/transport` is generated automatically, and the category appears in the homepage, vocabulary page, dashboard and quiz.
 
-## 7. Deploy to Cloudflare Pages
+## 7. Deploy to Cloudflare (Workers static assets)
 
-The site is fully static, so no adapter is needed.
+The site is fully static, so no adapter is needed. `wrangler.toml` uploads `./dist` as **Workers static assets**, which is the flow Cloudflare's dashboard uses for new projects. It also serves `dist/404.html` for unknown URLs and honours `public/_headers`.
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | Astro |
+| Project / Worker name | `english` (must match `name` in `wrangler.toml`) |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Environment variable | `NODE_VERSION` = `24` (Cloudflare also reads `.nvmrc`) |
-| Optional env variable | `SITE_URL` = `https://your-domain.com` (used for canonical, OG and sitemap URLs) |
+| Deploy command | `npx wrangler deploy` |
+| Preview command | `npx wrangler versions upload` (or the default) |
+| Build variable | `NODE_VERSION` = `24` (`.node-version` / `.nvmrc` also say 24) |
+| Optional build variable | `SITE_URL` = `https://your-domain.com` (used for canonical, OG and sitemap URLs) |
 
 ### Option A: Git integration (recommended)
 
-1. Push the project to GitHub:
+1. Push the project to GitHub (already done for `mrrestoredev-cpu/english`).
+2. In the Cloudflare dashboard, go to **Workers & Pages → Create → Import a repository** and pick the repository.
+   - If the repository isn't listed, open https://github.com/settings/installations, then **Cloudflare Workers and Pages → Configure → Repository access**, and add the repository.
+3. Enter the settings from the table above. Add `NODE_VERSION` under **Advanced settings → Build variables**. Then click **Deploy**.
+4. Every push to `main` deploys to production. With preview builds enabled, other branches get preview URLs.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "English Kids MVP"
-   git branch -M main
-   git remote add origin git@github.com:<you>/english-kids.git
-   git push -u origin main
-   ```
-
-2. In the Cloudflare dashboard, go to **Workers & Pages → Create → Pages → Connect to Git** and pick the repository.
-3. Enter the settings from the table above and click **Save and Deploy**.
-4. Every push to `main` deploys to production, and every other branch or pull request gets its own preview URL.
-
-### Option B: Wrangler CLI (direct upload)
+### Option B: Wrangler CLI from your machine
 
 ```bash
 npm run build
 npx wrangler login
-npx wrangler pages project create english-kids --production-branch main   # first time only
-npx wrangler pages deploy dist --project-name english-kids
+npx wrangler deploy
 ```
+
+The site is then live at `https://english.<your-subdomain>.workers.dev`.
 
 ### Custom domain
 
-1. Open **Workers & Pages → english-kids → Custom domains → Set up a custom domain**.
-2. Enter `englishkids.example.com` (or the apex domain).
-   - If the domain's DNS is on Cloudflare, the record is created automatically.
-   - Otherwise, add a `CNAME` that points `englishkids` to `english-kids.pages.dev` at your DNS provider.
-3. SSL is issued automatically, usually within a few minutes.
-4. Set the `SITE_URL` env var to the new domain, update the `Sitemap:` line in `public/robots.txt`, and redeploy.
+1. Open **Workers & Pages → english → Settings → Domains & Routes → Add → Custom domain**.
+2. Enter `englishkids.example.com` (or the apex domain). The domain must use Cloudflare DNS; the DNS record and SSL certificate are created automatically.
+3. Set `SITE_URL` to the new domain, update the `Sitemap:` line in `public/robots.txt`, and redeploy.
 
 `public/_headers` sets a strict Content-Security-Policy, `X-Frame-Options` and a `Permissions-Policy`, plus long-lived caching for hashed assets.
+
+> **Prefer classic Cloudflare Pages?** Replace the `[assets]` block in `wrangler.toml` with `pages_build_output_dir = "./dist"`, then create the project under **Create → Pages** with build command `npm run build` and output directory `dist`.
 
 ## 8. Testing checklist
 
