@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "images": "node scripts/generate-vocab-images.mjs",
-    "validate": "node scripts/validate-data.mjs"
+    "validate": "node scripts/validate-data.mjs",
+    "postbuild": "node scripts/check-limits.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

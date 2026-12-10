@@ -1,0 +1,352 @@
+[
+  {
+    "id": "weather-001",
+    "english": "Weather",
+    "vietnamese": "Thời tiết",
+    "phonetic": "/ˈweðɚ/",
+    "example": "What is the weather like today?",
+    "exampleTranslation": "Hôm nay thời tiết thế nào?",
+    "image": "/images/vocabulary/weather/weather.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌦️"
+    }
+  },
+  {
+    "id": "sunny-002",
+    "english": "Sunny",
+    "vietnamese": "Có nắng",
+    "phonetic": "/ˈsʌni/",
+    "example": "It is sunny today.",
+    "exampleTranslation": "Hôm nay trời nắng.",
+    "image": "/images/vocabulary/weather/sunny.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌞"
+    }
+  },
+  {
+    "id": "rainy-003",
+    "english": "Rainy",
+    "vietnamese": "Có mưa",
+    "phonetic": "/ˈreɪni/",
+    "example": "It is rainy, so take an umbrella.",
+    "exampleTranslation": "Trời mưa, hãy mang theo ô.",
+    "image": "/images/vocabulary/weather/rainy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "☔"
+    }
+  },
+  {
+    "id": "cloudy-004",
+    "english": "Cloudy",
+    "vietnamese": "Nhiều mây",
+    "phonetic": "/ˈklaʊdi/",
+    "example": "The sky is cloudy.",
+    "exampleTranslation": "Bầu trời nhiều mây.",
+    "image": "/images/vocabulary/weather/cloudy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌥️"
+    }
+  },
+  {
+    "id": "windy-005",
+    "english": "Windy",
+    "vietnamese": "Có gió",
+    "phonetic": "/ˈwɪndi/",
+    "example": "It is windy. Let's fly a kite!",
+    "exampleTranslation": "Trời có gió. Cùng thả diều nào!",
+    "image": "/images/vocabulary/weather/windy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌬️"
+    }
+  },
+  {
+    "id": "snowy-006",
+    "english": "Snowy",
+    "vietnamese": "Có tuyết",
+    "phonetic": "/ˈsnoʊi/",
+    "example": "It is snowy in the mountains.",
+    "exampleTranslation": "Trên núi có tuyết.",
+    "image": "/images/vocabulary/weather/snowy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌨️"
+    }
+  },
+  {
+    "id": "stormy-007",
+    "english": "Stormy",
+    "vietnamese": "Có bão",
+    "phonetic": "/ˈstɔːrmi/",
+    "example": "It is stormy tonight.",
+    "exampleTranslation": "Đêm nay có bão.",
+    "image": "/images/vocabulary/weather/stormy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "⛈️"
+    }
+  },
+  {
+    "id": "foggy-008",
+    "english": "Foggy",
+    "vietnamese": "Có sương mù",
+    "phonetic": "/ˈfɑːɡi/",
+    "example": "It is foggy in the morning.",
+    "exampleTranslation": "Buổi sáng có sương mù.",
+    "image": "/images/vocabulary/weather/foggy.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌫️"
+    }
+  },
+  {
+    "id": "hot-009",
+    "english": "Hot",
+    "vietnamese": "Nóng",
+    "phonetic": "/hɑːt/",
+    "example": "It is hot in summer.",
+    "exampleTranslation": "Mùa hè trời nóng.",
+    "image": "/images/vocabulary/weather/hot.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🥵"
+    }
+  },
+  {
+    "id": "cold-010",
+    "english": "Cold",
+    "vietnamese": "Lạnh",
+    "phonetic": "/koʊld/",
+    "example": "It is cold in winter.",
+    "exampleTranslation": "Mùa đông trời lạnh.",
+    "image": "/images/vocabulary/weather/cold.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🥶"
+    }
+  },
+  {
+    "id": "warm-011",
+    "english": "Warm",
+    "vietnamese": "Ấm áp",
+    "phonetic": "/wɔːrm/",
+    "example": "The weather is warm in spring.",
+    "exampleTranslation": "Mùa xuân thời tiết ấm áp.",
+    "image": "/images/vocabulary/weather/warm.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "♨️"
+    }
+  },
+  {
+    "id": "cool-012",
+    "english": "Cool",
+    "vietnamese": "Mát mẻ",
+    "phonetic": "/kuːl/",
+    "example": "It is cool in autumn.",
+    "exampleTranslation": "Mùa thu trời mát mẻ.",
+    "image": "/images/vocabulary/weather/cool.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🍃🌥️"
+    }
+  },
+  {
+    "id": "snow-013",
+    "english": "Snow",
+    "vietnamese": "Tuyết",
+    "phonetic": "/snoʊ/",
+    "example": "The snow is white and cold.",
+    "exampleTranslation": "Tuyết trắng và lạnh.",
+    "image": "/images/vocabulary/weather/snow.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "❄️"
+    }
+  },
+  {
+    "id": "wind-014",
+    "english": "Wind",
+    "vietnamese": "Gió",
+    "phonetic": "/wɪnd/",
+    "example": "The wind is strong.",
+    "exampleTranslation": "Gió rất mạnh.",
+    "image": "/images/vocabulary/weather/wind.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "💨"
+    }
+  },
+  {
+    "id": "storm-015",
+    "english": "Storm",
+    "vietnamese": "Cơn bão",
+    "phonetic": "/stɔːrm/",
+    "example": "A big storm is coming.",
+    "exampleTranslation": "Một cơn bão lớn đang đến.",
+    "image": "/images/vocabulary/weather/storm.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌪️"
+    }
+  },
+  {
+    "id": "lightning-016",
+    "english": "Lightning",
+    "vietnamese": "Tia chớp",
+    "phonetic": "/ˈlaɪtnɪŋ/",
+    "example": "I see lightning in the sky.",
+    "exampleTranslation": "Tôi thấy tia chớp trên bầu trời.",
+    "image": "/images/vocabulary/weather/lightning.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "⚡"
+    }
+  },
+  {
+    "id": "ice-017",
+    "english": "Ice",
+    "vietnamese": "Nước đá",
+    "phonetic": "/aɪs/",
+    "example": "Put some ice in my juice.",
+    "exampleTranslation": "Cho một ít đá vào nước ép của tôi.",
+    "image": "/images/vocabulary/weather/ice.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🧊"
+    }
+  },
+  {
+    "id": "temperature-018",
+    "english": "Temperature",
+    "vietnamese": "Nhiệt độ",
+    "phonetic": "/ˈtemprətʃɚ/",
+    "example": "The temperature is thirty degrees.",
+    "exampleTranslation": "Nhiệt độ là ba mươi độ.",
+    "image": "/images/vocabulary/weather/temperature.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌡️"
+    }
+  },
+  {
+    "id": "season-019",
+    "english": "Season",
+    "vietnamese": "Mùa",
+    "phonetic": "/ˈsiːzn/",
+    "example": "There are four seasons in a year.",
+    "exampleTranslation": "Một năm có bốn mùa.",
+    "image": "/images/vocabulary/weather/season.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🌷⛱️🍂"
+    }
+  },
+  {
+    "id": "spring-020",
+    "english": "Spring",
+    "vietnamese": "Mùa xuân",
+    "phonetic": "/sprɪŋ/",
+    "example": "Flowers grow in spring.",
+    "exampleTranslation": "Hoa nở vào mùa xuân.",
+    "image": "/images/vocabulary/weather/spring.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🐣"
+    }
+  },
+  {
+    "id": "summer-021",
+    "english": "Summer",
+    "vietnamese": "Mùa hè",
+    "phonetic": "/ˈsʌmɚ/",
+    "example": "We go to the beach in summer.",
+    "exampleTranslation": "Chúng tôi đi biển vào mùa hè.",
+    "image": "/images/vocabulary/weather/summer.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "⛱️"
+    }
+  },
+  {
+    "id": "autumn-022",
+    "english": "Autumn",
+    "vietnamese": "Mùa thu",
+    "phonetic": "/ˈɔːtəm/",
+    "example": "Leaves fall in autumn.",
+    "exampleTranslation": "Lá rụng vào mùa thu.",
+    "image": "/images/vocabulary/weather/autumn.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "🍂"
+    }
+  },
+  {
+    "id": "winter-023",
+    "english": "Winter",
+    "vietnamese": "Mùa đông",
+    "phonetic": "/ˈwɪntɚ/",
+    "example": "I wear a coat in winter.",
+    "exampleTranslation": "Tôi mặc áo khoác vào mùa đông.",
+    "image": "/images/vocabulary/weather/winter.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "❄️🌲"
+    }
+  },
+  {
+    "id": "umbrella-024",
+    "english": "Umbrella",
+    "vietnamese": "Cái ô",
+    "phonetic": "/ʌmˈbrelə/",
+    "example": "Open your umbrella.",
+    "exampleTranslation": "Hãy mở ô ra.",
+    "image": "/images/vocabulary/weather/umbrella.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "☂️"
+    }
+  },
+  {
+    "id": "snowman-025",
+    "english": "Snowman",
+    "vietnamese": "Người tuyết",
+    "phonetic": "/ˈsnoʊmæn/",
+    "example": "Let's make a snowman!",
+    "exampleTranslation": "Cùng làm người tuyết nào!",
+    "image": "/images/vocabulary/weather/snowman.svg",
+    "category": "weather",
+    "art": {
+      "type": "emoji",
+      "value": "☃️"
+    }
+  }
+]

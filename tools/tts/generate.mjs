@@ -31,7 +31,7 @@ const WORD_SPEED = 0.8; // slower and clearer for children
 const SENTENCE_SPEED = 0.8;
 const args = new Set(process.argv.slice(2));
 
-const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const slugify = (s) => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
 console.log('Loading Kokoro-82M (first run downloads the model)…');

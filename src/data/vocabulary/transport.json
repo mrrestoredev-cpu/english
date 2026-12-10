@@ -1,0 +1,394 @@
+[
+  {
+    "id": "car-001",
+    "english": "Car",
+    "vietnamese": "Ô tô",
+    "phonetic": "/kɑːr/",
+    "example": "My dad drives a car.",
+    "exampleTranslation": "Bố tôi lái ô tô.",
+    "image": "/images/vocabulary/transport/car.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚗"
+    }
+  },
+  {
+    "id": "bus-002",
+    "english": "Bus",
+    "vietnamese": "Xe buýt",
+    "phonetic": "/bʌs/",
+    "example": "I go to school by bus.",
+    "exampleTranslation": "Tôi đi học bằng xe buýt.",
+    "image": "/images/vocabulary/transport/bus.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚌"
+    }
+  },
+  {
+    "id": "bicycle-003",
+    "english": "Bicycle",
+    "vietnamese": "Xe đạp",
+    "phonetic": "/ˈbaɪsɪkl/",
+    "example": "My bicycle is blue.",
+    "exampleTranslation": "Xe đạp của tôi màu xanh dương.",
+    "image": "/images/vocabulary/transport/bicycle.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚲"
+    }
+  },
+  {
+    "id": "motorbike-004",
+    "english": "Motorbike",
+    "vietnamese": "Xe máy",
+    "phonetic": "/ˈmoʊtɚbaɪk/",
+    "example": "Mom rides a motorbike to work.",
+    "exampleTranslation": "Mẹ đi xe máy đi làm.",
+    "image": "/images/vocabulary/transport/motorbike.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🏍️"
+    }
+  },
+  {
+    "id": "scooter-005",
+    "english": "Scooter",
+    "vietnamese": "Xe tay ga",
+    "phonetic": "/ˈskuːtɚ/",
+    "example": "There are many scooters in Hanoi.",
+    "exampleTranslation": "Ở Hà Nội có rất nhiều xe tay ga.",
+    "image": "/images/vocabulary/transport/scooter.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🛵"
+    }
+  },
+  {
+    "id": "train-006",
+    "english": "Train",
+    "vietnamese": "Tàu hỏa",
+    "phonetic": "/treɪn/",
+    "example": "The train is very long.",
+    "exampleTranslation": "Đoàn tàu hỏa rất dài.",
+    "image": "/images/vocabulary/transport/train.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚆"
+    }
+  },
+  {
+    "id": "airplane-007",
+    "english": "Airplane",
+    "vietnamese": "Máy bay",
+    "phonetic": "/ˈerpleɪn/",
+    "example": "The airplane flies in the sky.",
+    "exampleTranslation": "Máy bay bay trên bầu trời.",
+    "image": "/images/vocabulary/transport/airplane.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "✈️"
+    }
+  },
+  {
+    "id": "helicopter-008",
+    "english": "Helicopter",
+    "vietnamese": "Trực thăng",
+    "phonetic": "/ˈhelɪkɑːptɚ/",
+    "example": "The helicopter is very loud.",
+    "exampleTranslation": "Máy bay trực thăng rất ồn.",
+    "image": "/images/vocabulary/transport/helicopter.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚁"
+    }
+  },
+  {
+    "id": "boat-009",
+    "english": "Boat",
+    "vietnamese": "Con thuyền",
+    "phonetic": "/boʊt/",
+    "example": "We go fishing in a boat.",
+    "exampleTranslation": "Chúng tôi đi câu cá trên thuyền.",
+    "image": "/images/vocabulary/transport/boat.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "⛵"
+    }
+  },
+  {
+    "id": "ship-010",
+    "english": "Ship",
+    "vietnamese": "Tàu thủy",
+    "phonetic": "/ʃɪp/",
+    "example": "The ship is on the sea.",
+    "exampleTranslation": "Con tàu thủy ở trên biển.",
+    "image": "/images/vocabulary/transport/ship.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚢"
+    }
+  },
+  {
+    "id": "taxi-011",
+    "english": "Taxi",
+    "vietnamese": "Xe taxi",
+    "phonetic": "/ˈtæksi/",
+    "example": "Let's take a taxi.",
+    "exampleTranslation": "Chúng ta đi taxi nhé.",
+    "image": "/images/vocabulary/transport/taxi.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚕"
+    }
+  },
+  {
+    "id": "truck-012",
+    "english": "Truck",
+    "vietnamese": "Xe tải",
+    "phonetic": "/trʌk/",
+    "example": "The truck is big and heavy.",
+    "exampleTranslation": "Chiếc xe tải to và nặng.",
+    "image": "/images/vocabulary/transport/truck.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚚"
+    }
+  },
+  {
+    "id": "fire-engine-013",
+    "english": "Fire engine",
+    "vietnamese": "Xe cứu hỏa",
+    "phonetic": "/ˈfaɪɚ ˌendʒɪn/",
+    "example": "The fire engine is red.",
+    "exampleTranslation": "Xe cứu hỏa màu đỏ.",
+    "image": "/images/vocabulary/transport/fire-engine.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚒"
+    }
+  },
+  {
+    "id": "ambulance-014",
+    "english": "Ambulance",
+    "vietnamese": "Xe cứu thương",
+    "phonetic": "/ˈæmbjələns/",
+    "example": "The ambulance goes to the hospital.",
+    "exampleTranslation": "Xe cứu thương đi đến bệnh viện.",
+    "image": "/images/vocabulary/transport/ambulance.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚑"
+    }
+  },
+  {
+    "id": "police-car-015",
+    "english": "Police car",
+    "vietnamese": "Xe cảnh sát",
+    "phonetic": "/pəˈliːs kɑːr/",
+    "example": "The police car is fast.",
+    "exampleTranslation": "Xe cảnh sát chạy rất nhanh.",
+    "image": "/images/vocabulary/transport/police-car.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚓"
+    }
+  },
+  {
+    "id": "tractor-016",
+    "english": "Tractor",
+    "vietnamese": "Máy kéo",
+    "phonetic": "/ˈtræktɚ/",
+    "example": "The farmer drives a tractor.",
+    "exampleTranslation": "Bác nông dân lái máy kéo.",
+    "image": "/images/vocabulary/transport/tractor.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚜"
+    }
+  },
+  {
+    "id": "subway-017",
+    "english": "Subway",
+    "vietnamese": "Tàu điện ngầm",
+    "phonetic": "/ˈsʌbweɪ/",
+    "example": "We take the subway in the city.",
+    "exampleTranslation": "Chúng tôi đi tàu điện ngầm trong thành phố.",
+    "image": "/images/vocabulary/transport/subway.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚇"
+    }
+  },
+  {
+    "id": "cable-car-018",
+    "english": "Cable car",
+    "vietnamese": "Cáp treo",
+    "phonetic": "/ˈkeɪbl kɑːr/",
+    "example": "We go up the mountain by cable car.",
+    "exampleTranslation": "Chúng tôi lên núi bằng cáp treo.",
+    "image": "/images/vocabulary/transport/cable-car.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚡"
+    }
+  },
+  {
+    "id": "van-019",
+    "english": "Van",
+    "vietnamese": "Xe chở hàng nhỏ",
+    "phonetic": "/væn/",
+    "example": "The van brings our new sofa.",
+    "exampleTranslation": "Chiếc xe chở hàng mang ghế sô-pha mới đến.",
+    "image": "/images/vocabulary/transport/van.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚐"
+    }
+  },
+  {
+    "id": "kick-scooter-020",
+    "english": "Kick scooter",
+    "vietnamese": "Xe trượt scooter",
+    "phonetic": "/ˈkɪk ˌskuːtɚ/",
+    "example": "I ride my kick scooter in the park.",
+    "exampleTranslation": "Tôi đi xe trượt scooter trong công viên.",
+    "image": "/images/vocabulary/transport/kick-scooter.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🛴"
+    }
+  },
+  {
+    "id": "canoe-021",
+    "english": "Canoe",
+    "vietnamese": "Chiếc xuồng",
+    "phonetic": "/kəˈnuː/",
+    "example": "We paddle the canoe on the river.",
+    "exampleTranslation": "Chúng tôi chèo xuồng trên sông.",
+    "image": "/images/vocabulary/transport/canoe.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🛶"
+    }
+  },
+  {
+    "id": "traffic-light-022",
+    "english": "Traffic light",
+    "vietnamese": "Đèn giao thông",
+    "phonetic": "/ˈtræfɪk laɪt/",
+    "example": "Stop at the red traffic light.",
+    "exampleTranslation": "Hãy dừng lại khi đèn giao thông màu đỏ.",
+    "image": "/images/vocabulary/transport/traffic-light.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚦"
+    }
+  },
+  {
+    "id": "road-023",
+    "english": "Road",
+    "vietnamese": "Con đường",
+    "phonetic": "/roʊd/",
+    "example": "Look left and right before you cross the road.",
+    "exampleTranslation": "Hãy nhìn trái nhìn phải trước khi qua đường.",
+    "image": "/images/vocabulary/transport/road.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🛣️"
+    }
+  },
+  {
+    "id": "bridge-024",
+    "english": "Bridge",
+    "vietnamese": "Cây cầu",
+    "phonetic": "/brɪdʒ/",
+    "example": "The bridge is over the river.",
+    "exampleTranslation": "Cây cầu bắc qua sông.",
+    "image": "/images/vocabulary/transport/bridge.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🌉"
+    }
+  },
+  {
+    "id": "ticket-025",
+    "english": "Ticket",
+    "vietnamese": "Cái vé",
+    "phonetic": "/ˈtɪkɪt/",
+    "example": "Here is your train ticket.",
+    "exampleTranslation": "Đây là vé tàu của bạn.",
+    "image": "/images/vocabulary/transport/ticket.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🎫"
+    }
+  },
+  {
+    "id": "station-026",
+    "english": "Station",
+    "vietnamese": "Nhà ga",
+    "phonetic": "/ˈsteɪʃn/",
+    "example": "The train is at the station.",
+    "exampleTranslation": "Tàu đang ở nhà ga.",
+    "image": "/images/vocabulary/transport/station.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🚉"
+    }
+  },
+  {
+    "id": "airport-027",
+    "english": "Airport",
+    "vietnamese": "Sân bay",
+    "phonetic": "/ˈerpɔːrt/",
+    "example": "We go to the airport early.",
+    "exampleTranslation": "Chúng tôi đến sân bay sớm.",
+    "image": "/images/vocabulary/transport/airport.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "🛫"
+    }
+  },
+  {
+    "id": "gas-station-028",
+    "english": "Gas station",
+    "vietnamese": "Trạm xăng",
+    "phonetic": "/ˈɡæs ˌsteɪʃn/",
+    "example": "Dad stops at the gas station.",
+    "exampleTranslation": "Bố dừng lại ở trạm xăng.",
+    "image": "/images/vocabulary/transport/gas-station.svg",
+    "category": "transport",
+    "art": {
+      "type": "emoji",
+      "value": "⛽"
+    }
+  }
+]

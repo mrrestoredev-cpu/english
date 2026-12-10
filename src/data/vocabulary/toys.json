@@ -1,0 +1,296 @@
+[
+  {
+    "id": "toy-001",
+    "english": "Toy",
+    "vietnamese": "Đồ chơi",
+    "phonetic": "/tɔɪ/",
+    "example": "Put your toys away.",
+    "exampleTranslation": "Hãy cất đồ chơi đi.",
+    "image": "/images/vocabulary/toys/toy.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🧸🪀"
+    }
+  },
+  {
+    "id": "doll-002",
+    "english": "Doll",
+    "vietnamese": "Búp bê",
+    "phonetic": "/dɑːl/",
+    "example": "My doll has long hair.",
+    "exampleTranslation": "Búp bê của tôi có mái tóc dài.",
+    "image": "/images/vocabulary/toys/doll.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🪆"
+    }
+  },
+  {
+    "id": "teddy-bear-003",
+    "english": "Teddy bear",
+    "vietnamese": "Gấu bông",
+    "phonetic": "/ˈtedi ber/",
+    "example": "I sleep with my teddy bear.",
+    "exampleTranslation": "Tôi ngủ cùng gấu bông.",
+    "image": "/images/vocabulary/toys/teddy-bear.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🧸"
+    }
+  },
+  {
+    "id": "kite-004",
+    "english": "Kite",
+    "vietnamese": "Con diều",
+    "phonetic": "/kaɪt/",
+    "example": "The kite flies high.",
+    "exampleTranslation": "Con diều bay cao.",
+    "image": "/images/vocabulary/toys/kite.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🪁"
+    }
+  },
+  {
+    "id": "balloon-005",
+    "english": "Balloon",
+    "vietnamese": "Quả bóng bay",
+    "phonetic": "/bəˈluːn/",
+    "example": "I have a red balloon.",
+    "exampleTranslation": "Tôi có một quả bóng bay màu đỏ.",
+    "image": "/images/vocabulary/toys/balloon.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🎈"
+    }
+  },
+  {
+    "id": "robot-006",
+    "english": "Robot",
+    "vietnamese": "Người máy",
+    "phonetic": "/ˈroʊbɑːt/",
+    "example": "My robot can walk.",
+    "exampleTranslation": "Người máy của tôi có thể đi.",
+    "image": "/images/vocabulary/toys/robot.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🤖"
+    }
+  },
+  {
+    "id": "puzzle-007",
+    "english": "Puzzle",
+    "vietnamese": "Trò ghép hình",
+    "phonetic": "/ˈpʌzl/",
+    "example": "This puzzle has fifty pieces.",
+    "exampleTranslation": "Bộ ghép hình này có năm mươi mảnh.",
+    "image": "/images/vocabulary/toys/puzzle.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🧩"
+    }
+  },
+  {
+    "id": "building-blocks-008",
+    "english": "Building blocks",
+    "vietnamese": "Bộ xếp hình",
+    "phonetic": "/ˈbɪldɪŋ blɑːks/",
+    "example": "I build a house with blocks.",
+    "exampleTranslation": "Tôi xây một ngôi nhà bằng bộ xếp hình.",
+    "image": "/images/vocabulary/toys/building-blocks.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🧱"
+    }
+  },
+  {
+    "id": "toy-car-009",
+    "english": "Toy car",
+    "vietnamese": "Ô tô đồ chơi",
+    "phonetic": "/tɔɪ kɑːr/",
+    "example": "My toy car is very fast.",
+    "exampleTranslation": "Ô tô đồ chơi của tôi chạy rất nhanh.",
+    "image": "/images/vocabulary/toys/toy-car.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🏎️"
+    }
+  },
+  {
+    "id": "ball-010",
+    "english": "Ball",
+    "vietnamese": "Quả bóng",
+    "phonetic": "/bɔːl/",
+    "example": "Throw the ball to me!",
+    "exampleTranslation": "Ném quả bóng cho tôi đi!",
+    "image": "/images/vocabulary/toys/ball.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "⚽"
+    }
+  },
+  {
+    "id": "dice-011",
+    "english": "Dice",
+    "vietnamese": "Xúc xắc",
+    "phonetic": "/daɪs/",
+    "example": "Roll the dice.",
+    "exampleTranslation": "Hãy gieo xúc xắc.",
+    "image": "/images/vocabulary/toys/dice.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🎲"
+    }
+  },
+  {
+    "id": "cards-012",
+    "english": "Cards",
+    "vietnamese": "Thẻ bài",
+    "phonetic": "/kɑːrdz/",
+    "example": "We play cards together.",
+    "exampleTranslation": "Chúng tôi chơi bài cùng nhau.",
+    "image": "/images/vocabulary/toys/cards.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🃏"
+    }
+  },
+  {
+    "id": "chess-013",
+    "english": "Chess",
+    "vietnamese": "Cờ vua",
+    "phonetic": "/tʃes/",
+    "example": "Grandpa teaches me chess.",
+    "exampleTranslation": "Ông dạy tôi chơi cờ vua.",
+    "image": "/images/vocabulary/toys/chess.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "♟️"
+    }
+  },
+  {
+    "id": "bubbles-014",
+    "english": "Bubbles",
+    "vietnamese": "Bong bóng xà phòng",
+    "phonetic": "/ˈbʌblz/",
+    "example": "I blow bubbles in the garden.",
+    "exampleTranslation": "Tôi thổi bong bóng xà phòng trong vườn.",
+    "image": "/images/vocabulary/toys/bubbles.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🫧"
+    }
+  },
+  {
+    "id": "magic-wand-015",
+    "english": "Magic wand",
+    "vietnamese": "Đũa phép",
+    "phonetic": "/ˈmædʒɪk wɑːnd/",
+    "example": "The fairy has a magic wand.",
+    "exampleTranslation": "Cô tiên có một cây đũa phép.",
+    "image": "/images/vocabulary/toys/magic-wand.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🪄"
+    }
+  },
+  {
+    "id": "skateboard-016",
+    "english": "Skateboard",
+    "vietnamese": "Ván trượt",
+    "phonetic": "/ˈskeɪtbɔːrd/",
+    "example": "He rides a skateboard.",
+    "exampleTranslation": "Cậu ấy chơi ván trượt.",
+    "image": "/images/vocabulary/toys/skateboard.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🛹"
+    }
+  },
+  {
+    "id": "yo-yo-017",
+    "english": "Yo-yo",
+    "vietnamese": "Con quay yo-yo",
+    "phonetic": "/ˈjoʊ joʊ/",
+    "example": "I can play with a yo-yo.",
+    "exampleTranslation": "Tôi biết chơi yo-yo.",
+    "image": "/images/vocabulary/toys/yo-yo.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🪀"
+    }
+  },
+  {
+    "id": "slide-018",
+    "english": "Slide",
+    "vietnamese": "Cầu trượt",
+    "phonetic": "/slaɪd/",
+    "example": "The slide in the park is fun.",
+    "exampleTranslation": "Cầu trượt trong công viên rất vui.",
+    "image": "/images/vocabulary/toys/slide.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🛝"
+    }
+  },
+  {
+    "id": "toy-train-019",
+    "english": "Toy train",
+    "vietnamese": "Tàu hỏa đồ chơi",
+    "phonetic": "/tɔɪ treɪn/",
+    "example": "My toy train goes round and round.",
+    "exampleTranslation": "Tàu hỏa đồ chơi của tôi chạy vòng vòng.",
+    "image": "/images/vocabulary/toys/toy-train.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🚂"
+    }
+  },
+  {
+    "id": "rocking-horse-020",
+    "english": "Rocking horse",
+    "vietnamese": "Ngựa gỗ bập bênh",
+    "phonetic": "/ˈrɑːkɪŋ hɔːrs/",
+    "example": "My little brother sits on the rocking horse.",
+    "exampleTranslation": "Em trai tôi ngồi trên con ngựa gỗ bập bênh.",
+    "image": "/images/vocabulary/toys/rocking-horse.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🎠"
+    }
+  },
+  {
+    "id": "video-game-021",
+    "english": "Video game",
+    "vietnamese": "Trò chơi điện tử",
+    "phonetic": "/ˈvɪdioʊ ɡeɪm/",
+    "example": "Don't play video games too long.",
+    "exampleTranslation": "Đừng chơi trò chơi điện tử quá lâu.",
+    "image": "/images/vocabulary/toys/video-game.svg",
+    "category": "toys",
+    "art": {
+      "type": "emoji",
+      "value": "🕹️"
+    }
+  }
+]

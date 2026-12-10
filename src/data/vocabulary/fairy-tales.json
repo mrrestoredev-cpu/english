@@ -1,0 +1,282 @@
+[
+  {
+    "id": "dragon-001",
+    "english": "Dragon",
+    "vietnamese": "Con rồng",
+    "phonetic": "/ˈdræɡən/",
+    "example": "The dragon can breathe fire.",
+    "exampleTranslation": "Con rồng có thể phun lửa.",
+    "image": "/images/vocabulary/fairy-tales/dragon.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🐉"
+    }
+  },
+  {
+    "id": "unicorn-002",
+    "english": "Unicorn",
+    "vietnamese": "Kỳ lân",
+    "phonetic": "/ˈjuːnɪkɔːrn/",
+    "example": "The unicorn has one horn.",
+    "exampleTranslation": "Kỳ lân có một chiếc sừng.",
+    "image": "/images/vocabulary/fairy-tales/unicorn.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🦄"
+    }
+  },
+  {
+    "id": "fairy-003",
+    "english": "Fairy",
+    "vietnamese": "Cô tiên",
+    "phonetic": "/ˈferi/",
+    "example": "The fairy has small wings.",
+    "exampleTranslation": "Cô tiên có đôi cánh nhỏ.",
+    "image": "/images/vocabulary/fairy-tales/fairy.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧚"
+    }
+  },
+  {
+    "id": "ghost-004",
+    "english": "Ghost",
+    "vietnamese": "Con ma",
+    "phonetic": "/ɡoʊst/",
+    "example": "The ghost says \"Boo!\"",
+    "exampleTranslation": "Con ma kêu \"Hù!\"",
+    "image": "/images/vocabulary/fairy-tales/ghost.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "👻"
+    }
+  },
+  {
+    "id": "witch-005",
+    "english": "Witch",
+    "vietnamese": "Mụ phù thủy",
+    "phonetic": "/wɪtʃ/",
+    "example": "The witch flies on a broom.",
+    "exampleTranslation": "Mụ phù thủy bay trên cây chổi.",
+    "image": "/images/vocabulary/fairy-tales/witch.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧙‍♀️"
+    }
+  },
+  {
+    "id": "wizard-006",
+    "english": "Wizard",
+    "vietnamese": "Phù thủy, pháp sư",
+    "phonetic": "/ˈwɪzɚd/",
+    "example": "The wizard has a long beard.",
+    "exampleTranslation": "Pháp sư có bộ râu dài.",
+    "image": "/images/vocabulary/fairy-tales/wizard.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧙‍♂️"
+    }
+  },
+  {
+    "id": "monster-007",
+    "english": "Monster",
+    "vietnamese": "Quái vật",
+    "phonetic": "/ˈmɑːnstɚ/",
+    "example": "The monster is green.",
+    "exampleTranslation": "Con quái vật màu xanh lá.",
+    "image": "/images/vocabulary/fairy-tales/monster.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "👾"
+    }
+  },
+  {
+    "id": "dinosaur-008",
+    "english": "Dinosaur",
+    "vietnamese": "Khủng long",
+    "phonetic": "/ˈdaɪnəsɔːr/",
+    "example": "Dinosaurs lived a long time ago.",
+    "exampleTranslation": "Khủng long sống từ rất lâu rồi.",
+    "image": "/images/vocabulary/fairy-tales/dinosaur.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🦕"
+    }
+  },
+  {
+    "id": "superhero-009",
+    "english": "Superhero",
+    "vietnamese": "Siêu anh hùng",
+    "phonetic": "/ˈsuːpɚhɪroʊ/",
+    "example": "The superhero can fly.",
+    "exampleTranslation": "Siêu anh hùng có thể bay.",
+    "image": "/images/vocabulary/fairy-tales/superhero.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🦸"
+    }
+  },
+  {
+    "id": "pirate-010",
+    "english": "Pirate",
+    "vietnamese": "Cướp biển",
+    "phonetic": "/ˈpaɪrət/",
+    "example": "The pirate has a ship.",
+    "exampleTranslation": "Tên cướp biển có một con tàu.",
+    "image": "/images/vocabulary/fairy-tales/pirate.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🏴‍☠️"
+    }
+  },
+  {
+    "id": "treasure-011",
+    "english": "Treasure",
+    "vietnamese": "Kho báu",
+    "phonetic": "/ˈtreʒɚ/",
+    "example": "They find the treasure.",
+    "exampleTranslation": "Họ tìm thấy kho báu.",
+    "image": "/images/vocabulary/fairy-tales/treasure.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "💰"
+    }
+  },
+  {
+    "id": "elf-012",
+    "english": "Elf",
+    "vietnamese": "Chú yêu tinh",
+    "phonetic": "/elf/",
+    "example": "The elf has pointy ears.",
+    "exampleTranslation": "Chú yêu tinh có đôi tai nhọn.",
+    "image": "/images/vocabulary/fairy-tales/elf.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧝"
+    }
+  },
+  {
+    "id": "genie-013",
+    "english": "Genie",
+    "vietnamese": "Thần đèn",
+    "phonetic": "/ˈdʒiːni/",
+    "example": "The genie gives three wishes.",
+    "exampleTranslation": "Thần đèn ban cho ba điều ước.",
+    "image": "/images/vocabulary/fairy-tales/genie.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧞"
+    }
+  },
+  {
+    "id": "prince-014",
+    "english": "Prince",
+    "vietnamese": "Hoàng tử",
+    "phonetic": "/prɪns/",
+    "example": "The prince rides a white horse.",
+    "exampleTranslation": "Hoàng tử cưỡi ngựa trắng.",
+    "image": "/images/vocabulary/fairy-tales/prince.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🤴"
+    }
+  },
+  {
+    "id": "princess-015",
+    "english": "Princess",
+    "vietnamese": "Công chúa",
+    "phonetic": "/ˈprɪnses/",
+    "example": "The princess is kind.",
+    "exampleTranslation": "Công chúa rất tốt bụng.",
+    "image": "/images/vocabulary/fairy-tales/princess.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "👸"
+    }
+  },
+  {
+    "id": "magic-016",
+    "english": "Magic",
+    "vietnamese": "Phép thuật",
+    "phonetic": "/ˈmædʒɪk/",
+    "example": "It is magic!",
+    "exampleTranslation": "Đó là phép thuật!",
+    "image": "/images/vocabulary/fairy-tales/magic.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "✨🔮"
+    }
+  },
+  {
+    "id": "fairy-tale-017",
+    "english": "Fairy tale",
+    "vietnamese": "Truyện cổ tích",
+    "phonetic": "/ˈferi teɪl/",
+    "example": "I love reading fairy tales.",
+    "exampleTranslation": "Tôi thích đọc truyện cổ tích.",
+    "image": "/images/vocabulary/fairy-tales/fairy-tale.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "📖🏰"
+    }
+  },
+  {
+    "id": "giant-018",
+    "english": "Giant",
+    "vietnamese": "Người khổng lồ",
+    "phonetic": "/ˈdʒaɪənt/",
+    "example": "The giant is very tall.",
+    "exampleTranslation": "Người khổng lồ rất cao.",
+    "image": "/images/vocabulary/fairy-tales/giant.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🧌"
+    }
+  },
+  {
+    "id": "knight-019",
+    "english": "Knight",
+    "vietnamese": "Hiệp sĩ",
+    "phonetic": "/naɪt/",
+    "example": "The knight saves the princess.",
+    "exampleTranslation": "Chàng hiệp sĩ cứu công chúa.",
+    "image": "/images/vocabulary/fairy-tales/knight.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🛡️⚔️"
+    }
+  },
+  {
+    "id": "crystal-ball-020",
+    "english": "Crystal ball",
+    "vietnamese": "Quả cầu pha lê",
+    "phonetic": "/ˌkrɪstl ˈbɔːl/",
+    "example": "The witch looks into the crystal ball.",
+    "exampleTranslation": "Mụ phù thủy nhìn vào quả cầu pha lê.",
+    "image": "/images/vocabulary/fairy-tales/crystal-ball.svg",
+    "category": "fairy-tales",
+    "art": {
+      "type": "emoji",
+      "value": "🔮"
+    }
+  }
+]

@@ -87,7 +87,7 @@ const benefits: { icon: string; title: UIKey; text: UIKey }[] = [
       </div>
       <ul class="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-5">
         {
-          categories.map((c) => (
+          categories.slice(0, 10).map((c) => (
             <li>
               <CategoryCard category={c} wordIds={vocabularyByCategory[c.slug].map((w) => w.id)} showProgress={false} />
             </li>

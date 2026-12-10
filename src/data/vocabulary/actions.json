@@ -1,0 +1,940 @@
+[
+  {
+    "id": "walk-001",
+    "english": "Walk",
+    "vietnamese": "Đi bộ",
+    "phonetic": "/wɔːk/",
+    "example": "I walk to school.",
+    "exampleTranslation": "Tôi đi bộ đến trường.",
+    "image": "/images/vocabulary/actions/walk.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🚶"
+    }
+  },
+  {
+    "id": "jump-002",
+    "english": "Jump",
+    "vietnamese": "Nhảy",
+    "phonetic": "/dʒʌmp/",
+    "example": "Frogs can jump.",
+    "exampleTranslation": "Ếch có thể nhảy.",
+    "image": "/images/vocabulary/actions/jump.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🤾"
+    }
+  },
+  {
+    "id": "climb-003",
+    "english": "Climb",
+    "vietnamese": "Leo, trèo",
+    "phonetic": "/klaɪm/",
+    "example": "Monkeys climb trees.",
+    "exampleTranslation": "Khỉ trèo cây.",
+    "image": "/images/vocabulary/actions/climb.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🐒🌳"
+    }
+  },
+  {
+    "id": "fly-004",
+    "english": "Fly",
+    "vietnamese": "Bay",
+    "phonetic": "/flaɪ/",
+    "example": "Butterflies fly in the garden.",
+    "exampleTranslation": "Những con bướm bay trong vườn.",
+    "image": "/images/vocabulary/actions/fly.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🦋"
+    }
+  },
+  {
+    "id": "write-005",
+    "english": "Write",
+    "vietnamese": "Viết",
+    "phonetic": "/raɪt/",
+    "example": "Write your name here.",
+    "exampleTranslation": "Hãy viết tên em vào đây.",
+    "image": "/images/vocabulary/actions/write.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "✍️"
+    }
+  },
+  {
+    "id": "cook-006",
+    "english": "Cook",
+    "vietnamese": "Nấu ăn",
+    "phonetic": "/kʊk/",
+    "example": "Dad likes to cook.",
+    "exampleTranslation": "Bố thích nấu ăn.",
+    "image": "/images/vocabulary/actions/cook.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🍳"
+    }
+  },
+  {
+    "id": "wash-007",
+    "english": "Wash",
+    "vietnamese": "Rửa, giặt",
+    "phonetic": "/wɑːʃ/",
+    "example": "Wash your hands before you eat.",
+    "exampleTranslation": "Hãy rửa tay trước khi ăn.",
+    "image": "/images/vocabulary/actions/wash.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🫧🙌"
+    }
+  },
+  {
+    "id": "close-008",
+    "english": "Close",
+    "vietnamese": "Đóng",
+    "phonetic": "/kloʊz/",
+    "example": "Close your eyes.",
+    "exampleTranslation": "Hãy nhắm mắt lại.",
+    "image": "/images/vocabulary/actions/close.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🚪⬅️"
+    }
+  },
+  {
+    "id": "throw-009",
+    "english": "Throw",
+    "vietnamese": "Ném",
+    "phonetic": "/θroʊ/",
+    "example": "Throw the ball!",
+    "exampleTranslation": "Ném quả bóng đi!",
+    "image": "/images/vocabulary/actions/throw.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🥏"
+    }
+  },
+  {
+    "id": "catch-010",
+    "english": "Catch",
+    "vietnamese": "Bắt, chụp",
+    "phonetic": "/kætʃ/",
+    "example": "Can you catch the ball?",
+    "exampleTranslation": "Bạn có bắt được quả bóng không?",
+    "image": "/images/vocabulary/actions/catch.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧤⚾"
+    }
+  },
+  {
+    "id": "kick-011",
+    "english": "Kick",
+    "vietnamese": "Đá",
+    "phonetic": "/kɪk/",
+    "example": "Kick the ball into the goal.",
+    "exampleTranslation": "Đá bóng vào khung thành.",
+    "image": "/images/vocabulary/actions/kick.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🦵⚽"
+    }
+  },
+  {
+    "id": "push-012",
+    "english": "Push",
+    "vietnamese": "Đẩy",
+    "phonetic": "/pʊʃ/",
+    "example": "Push the door to open it.",
+    "exampleTranslation": "Hãy đẩy cửa để mở.",
+    "image": "/images/vocabulary/actions/push.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🛒"
+    }
+  },
+  {
+    "id": "pull-013",
+    "english": "Pull",
+    "vietnamese": "Kéo",
+    "phonetic": "/pʊl/",
+    "example": "Pull the rope!",
+    "exampleTranslation": "Kéo sợi dây đi!",
+    "image": "/images/vocabulary/actions/pull.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🪢"
+    }
+  },
+  {
+    "id": "carry-014",
+    "english": "Carry",
+    "vietnamese": "Mang, xách",
+    "phonetic": "/ˈkæri/",
+    "example": "I carry my bag to school.",
+    "exampleTranslation": "Tôi mang cặp đến trường.",
+    "image": "/images/vocabulary/actions/carry.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "📦🚶"
+    }
+  },
+  {
+    "id": "give-015",
+    "english": "Give",
+    "vietnamese": "Cho, tặng",
+    "phonetic": "/ɡɪv/",
+    "example": "Give me the book, please.",
+    "exampleTranslation": "Làm ơn đưa tôi quyển sách.",
+    "image": "/images/vocabulary/actions/give.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🤲"
+    }
+  },
+  {
+    "id": "buy-016",
+    "english": "Buy",
+    "vietnamese": "Mua",
+    "phonetic": "/baɪ/",
+    "example": "I want to buy a new toy.",
+    "exampleTranslation": "Tôi muốn mua một món đồ chơi mới.",
+    "image": "/images/vocabulary/actions/buy.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "💳"
+    }
+  },
+  {
+    "id": "sell-017",
+    "english": "Sell",
+    "vietnamese": "Bán",
+    "phonetic": "/sel/",
+    "example": "They sell fruit at the market.",
+    "exampleTranslation": "Họ bán trái cây ở chợ.",
+    "image": "/images/vocabulary/actions/sell.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "💵"
+    }
+  },
+  {
+    "id": "find-018",
+    "english": "Find",
+    "vietnamese": "Tìm thấy",
+    "phonetic": "/faɪnd/",
+    "example": "I can't find my pen.",
+    "exampleTranslation": "Tôi không tìm thấy bút của mình.",
+    "image": "/images/vocabulary/actions/find.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔍"
+    }
+  },
+  {
+    "id": "look-019",
+    "english": "Look",
+    "vietnamese": "Nhìn",
+    "phonetic": "/lʊk/",
+    "example": "Look at the board.",
+    "exampleTranslation": "Hãy nhìn lên bảng.",
+    "image": "/images/vocabulary/actions/look.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧐"
+    }
+  },
+  {
+    "id": "see-020",
+    "english": "See",
+    "vietnamese": "Thấy",
+    "phonetic": "/siː/",
+    "example": "I can see a bird.",
+    "exampleTranslation": "Tôi có thể thấy một con chim.",
+    "image": "/images/vocabulary/actions/see.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👁️"
+    }
+  },
+  {
+    "id": "hear-021",
+    "english": "Hear",
+    "vietnamese": "Nghe thấy",
+    "phonetic": "/hɪr/",
+    "example": "Can you hear me?",
+    "exampleTranslation": "Bạn có nghe thấy tôi không?",
+    "image": "/images/vocabulary/actions/hear.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔊👂"
+    }
+  },
+  {
+    "id": "listen-022",
+    "english": "Listen",
+    "vietnamese": "Lắng nghe",
+    "phonetic": "/ˈlɪsn/",
+    "example": "Listen to the teacher.",
+    "exampleTranslation": "Hãy lắng nghe cô giáo.",
+    "image": "/images/vocabulary/actions/listen.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👂🎶"
+    }
+  },
+  {
+    "id": "talk-023",
+    "english": "Talk",
+    "vietnamese": "Nói chuyện",
+    "phonetic": "/tɔːk/",
+    "example": "Don't talk in class.",
+    "exampleTranslation": "Đừng nói chuyện trong lớp.",
+    "image": "/images/vocabulary/actions/talk.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🗣️"
+    }
+  },
+  {
+    "id": "shout-024",
+    "english": "Shout",
+    "vietnamese": "Hét lên",
+    "phonetic": "/ʃaʊt/",
+    "example": "Don't shout, please.",
+    "exampleTranslation": "Làm ơn đừng hét lên.",
+    "image": "/images/vocabulary/actions/shout.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🗯️"
+    }
+  },
+  {
+    "id": "think-025",
+    "english": "Think",
+    "vietnamese": "Suy nghĩ",
+    "phonetic": "/θɪŋk/",
+    "example": "Let me think.",
+    "exampleTranslation": "Để tôi suy nghĩ đã.",
+    "image": "/images/vocabulary/actions/think.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🤔"
+    }
+  },
+  {
+    "id": "know-026",
+    "english": "Know",
+    "vietnamese": "Biết",
+    "phonetic": "/noʊ/",
+    "example": "I know the answer.",
+    "exampleTranslation": "Tôi biết câu trả lời.",
+    "image": "/images/vocabulary/actions/know.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧠✅"
+    }
+  },
+  {
+    "id": "learn-027",
+    "english": "Learn",
+    "vietnamese": "Học",
+    "phonetic": "/lɝːn/",
+    "example": "I learn English at school.",
+    "exampleTranslation": "Tôi học tiếng Anh ở trường.",
+    "image": "/images/vocabulary/actions/learn.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🎓"
+    }
+  },
+  {
+    "id": "teach-028",
+    "english": "Teach",
+    "vietnamese": "Dạy",
+    "phonetic": "/tiːtʃ/",
+    "example": "Mom teaches me to cook.",
+    "exampleTranslation": "Mẹ dạy tôi nấu ăn.",
+    "image": "/images/vocabulary/actions/teach.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🏫📖"
+    }
+  },
+  {
+    "id": "remember-029",
+    "english": "Remember",
+    "vietnamese": "Nhớ",
+    "phonetic": "/rɪˈmembɚ/",
+    "example": "Remember to bring your book.",
+    "exampleTranslation": "Nhớ mang theo sách nhé.",
+    "image": "/images/vocabulary/actions/remember.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🎗️"
+    }
+  },
+  {
+    "id": "forget-030",
+    "english": "Forget",
+    "vietnamese": "Quên",
+    "phonetic": "/fɚˈɡet/",
+    "example": "Don't forget your hat!",
+    "exampleTranslation": "Đừng quên mũ của bạn!",
+    "image": "/images/vocabulary/actions/forget.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🤷"
+    }
+  },
+  {
+    "id": "help-031",
+    "english": "Help",
+    "vietnamese": "Giúp đỡ",
+    "phonetic": "/help/",
+    "example": "Can you help me?",
+    "exampleTranslation": "Bạn có thể giúp tôi không?",
+    "image": "/images/vocabulary/actions/help.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🙋"
+    }
+  },
+  {
+    "id": "hug-032",
+    "english": "Hug",
+    "vietnamese": "Ôm",
+    "phonetic": "/hʌɡ/",
+    "example": "I hug my mom.",
+    "exampleTranslation": "Tôi ôm mẹ.",
+    "image": "/images/vocabulary/actions/hug.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🫂"
+    }
+  },
+  {
+    "id": "kiss-033",
+    "english": "Kiss",
+    "vietnamese": "Hôn",
+    "phonetic": "/kɪs/",
+    "example": "Mom kisses me goodnight.",
+    "exampleTranslation": "Mẹ hôn chúc tôi ngủ ngon.",
+    "image": "/images/vocabulary/actions/kiss.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "😘"
+    }
+  },
+  {
+    "id": "clap-034",
+    "english": "Clap",
+    "vietnamese": "Vỗ tay",
+    "phonetic": "/klæp/",
+    "example": "Clap your hands!",
+    "exampleTranslation": "Hãy vỗ tay nào!",
+    "image": "/images/vocabulary/actions/clap.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👏"
+    }
+  },
+  {
+    "id": "wave-035",
+    "english": "Wave",
+    "vietnamese": "Vẫy tay",
+    "phonetic": "/weɪv/",
+    "example": "Wave to your friends.",
+    "exampleTranslation": "Hãy vẫy tay chào các bạn.",
+    "image": "/images/vocabulary/actions/wave.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👋🏽"
+    }
+  },
+  {
+    "id": "touch-036",
+    "english": "Touch",
+    "vietnamese": "Chạm",
+    "phonetic": "/tʌtʃ/",
+    "example": "Touch your nose.",
+    "exampleTranslation": "Hãy chạm vào mũi.",
+    "image": "/images/vocabulary/actions/touch.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👆"
+    }
+  },
+  {
+    "id": "smell-037",
+    "english": "Smell",
+    "vietnamese": "Ngửi",
+    "phonetic": "/smel/",
+    "example": "Smell the flowers.",
+    "exampleTranslation": "Hãy ngửi những bông hoa.",
+    "image": "/images/vocabulary/actions/smell.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👃🌸"
+    }
+  },
+  {
+    "id": "taste-038",
+    "english": "Taste",
+    "vietnamese": "Nếm",
+    "phonetic": "/teɪst/",
+    "example": "Taste this cake. It is yummy!",
+    "exampleTranslation": "Nếm thử bánh này đi. Ngon lắm!",
+    "image": "/images/vocabulary/actions/taste.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "👅🍦"
+    }
+  },
+  {
+    "id": "sit-039",
+    "english": "Sit",
+    "vietnamese": "Ngồi",
+    "phonetic": "/sɪt/",
+    "example": "Sit down, please.",
+    "exampleTranslation": "Mời em ngồi xuống.",
+    "image": "/images/vocabulary/actions/sit.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "💺"
+    }
+  },
+  {
+    "id": "stand-040",
+    "english": "Stand",
+    "vietnamese": "Đứng",
+    "phonetic": "/stænd/",
+    "example": "Stand up, please.",
+    "exampleTranslation": "Mời em đứng lên.",
+    "image": "/images/vocabulary/actions/stand.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧍‍♀️"
+    }
+  },
+  {
+    "id": "stop-041",
+    "english": "Stop",
+    "vietnamese": "Dừng lại",
+    "phonetic": "/stɑːp/",
+    "example": "Stop! The light is red.",
+    "exampleTranslation": "Dừng lại! Đèn đỏ rồi.",
+    "image": "/images/vocabulary/actions/stop.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🛑"
+    }
+  },
+  {
+    "id": "go-042",
+    "english": "Go",
+    "vietnamese": "Đi",
+    "phonetic": "/ɡoʊ/",
+    "example": "Go! The light is green.",
+    "exampleTranslation": "Đi thôi! Đèn xanh rồi.",
+    "image": "/images/vocabulary/actions/go.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🟢"
+    }
+  },
+  {
+    "id": "start-043",
+    "english": "Start",
+    "vietnamese": "Bắt đầu",
+    "phonetic": "/stɑːrt/",
+    "example": "Let's start the game.",
+    "exampleTranslation": "Bắt đầu trò chơi nào.",
+    "image": "/images/vocabulary/actions/start.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "▶️"
+    }
+  },
+  {
+    "id": "finish-044",
+    "english": "Finish",
+    "vietnamese": "Kết thúc, hoàn thành",
+    "phonetic": "/ˈfɪnɪʃ/",
+    "example": "I finish my homework.",
+    "exampleTranslation": "Tôi làm xong bài tập về nhà.",
+    "image": "/images/vocabulary/actions/finish.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🏁"
+    }
+  },
+  {
+    "id": "win-045",
+    "english": "Win",
+    "vietnamese": "Thắng",
+    "phonetic": "/wɪn/",
+    "example": "Our team wins the game.",
+    "exampleTranslation": "Đội chúng tôi thắng trận đấu.",
+    "image": "/images/vocabulary/actions/win.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🎉🏆"
+    }
+  },
+  {
+    "id": "lose-046",
+    "english": "Lose",
+    "vietnamese": "Thua, làm mất",
+    "phonetic": "/luːz/",
+    "example": "Don't lose your key.",
+    "exampleTranslation": "Đừng làm mất chìa khóa.",
+    "image": "/images/vocabulary/actions/lose.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "😞"
+    }
+  },
+  {
+    "id": "build-047",
+    "english": "Build",
+    "vietnamese": "Xây dựng",
+    "phonetic": "/bɪld/",
+    "example": "Let's build a sandcastle.",
+    "exampleTranslation": "Cùng xây một lâu đài cát nào.",
+    "image": "/images/vocabulary/actions/build.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🏗️"
+    }
+  },
+  {
+    "id": "break-048",
+    "english": "Break",
+    "vietnamese": "Làm vỡ",
+    "phonetic": "/breɪk/",
+    "example": "Don't break the glass.",
+    "exampleTranslation": "Đừng làm vỡ cốc.",
+    "image": "/images/vocabulary/actions/break.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "💔"
+    }
+  },
+  {
+    "id": "fix-049",
+    "english": "Fix",
+    "vietnamese": "Sửa chữa",
+    "phonetic": "/fɪks/",
+    "example": "Dad can fix my bike.",
+    "exampleTranslation": "Bố có thể sửa xe đạp cho tôi.",
+    "image": "/images/vocabulary/actions/fix.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔧"
+    }
+  },
+  {
+    "id": "cut-050",
+    "english": "Cut",
+    "vietnamese": "Cắt",
+    "phonetic": "/kʌt/",
+    "example": "Cut the paper with scissors.",
+    "exampleTranslation": "Hãy cắt giấy bằng kéo.",
+    "image": "/images/vocabulary/actions/cut.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "✂️"
+    }
+  },
+  {
+    "id": "grow-051",
+    "english": "Grow",
+    "vietnamese": "Lớn lên, trồng",
+    "phonetic": "/ɡroʊ/",
+    "example": "Plants grow in the sun.",
+    "exampleTranslation": "Cây lớn lên dưới ánh nắng.",
+    "image": "/images/vocabulary/actions/grow.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🌱⬆️"
+    }
+  },
+  {
+    "id": "ride-052",
+    "english": "Ride",
+    "vietnamese": "Cưỡi, đi (xe)",
+    "phonetic": "/raɪd/",
+    "example": "I ride a horse at the farm.",
+    "exampleTranslation": "Tôi cưỡi ngựa ở trang trại.",
+    "image": "/images/vocabulary/actions/ride.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🐎"
+    }
+  },
+  {
+    "id": "drive-053",
+    "english": "Drive",
+    "vietnamese": "Lái xe",
+    "phonetic": "/draɪv/",
+    "example": "My uncle drives a taxi.",
+    "exampleTranslation": "Chú tôi lái xe taxi.",
+    "image": "/images/vocabulary/actions/drive.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🚘"
+    }
+  },
+  {
+    "id": "hide-054",
+    "english": "Hide",
+    "vietnamese": "Trốn, giấu",
+    "phonetic": "/haɪd/",
+    "example": "The cat hides under the bed.",
+    "exampleTranslation": "Con mèo trốn dưới gầm giường.",
+    "image": "/images/vocabulary/actions/hide.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🙈"
+    }
+  },
+  {
+    "id": "turn-on-055",
+    "english": "Turn on",
+    "vietnamese": "Bật",
+    "phonetic": "/tɝːn ˈɑːn/",
+    "example": "Turn on the light, please.",
+    "exampleTranslation": "Làm ơn bật đèn lên.",
+    "image": "/images/vocabulary/actions/turn-on.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔛"
+    }
+  },
+  {
+    "id": "turn-off-056",
+    "english": "Turn off",
+    "vietnamese": "Tắt",
+    "phonetic": "/tɝːn ˈɔːf/",
+    "example": "Turn off the TV.",
+    "exampleTranslation": "Hãy tắt tivi.",
+    "image": "/images/vocabulary/actions/turn-off.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "📴"
+    }
+  },
+  {
+    "id": "count-057",
+    "english": "Count",
+    "vietnamese": "Đếm",
+    "phonetic": "/kaʊnt/",
+    "example": "Count from one to ten.",
+    "exampleTranslation": "Hãy đếm từ một đến mười.",
+    "image": "/images/vocabulary/actions/count.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔢"
+    }
+  },
+  {
+    "id": "spell-058",
+    "english": "Spell",
+    "vietnamese": "Đánh vần",
+    "phonetic": "/spel/",
+    "example": "How do you spell your name?",
+    "exampleTranslation": "Bạn đánh vần tên mình thế nào?",
+    "image": "/images/vocabulary/actions/spell.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🔤✏️"
+    }
+  },
+  {
+    "id": "ask-059",
+    "english": "Ask",
+    "vietnamese": "Hỏi",
+    "phonetic": "/æsk/",
+    "example": "Ask your teacher for help.",
+    "exampleTranslation": "Hãy hỏi cô giáo để được giúp đỡ.",
+    "image": "/images/vocabulary/actions/ask.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "❔"
+    }
+  },
+  {
+    "id": "call-060",
+    "english": "Call",
+    "vietnamese": "Gọi điện",
+    "phonetic": "/kɔːl/",
+    "example": "Call me later.",
+    "exampleTranslation": "Gọi cho tôi sau nhé.",
+    "image": "/images/vocabulary/actions/call.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "📞"
+    }
+  },
+  {
+    "id": "wait-061",
+    "english": "Wait",
+    "vietnamese": "Chờ đợi",
+    "phonetic": "/weɪt/",
+    "example": "Wait for me!",
+    "exampleTranslation": "Chờ tôi với!",
+    "image": "/images/vocabulary/actions/wait.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "⏳"
+    }
+  },
+  {
+    "id": "try-062",
+    "english": "Try",
+    "vietnamese": "Thử, cố gắng",
+    "phonetic": "/traɪ/",
+    "example": "Try again!",
+    "exampleTranslation": "Hãy thử lại!",
+    "image": "/images/vocabulary/actions/try.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🎯"
+    }
+  },
+  {
+    "id": "like-063",
+    "english": "Like",
+    "vietnamese": "Thích",
+    "phonetic": "/laɪk/",
+    "example": "I like ice cream.",
+    "exampleTranslation": "Tôi thích kem.",
+    "image": "/images/vocabulary/actions/like.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "😍"
+    }
+  },
+  {
+    "id": "want-064",
+    "english": "Want",
+    "vietnamese": "Muốn",
+    "phonetic": "/wɑːnt/",
+    "example": "I want a puppy.",
+    "exampleTranslation": "Tôi muốn có một chú chó con.",
+    "image": "/images/vocabulary/actions/want.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🥺"
+    }
+  },
+  {
+    "id": "make-065",
+    "english": "Make",
+    "vietnamese": "Làm, tạo ra",
+    "phonetic": "/meɪk/",
+    "example": "Let's make a card for Mom.",
+    "exampleTranslation": "Cùng làm một tấm thiệp tặng mẹ nào.",
+    "image": "/images/vocabulary/actions/make.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🛠️"
+    }
+  },
+  {
+    "id": "share-066",
+    "english": "Share",
+    "vietnamese": "Chia sẻ",
+    "phonetic": "/ʃer/",
+    "example": "Share your toys with friends.",
+    "exampleTranslation": "Hãy chia sẻ đồ chơi với bạn bè.",
+    "image": "/images/vocabulary/actions/share.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🤝🍪"
+    }
+  },
+  {
+    "id": "travel-067",
+    "english": "Travel",
+    "vietnamese": "Du lịch",
+    "phonetic": "/ˈtrævl/",
+    "example": "We travel to Da Nang in summer.",
+    "exampleTranslation": "Chúng tôi đi du lịch Đà Nẵng vào mùa hè.",
+    "image": "/images/vocabulary/actions/travel.svg",
+    "category": "actions",
+    "art": {
+      "type": "emoji",
+      "value": "🧳"
+    }
+  }
+]

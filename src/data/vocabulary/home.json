@@ -1,0 +1,352 @@
+[
+  {
+    "id": "house-001",
+    "english": "House",
+    "vietnamese": "Ngôi nhà",
+    "phonetic": "/haʊs/",
+    "example": "My house has a red door.",
+    "exampleTranslation": "Nhà tôi có một cánh cửa màu đỏ.",
+    "image": "/images/vocabulary/home/house.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🏠"
+    }
+  },
+  {
+    "id": "door-002",
+    "english": "Door",
+    "vietnamese": "Cánh cửa",
+    "phonetic": "/dɔːr/",
+    "example": "Close the door, please.",
+    "exampleTranslation": "Làm ơn đóng cửa lại.",
+    "image": "/images/vocabulary/home/door.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🚪"
+    }
+  },
+  {
+    "id": "window-003",
+    "english": "Window",
+    "vietnamese": "Cửa sổ",
+    "phonetic": "/ˈwɪndoʊ/",
+    "example": "Open the window.",
+    "exampleTranslation": "Hãy mở cửa sổ ra.",
+    "image": "/images/vocabulary/home/window.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🪟"
+    }
+  },
+  {
+    "id": "bed-004",
+    "english": "Bed",
+    "vietnamese": "Cái giường",
+    "phonetic": "/bed/",
+    "example": "My bed is soft.",
+    "exampleTranslation": "Giường của tôi rất êm.",
+    "image": "/images/vocabulary/home/bed.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🛏️"
+    }
+  },
+  {
+    "id": "sofa-005",
+    "english": "Sofa",
+    "vietnamese": "Ghế sô-pha",
+    "phonetic": "/ˈsoʊfə/",
+    "example": "The cat sleeps on the sofa.",
+    "exampleTranslation": "Con mèo ngủ trên ghế sô-pha.",
+    "image": "/images/vocabulary/home/sofa.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🛋️"
+    }
+  },
+  {
+    "id": "lamp-006",
+    "english": "Lamp",
+    "vietnamese": "Cái đèn",
+    "phonetic": "/læmp/",
+    "example": "Turn on the lamp.",
+    "exampleTranslation": "Hãy bật đèn lên.",
+    "image": "/images/vocabulary/home/lamp.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🪔"
+    }
+  },
+  {
+    "id": "mirror-007",
+    "english": "Mirror",
+    "vietnamese": "Cái gương",
+    "phonetic": "/ˈmɪrɚ/",
+    "example": "I look in the mirror.",
+    "exampleTranslation": "Tôi soi gương.",
+    "image": "/images/vocabulary/home/mirror.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🪞"
+    }
+  },
+  {
+    "id": "clock-008",
+    "english": "Clock",
+    "vietnamese": "Đồng hồ treo tường",
+    "phonetic": "/klɑːk/",
+    "example": "The clock says three o'clock.",
+    "exampleTranslation": "Đồng hồ chỉ ba giờ.",
+    "image": "/images/vocabulary/home/clock.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🕰️"
+    }
+  },
+  {
+    "id": "toilet-009",
+    "english": "Toilet",
+    "vietnamese": "Nhà vệ sinh, bồn cầu",
+    "phonetic": "/ˈtɔɪlət/",
+    "example": "Where is the toilet?",
+    "exampleTranslation": "Nhà vệ sinh ở đâu?",
+    "image": "/images/vocabulary/home/toilet.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🚽"
+    }
+  },
+  {
+    "id": "bathroom-010",
+    "english": "Bathroom",
+    "vietnamese": "Phòng tắm",
+    "phonetic": "/ˈbæθruːm/",
+    "example": "The bathroom is next to my bedroom.",
+    "exampleTranslation": "Phòng tắm ở cạnh phòng ngủ của tôi.",
+    "image": "/images/vocabulary/home/bathroom.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🧻"
+    }
+  },
+  {
+    "id": "bedroom-011",
+    "english": "Bedroom",
+    "vietnamese": "Phòng ngủ",
+    "phonetic": "/ˈbedruːm/",
+    "example": "My bedroom is small.",
+    "exampleTranslation": "Phòng ngủ của tôi nhỏ.",
+    "image": "/images/vocabulary/home/bedroom.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🛏️🌙"
+    }
+  },
+  {
+    "id": "living-room-012",
+    "english": "Living room",
+    "vietnamese": "Phòng khách",
+    "phonetic": "/ˈlɪvɪŋ ruːm/",
+    "example": "We watch TV in the living room.",
+    "exampleTranslation": "Chúng tôi xem tivi ở phòng khách.",
+    "image": "/images/vocabulary/home/living-room.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "📺🛋️"
+    }
+  },
+  {
+    "id": "key-013",
+    "english": "Key",
+    "vietnamese": "Chìa khóa",
+    "phonetic": "/kiː/",
+    "example": "Where is my key?",
+    "exampleTranslation": "Chìa khóa của tôi đâu rồi?",
+    "image": "/images/vocabulary/home/key.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🔑"
+    }
+  },
+  {
+    "id": "lock-014",
+    "english": "Lock",
+    "vietnamese": "Ổ khóa",
+    "phonetic": "/lɑːk/",
+    "example": "Lock the door at night.",
+    "exampleTranslation": "Hãy khóa cửa vào ban đêm.",
+    "image": "/images/vocabulary/home/lock.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🔒"
+    }
+  },
+  {
+    "id": "box-015",
+    "english": "Box",
+    "vietnamese": "Cái hộp",
+    "phonetic": "/bɑːks/",
+    "example": "My toys are in the box.",
+    "exampleTranslation": "Đồ chơi của tôi ở trong hộp.",
+    "image": "/images/vocabulary/home/box.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "📦"
+    }
+  },
+  {
+    "id": "basket-016",
+    "english": "Basket",
+    "vietnamese": "Cái giỏ",
+    "phonetic": "/ˈbæskɪt/",
+    "example": "Put the apples in the basket.",
+    "exampleTranslation": "Hãy cho táo vào giỏ.",
+    "image": "/images/vocabulary/home/basket.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🧺"
+    }
+  },
+  {
+    "id": "broom-017",
+    "english": "Broom",
+    "vietnamese": "Cái chổi",
+    "phonetic": "/bruːm/",
+    "example": "I sweep the floor with a broom.",
+    "exampleTranslation": "Tôi quét nhà bằng chổi.",
+    "image": "/images/vocabulary/home/broom.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🧹"
+    }
+  },
+  {
+    "id": "bucket-018",
+    "english": "Bucket",
+    "vietnamese": "Cái xô",
+    "phonetic": "/ˈbʌkɪt/",
+    "example": "The bucket is full of water.",
+    "exampleTranslation": "Cái xô đầy nước.",
+    "image": "/images/vocabulary/home/bucket.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🪣"
+    }
+  },
+  {
+    "id": "candle-019",
+    "english": "Candle",
+    "vietnamese": "Cây nến",
+    "phonetic": "/ˈkændl/",
+    "example": "Light the candle.",
+    "exampleTranslation": "Hãy thắp nến lên.",
+    "image": "/images/vocabulary/home/candle.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🕯️"
+    }
+  },
+  {
+    "id": "soap-020",
+    "english": "Soap",
+    "vietnamese": "Xà phòng",
+    "phonetic": "/soʊp/",
+    "example": "Wash your hands with soap.",
+    "exampleTranslation": "Hãy rửa tay bằng xà phòng.",
+    "image": "/images/vocabulary/home/soap.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🧼"
+    }
+  },
+  {
+    "id": "picture-021",
+    "english": "Picture",
+    "vietnamese": "Bức tranh",
+    "phonetic": "/ˈpɪktʃɚ/",
+    "example": "There is a picture on the wall.",
+    "exampleTranslation": "Có một bức tranh trên tường.",
+    "image": "/images/vocabulary/home/picture.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🖼️"
+    }
+  },
+  {
+    "id": "elevator-022",
+    "english": "Elevator",
+    "vietnamese": "Thang máy",
+    "phonetic": "/ˈelɪveɪtɚ/",
+    "example": "We take the elevator to the tenth floor.",
+    "exampleTranslation": "Chúng tôi đi thang máy lên tầng mười.",
+    "image": "/images/vocabulary/home/elevator.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🛗"
+    }
+  },
+  {
+    "id": "apartment-023",
+    "english": "Apartment",
+    "vietnamese": "Căn hộ chung cư",
+    "phonetic": "/əˈpɑːrtmənt/",
+    "example": "We live in an apartment.",
+    "exampleTranslation": "Chúng tôi sống trong một căn hộ chung cư.",
+    "image": "/images/vocabulary/home/apartment.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "🏢"
+    }
+  },
+  {
+    "id": "mailbox-024",
+    "english": "Mailbox",
+    "vietnamese": "Hộp thư",
+    "phonetic": "/ˈmeɪlbɑːks/",
+    "example": "There is a letter in the mailbox.",
+    "exampleTranslation": "Có một lá thư trong hộp thư.",
+    "image": "/images/vocabulary/home/mailbox.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "📫"
+    }
+  },
+  {
+    "id": "light-bulb-025",
+    "english": "Light bulb",
+    "vietnamese": "Bóng đèn",
+    "phonetic": "/ˈlaɪt bʌlb/",
+    "example": "The light bulb is broken.",
+    "exampleTranslation": "Bóng đèn bị hỏng.",
+    "image": "/images/vocabulary/home/light-bulb.svg",
+    "category": "home",
+    "art": {
+      "type": "emoji",
+      "value": "💡"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Triangle">
+<rect width="240" height="240" rx="36" fill="#EDE9FE"/>
+<circle cx="204" cy="40" r="26" fill="#7C3AED" fill-opacity=".14"/>
+<circle cx="34" cy="206" r="18" fill="#7C3AED" fill-opacity=".12"/>
+<circle cx="214" cy="196" r="8" fill="#7C3AED" fill-opacity=".22"/>
+<circle cx="120" cy="124" r="78" fill="#fff" fill-opacity=".7"/>
+<polygon points="120,58 186,178 54,178" fill="#7C3AED" stroke="#7C3AED" stroke-width="6" stroke-linejoin="round"/>
+</svg>

@@ -152,5 +152,187 @@
       "type": "emoji",
       "value": "💇"
     }
+  },
+  {
+    "id": "face-012",
+    "english": "Face",
+    "vietnamese": "Khuôn mặt",
+    "phonetic": "/feɪs/",
+    "example": "Wash your face.",
+    "exampleTranslation": "Hãy rửa mặt.",
+    "image": "/images/vocabulary/body-parts/face.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "😀"
+    }
+  },
+  {
+    "id": "finger-013",
+    "english": "Finger",
+    "vietnamese": "Ngón tay",
+    "phonetic": "/ˈfɪŋɡɚ/",
+    "example": "I have five fingers on each hand.",
+    "exampleTranslation": "Mỗi bàn tay tôi có năm ngón.",
+    "image": "/images/vocabulary/body-parts/finger.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "☝️"
+    }
+  },
+  {
+    "id": "thumb-014",
+    "english": "Thumb",
+    "vietnamese": "Ngón tay cái",
+    "phonetic": "/θʌm/",
+    "example": "Thumbs up!",
+    "exampleTranslation": "Giơ ngón cái lên nào!",
+    "image": "/images/vocabulary/body-parts/thumb.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👍"
+    }
+  },
+  {
+    "id": "tongue-015",
+    "english": "Tongue",
+    "vietnamese": "Cái lưỡi",
+    "phonetic": "/tʌŋ/",
+    "example": "The dog has a pink tongue.",
+    "exampleTranslation": "Con chó có cái lưỡi màu hồng.",
+    "image": "/images/vocabulary/body-parts/tongue.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👅"
+    }
+  },
+  {
+    "id": "brain-016",
+    "english": "Brain",
+    "vietnamese": "Bộ não",
+    "phonetic": "/breɪn/",
+    "example": "We think with our brain.",
+    "exampleTranslation": "Chúng ta suy nghĩ bằng bộ não.",
+    "image": "/images/vocabulary/body-parts/brain.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🧠"
+    }
+  },
+  {
+    "id": "heart-017",
+    "english": "Heart",
+    "vietnamese": "Trái tim",
+    "phonetic": "/hɑːrt/",
+    "example": "My heart beats fast.",
+    "exampleTranslation": "Tim tôi đập nhanh.",
+    "image": "/images/vocabulary/body-parts/heart.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "❤️"
+    }
+  },
+  {
+    "id": "bone-018",
+    "english": "Bone",
+    "vietnamese": "Xương",
+    "phonetic": "/boʊn/",
+    "example": "The dog has a bone.",
+    "exampleTranslation": "Con chó có một khúc xương.",
+    "image": "/images/vocabulary/body-parts/bone.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🦴"
+    }
+  },
+  {
+    "id": "nail-019",
+    "english": "Nail",
+    "vietnamese": "Móng tay",
+    "phonetic": "/neɪl/",
+    "example": "Cut your nails.",
+    "exampleTranslation": "Hãy cắt móng tay.",
+    "image": "/images/vocabulary/body-parts/nail.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "💅"
+    }
+  },
+  {
+    "id": "body-020",
+    "english": "Body",
+    "vietnamese": "Cơ thể",
+    "phonetic": "/ˈbɑːdi/",
+    "example": "Exercise is good for your body.",
+    "exampleTranslation": "Tập thể dục tốt cho cơ thể.",
+    "image": "/images/vocabulary/body-parts/body.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🧍"
+    }
+  },
+  {
+    "id": "lungs-021",
+    "english": "Lungs",
+    "vietnamese": "Phổi",
+    "phonetic": "/lʌŋz/",
+    "example": "We breathe with our lungs.",
+    "exampleTranslation": "Chúng ta thở bằng phổi.",
+    "image": "/images/vocabulary/body-parts/lungs.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🫁"
+    }
+  },
+  {
+    "id": "blood-022",
+    "english": "Blood",
+    "vietnamese": "Máu",
+    "phonetic": "/blʌd/",
+    "example": "Blood is red.",
+    "exampleTranslation": "Máu có màu đỏ.",
+    "image": "/images/vocabulary/body-parts/blood.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "🩸"
+    }
+  },
+  {
+    "id": "fist-023",
+    "english": "Fist",
+    "vietnamese": "Nắm tay",
+    "phonetic": "/fɪst/",
+    "example": "Make a fist.",
+    "exampleTranslation": "Hãy nắm tay lại.",
+    "image": "/images/vocabulary/body-parts/fist.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "✊"
+    }
+  },
+  {
+    "id": "footprint-024",
+    "english": "Footprint",
+    "vietnamese": "Dấu chân",
+    "phonetic": "/ˈfʊtprɪnt/",
+    "example": "I see footprints in the sand.",
+    "exampleTranslation": "Tôi thấy những dấu chân trên cát.",
+    "image": "/images/vocabulary/body-parts/footprint.svg",
+    "category": "body-parts",
+    "art": {
+      "type": "emoji",
+      "value": "👣"
+    }
   }
 ]

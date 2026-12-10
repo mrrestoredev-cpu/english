@@ -1,0 +1,436 @@
+[
+  {
+    "id": "football-001",
+    "english": "Football",
+    "vietnamese": "Bóng đá",
+    "phonetic": "/ˈfʊtbɔːl/",
+    "example": "Football is my favorite sport.",
+    "exampleTranslation": "Bóng đá là môn thể thao tôi thích nhất.",
+    "image": "/images/vocabulary/sports/football.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🥅"
+    }
+  },
+  {
+    "id": "basketball-002",
+    "english": "Basketball",
+    "vietnamese": "Bóng rổ",
+    "phonetic": "/ˈbæskɪtbɔːl/",
+    "example": "He is good at basketball.",
+    "exampleTranslation": "Cậu ấy chơi bóng rổ giỏi.",
+    "image": "/images/vocabulary/sports/basketball.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏀"
+    }
+  },
+  {
+    "id": "volleyball-003",
+    "english": "Volleyball",
+    "vietnamese": "Bóng chuyền",
+    "phonetic": "/ˈvɑːlibɔːl/",
+    "example": "We play volleyball on the beach.",
+    "exampleTranslation": "Chúng tôi chơi bóng chuyền trên bãi biển.",
+    "image": "/images/vocabulary/sports/volleyball.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏐"
+    }
+  },
+  {
+    "id": "badminton-004",
+    "english": "Badminton",
+    "vietnamese": "Cầu lông",
+    "phonetic": "/ˈbædmɪntən/",
+    "example": "I play badminton with my dad.",
+    "exampleTranslation": "Tôi chơi cầu lông với bố.",
+    "image": "/images/vocabulary/sports/badminton.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏸"
+    }
+  },
+  {
+    "id": "tennis-005",
+    "english": "Tennis",
+    "vietnamese": "Quần vợt",
+    "phonetic": "/ˈtenɪs/",
+    "example": "She plays tennis every Sunday.",
+    "exampleTranslation": "Cô ấy chơi quần vợt mỗi Chủ nhật.",
+    "image": "/images/vocabulary/sports/tennis.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🎾"
+    }
+  },
+  {
+    "id": "table-tennis-006",
+    "english": "Table tennis",
+    "vietnamese": "Bóng bàn",
+    "phonetic": "/ˈteɪbl ˌtenɪs/",
+    "example": "Table tennis is fast.",
+    "exampleTranslation": "Bóng bàn rất nhanh.",
+    "image": "/images/vocabulary/sports/table-tennis.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏓"
+    }
+  },
+  {
+    "id": "baseball-007",
+    "english": "Baseball",
+    "vietnamese": "Bóng chày",
+    "phonetic": "/ˈbeɪsbɔːl/",
+    "example": "Baseball is popular in America.",
+    "exampleTranslation": "Bóng chày phổ biến ở Mỹ.",
+    "image": "/images/vocabulary/sports/baseball.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "⚾"
+    }
+  },
+  {
+    "id": "golf-008",
+    "english": "Golf",
+    "vietnamese": "Môn đánh gôn",
+    "phonetic": "/ɡɑːlf/",
+    "example": "Grandpa plays golf.",
+    "exampleTranslation": "Ông chơi gôn.",
+    "image": "/images/vocabulary/sports/golf.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "⛳"
+    }
+  },
+  {
+    "id": "skating-009",
+    "english": "Skating",
+    "vietnamese": "Trượt băng",
+    "phonetic": "/ˈskeɪtɪŋ/",
+    "example": "Skating is fun in winter.",
+    "exampleTranslation": "Trượt băng rất vui vào mùa đông.",
+    "image": "/images/vocabulary/sports/skating.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "⛸️"
+    }
+  },
+  {
+    "id": "skiing-010",
+    "english": "Skiing",
+    "vietnamese": "Trượt tuyết",
+    "phonetic": "/ˈskiːɪŋ/",
+    "example": "We go skiing in the mountains.",
+    "exampleTranslation": "Chúng tôi đi trượt tuyết trên núi.",
+    "image": "/images/vocabulary/sports/skiing.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "⛷️"
+    }
+  },
+  {
+    "id": "surfing-011",
+    "english": "Surfing",
+    "vietnamese": "Lướt sóng",
+    "phonetic": "/ˈsɝːfɪŋ/",
+    "example": "He goes surfing in summer.",
+    "exampleTranslation": "Anh ấy đi lướt sóng vào mùa hè.",
+    "image": "/images/vocabulary/sports/surfing.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏄"
+    }
+  },
+  {
+    "id": "boxing-012",
+    "english": "Boxing",
+    "vietnamese": "Quyền anh",
+    "phonetic": "/ˈbɑːksɪŋ/",
+    "example": "Boxers wear big gloves.",
+    "exampleTranslation": "Võ sĩ quyền anh đeo găng tay to.",
+    "image": "/images/vocabulary/sports/boxing.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🥊"
+    }
+  },
+  {
+    "id": "karate-013",
+    "english": "Karate",
+    "vietnamese": "Võ karate",
+    "phonetic": "/kəˈrɑːti/",
+    "example": "My sister learns karate.",
+    "exampleTranslation": "Chị tôi học võ karate.",
+    "image": "/images/vocabulary/sports/karate.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🥋"
+    }
+  },
+  {
+    "id": "climbing-014",
+    "english": "Climbing",
+    "vietnamese": "Leo núi",
+    "phonetic": "/ˈklaɪmɪŋ/",
+    "example": "Climbing makes me strong.",
+    "exampleTranslation": "Leo núi giúp tôi khỏe mạnh.",
+    "image": "/images/vocabulary/sports/climbing.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🧗"
+    }
+  },
+  {
+    "id": "fishing-015",
+    "english": "Fishing",
+    "vietnamese": "Câu cá",
+    "phonetic": "/ˈfɪʃɪŋ/",
+    "example": "Dad and I go fishing.",
+    "exampleTranslation": "Bố và tôi đi câu cá.",
+    "image": "/images/vocabulary/sports/fishing.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🪝🐟"
+    }
+  },
+  {
+    "id": "camping-016",
+    "english": "Camping",
+    "vietnamese": "Cắm trại",
+    "phonetic": "/ˈkæmpɪŋ/",
+    "example": "We go camping in the forest.",
+    "exampleTranslation": "Chúng tôi đi cắm trại trong rừng.",
+    "image": "/images/vocabulary/sports/camping.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏕️⛺"
+    }
+  },
+  {
+    "id": "hiking-017",
+    "english": "Hiking",
+    "vietnamese": "Đi bộ đường dài",
+    "phonetic": "/ˈhaɪkɪŋ/",
+    "example": "Hiking is good exercise.",
+    "exampleTranslation": "Đi bộ đường dài là bài tập tốt.",
+    "image": "/images/vocabulary/sports/hiking.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🥾"
+    }
+  },
+  {
+    "id": "gardening-018",
+    "english": "Gardening",
+    "vietnamese": "Làm vườn",
+    "phonetic": "/ˈɡɑːrdnɪŋ/",
+    "example": "Grandma loves gardening.",
+    "exampleTranslation": "Bà rất thích làm vườn.",
+    "image": "/images/vocabulary/sports/gardening.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🪴🧤"
+    }
+  },
+  {
+    "id": "photography-019",
+    "english": "Photography",
+    "vietnamese": "Nhiếp ảnh",
+    "phonetic": "/fəˈtɑːɡrəfi/",
+    "example": "My hobby is photography.",
+    "exampleTranslation": "Sở thích của tôi là chụp ảnh.",
+    "image": "/images/vocabulary/sports/photography.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "📷"
+    }
+  },
+  {
+    "id": "yoga-020",
+    "english": "Yoga",
+    "vietnamese": "Yoga",
+    "phonetic": "/ˈjoʊɡə/",
+    "example": "Mom does yoga in the morning.",
+    "exampleTranslation": "Mẹ tập yoga vào buổi sáng.",
+    "image": "/images/vocabulary/sports/yoga.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🧘"
+    }
+  },
+  {
+    "id": "bowling-021",
+    "english": "Bowling",
+    "vietnamese": "Bowling",
+    "phonetic": "/ˈboʊlɪŋ/",
+    "example": "We go bowling on my birthday.",
+    "exampleTranslation": "Chúng tôi đi chơi bowling vào sinh nhật tôi.",
+    "image": "/images/vocabulary/sports/bowling.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🎳"
+    }
+  },
+  {
+    "id": "horse-riding-022",
+    "english": "Horse riding",
+    "vietnamese": "Cưỡi ngựa",
+    "phonetic": "/ˈhɔːrs ˌraɪdɪŋ/",
+    "example": "Horse riding is exciting.",
+    "exampleTranslation": "Cưỡi ngựa rất thú vị.",
+    "image": "/images/vocabulary/sports/horse-riding.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏇"
+    }
+  },
+  {
+    "id": "weightlifting-023",
+    "english": "Weightlifting",
+    "vietnamese": "Cử tạ",
+    "phonetic": "/ˈweɪtlɪftɪŋ/",
+    "example": "Weightlifting needs strong arms.",
+    "exampleTranslation": "Cử tạ cần đôi tay khỏe.",
+    "image": "/images/vocabulary/sports/weightlifting.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏋️"
+    }
+  },
+  {
+    "id": "archery-024",
+    "english": "Archery",
+    "vietnamese": "Bắn cung",
+    "phonetic": "/ˈɑːrtʃəri/",
+    "example": "Archery needs good eyes.",
+    "exampleTranslation": "Bắn cung cần đôi mắt tinh.",
+    "image": "/images/vocabulary/sports/archery.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏹"
+    }
+  },
+  {
+    "id": "sport-025",
+    "english": "Sport",
+    "vietnamese": "Thể thao",
+    "phonetic": "/spɔːrt/",
+    "example": "What is your favorite sport?",
+    "exampleTranslation": "Môn thể thao bạn thích nhất là gì?",
+    "image": "/images/vocabulary/sports/sport.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏅"
+    }
+  },
+  {
+    "id": "medal-026",
+    "english": "Medal",
+    "vietnamese": "Huy chương",
+    "phonetic": "/ˈmedl/",
+    "example": "She wins a gold medal.",
+    "exampleTranslation": "Cô ấy giành được huy chương vàng.",
+    "image": "/images/vocabulary/sports/medal.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🥇"
+    }
+  },
+  {
+    "id": "trophy-027",
+    "english": "Trophy",
+    "vietnamese": "Cúp",
+    "phonetic": "/ˈtroʊfi/",
+    "example": "Our team wins the trophy.",
+    "exampleTranslation": "Đội chúng tôi giành cúp.",
+    "image": "/images/vocabulary/sports/trophy.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🏆"
+    }
+  },
+  {
+    "id": "team-028",
+    "english": "Team",
+    "vietnamese": "Đội",
+    "phonetic": "/tiːm/",
+    "example": "We are on the same team.",
+    "exampleTranslation": "Chúng tôi ở cùng một đội.",
+    "image": "/images/vocabulary/sports/team.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "👥"
+    }
+  },
+  {
+    "id": "hobby-029",
+    "english": "Hobby",
+    "vietnamese": "Sở thích",
+    "phonetic": "/ˈhɑːbi/",
+    "example": "What is your hobby?",
+    "exampleTranslation": "Sở thích của bạn là gì?",
+    "image": "/images/vocabulary/sports/hobby.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🎨⚽"
+    }
+  },
+  {
+    "id": "match-030",
+    "english": "Match",
+    "vietnamese": "Trận đấu",
+    "phonetic": "/mætʃ/",
+    "example": "The football match starts at five.",
+    "exampleTranslation": "Trận bóng đá bắt đầu lúc năm giờ.",
+    "image": "/images/vocabulary/sports/match.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🆚"
+    }
+  },
+  {
+    "id": "hide-and-seek-031",
+    "english": "Hide and seek",
+    "vietnamese": "Trốn tìm",
+    "phonetic": "/ˌhaɪd ən ˈsiːk/",
+    "example": "Let's play hide and seek!",
+    "exampleTranslation": "Cùng chơi trốn tìm nào!",
+    "image": "/images/vocabulary/sports/hide-and-seek.svg",
+    "category": "sports",
+    "art": {
+      "type": "emoji",
+      "value": "🫣"
+    }
+  }
+]

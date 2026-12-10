@@ -1,0 +1,324 @@
+[
+  {
+    "id": "sick-001",
+    "english": "Sick",
+    "vietnamese": "Bị ốm",
+    "phonetic": "/sɪk/",
+    "example": "I am sick today.",
+    "exampleTranslation": "Hôm nay tôi bị ốm.",
+    "image": "/images/vocabulary/health/sick.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🤒"
+    }
+  },
+  {
+    "id": "cough-002",
+    "english": "Cough",
+    "vietnamese": "Ho",
+    "phonetic": "/kɔːf/",
+    "example": "I have a cough.",
+    "exampleTranslation": "Tôi bị ho.",
+    "image": "/images/vocabulary/health/cough.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "😮‍💨"
+    }
+  },
+  {
+    "id": "fever-003",
+    "english": "Fever",
+    "vietnamese": "Sốt",
+    "phonetic": "/ˈfiːvɚ/",
+    "example": "The baby has a fever.",
+    "exampleTranslation": "Em bé bị sốt.",
+    "image": "/images/vocabulary/health/fever.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🌡️🤒"
+    }
+  },
+  {
+    "id": "headache-004",
+    "english": "Headache",
+    "vietnamese": "Đau đầu",
+    "phonetic": "/ˈhedeɪk/",
+    "example": "I have a headache.",
+    "exampleTranslation": "Tôi bị đau đầu.",
+    "image": "/images/vocabulary/health/headache.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🤕"
+    }
+  },
+  {
+    "id": "toothache-005",
+    "english": "Toothache",
+    "vietnamese": "Đau răng",
+    "phonetic": "/ˈtuːθeɪk/",
+    "example": "Too much candy gives you a toothache.",
+    "exampleTranslation": "Ăn quá nhiều kẹo sẽ bị đau răng.",
+    "image": "/images/vocabulary/health/toothache.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🦷😣"
+    }
+  },
+  {
+    "id": "stomachache-006",
+    "english": "Stomachache",
+    "vietnamese": "Đau bụng",
+    "phonetic": "/ˈstʌməkeɪk/",
+    "example": "I have a stomachache.",
+    "exampleTranslation": "Tôi bị đau bụng.",
+    "image": "/images/vocabulary/health/stomachache.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "😖"
+    }
+  },
+  {
+    "id": "medicine-007",
+    "english": "Medicine",
+    "vietnamese": "Thuốc",
+    "phonetic": "/ˈmedɪsn/",
+    "example": "Take your medicine after dinner.",
+    "exampleTranslation": "Hãy uống thuốc sau bữa tối.",
+    "image": "/images/vocabulary/health/medicine.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "💊"
+    }
+  },
+  {
+    "id": "bandage-008",
+    "english": "Bandage",
+    "vietnamese": "Băng dán cá nhân",
+    "phonetic": "/ˈbændɪdʒ/",
+    "example": "Put a bandage on your knee.",
+    "exampleTranslation": "Hãy dán băng lên đầu gối.",
+    "image": "/images/vocabulary/health/bandage.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🩹"
+    }
+  },
+  {
+    "id": "injection-009",
+    "english": "Injection",
+    "vietnamese": "Mũi tiêm",
+    "phonetic": "/ɪnˈdʒekʃn/",
+    "example": "The injection doesn't hurt much.",
+    "exampleTranslation": "Mũi tiêm không đau lắm.",
+    "image": "/images/vocabulary/health/injection.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "💉"
+    }
+  },
+  {
+    "id": "healthy-010",
+    "english": "Healthy",
+    "vietnamese": "Khỏe mạnh",
+    "phonetic": "/ˈhelθi/",
+    "example": "Fruit keeps you healthy.",
+    "exampleTranslation": "Trái cây giúp bạn khỏe mạnh.",
+    "image": "/images/vocabulary/health/healthy.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🍏💪"
+    }
+  },
+  {
+    "id": "exercise-011",
+    "english": "Exercise",
+    "vietnamese": "Tập thể dục",
+    "phonetic": "/ˈeksɚsaɪz/",
+    "example": "I exercise every morning.",
+    "exampleTranslation": "Tôi tập thể dục mỗi sáng.",
+    "image": "/images/vocabulary/health/exercise.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🤸‍♀️"
+    }
+  },
+  {
+    "id": "sneeze-012",
+    "english": "Sneeze",
+    "vietnamese": "Hắt hơi",
+    "phonetic": "/sniːz/",
+    "example": "Cover your mouth when you sneeze.",
+    "exampleTranslation": "Hãy che miệng khi hắt hơi.",
+    "image": "/images/vocabulary/health/sneeze.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🤧"
+    }
+  },
+  {
+    "id": "rest-013",
+    "english": "Rest",
+    "vietnamese": "Nghỉ ngơi",
+    "phonetic": "/rest/",
+    "example": "You need to rest.",
+    "exampleTranslation": "Bạn cần nghỉ ngơi.",
+    "image": "/images/vocabulary/health/rest.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🛌"
+    }
+  },
+  {
+    "id": "hurt-014",
+    "english": "Hurt",
+    "vietnamese": "Bị đau",
+    "phonetic": "/hɝːt/",
+    "example": "My leg hurts.",
+    "exampleTranslation": "Chân tôi bị đau.",
+    "image": "/images/vocabulary/health/hurt.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "😣"
+    }
+  },
+  {
+    "id": "wash-hands-015",
+    "english": "Wash hands",
+    "vietnamese": "Rửa tay",
+    "phonetic": "/wɑːʃ hændz/",
+    "example": "Wash your hands with soap.",
+    "exampleTranslation": "Hãy rửa tay bằng xà phòng.",
+    "image": "/images/vocabulary/health/wash-hands.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🧼👐"
+    }
+  },
+  {
+    "id": "vitamin-016",
+    "english": "Vitamin",
+    "vietnamese": "Vitamin",
+    "phonetic": "/ˈvaɪtəmɪn/",
+    "example": "Oranges have lots of vitamins.",
+    "exampleTranslation": "Cam có nhiều vitamin.",
+    "image": "/images/vocabulary/health/vitamin.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🍊💊"
+    }
+  },
+  {
+    "id": "germs-017",
+    "english": "Germs",
+    "vietnamese": "Vi trùng",
+    "phonetic": "/dʒɝːmz/",
+    "example": "Soap kills germs.",
+    "exampleTranslation": "Xà phòng diệt vi trùng.",
+    "image": "/images/vocabulary/health/germs.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🦠"
+    }
+  },
+  {
+    "id": "mask-018",
+    "english": "Mask",
+    "vietnamese": "Khẩu trang",
+    "phonetic": "/mæsk/",
+    "example": "Wear a mask when you are sick.",
+    "exampleTranslation": "Hãy đeo khẩu trang khi bị ốm.",
+    "image": "/images/vocabulary/health/mask.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "😷"
+    }
+  },
+  {
+    "id": "stethoscope-019",
+    "english": "Stethoscope",
+    "vietnamese": "Ống nghe",
+    "phonetic": "/ˈsteθəskoʊp/",
+    "example": "The doctor uses a stethoscope.",
+    "exampleTranslation": "Bác sĩ dùng ống nghe.",
+    "image": "/images/vocabulary/health/stethoscope.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🩺"
+    }
+  },
+  {
+    "id": "health-020",
+    "english": "Health",
+    "vietnamese": "Sức khỏe",
+    "phonetic": "/helθ/",
+    "example": "Health is very important.",
+    "exampleTranslation": "Sức khỏe rất quan trọng.",
+    "image": "/images/vocabulary/health/health.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "❤️‍🩹"
+    }
+  },
+  {
+    "id": "wheelchair-021",
+    "english": "Wheelchair",
+    "vietnamese": "Xe lăn",
+    "phonetic": "/ˈwiːltʃer/",
+    "example": "My grandpa uses a wheelchair.",
+    "exampleTranslation": "Ông tôi dùng xe lăn.",
+    "image": "/images/vocabulary/health/wheelchair.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🦽"
+    }
+  },
+  {
+    "id": "x-ray-022",
+    "english": "X-ray",
+    "vietnamese": "Phim chụp X-quang",
+    "phonetic": "/ˈeks reɪ/",
+    "example": "The doctor looks at the X-ray.",
+    "exampleTranslation": "Bác sĩ xem phim chụp X-quang.",
+    "image": "/images/vocabulary/health/x-ray.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🩻"
+    }
+  },
+  {
+    "id": "broken-leg-023",
+    "english": "Broken leg",
+    "vietnamese": "Gãy chân",
+    "phonetic": "/ˌbroʊkən ˈleɡ/",
+    "example": "He has a broken leg.",
+    "exampleTranslation": "Cậu ấy bị gãy chân.",
+    "image": "/images/vocabulary/health/broken-leg.svg",
+    "category": "health",
+    "art": {
+      "type": "emoji",
+      "value": "🦵🩹"
+    }
+  }
+]

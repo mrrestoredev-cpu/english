@@ -31,8 +31,64 @@ ${inner}
 `;
 }
 
+const segmenter = new Intl.Segmenter('en', { granularity: 'grapheme' });
+/** One or more emoji; several are laid out side by side and scaled down. */
 function emojiArt(e) {
-  return `<text x="120" y="128" font-size="104" text-anchor="middle" dominant-baseline="central" font-family="${EMOJI_FONT}">${e}</text>`;
+  const glyphs = [...segmenter.segment(e)].map((g) => g.segment).filter((g) => g.trim());
+  if (glyphs.length <= 1) {
+    return `<text x="120" y="128" font-size="104" text-anchor="middle" dominant-baseline="central" font-family="${EMOJI_FONT}">${e}</text>`;
+  }
+  const n = Math.min(glyphs.length, 4);
+  const size = n === 2 ? 78 : n === 3 ? 58 : 46;
+  const gap = size * 1.08;
+  return glyphs
+    .slice(0, 4)
+    .map((g, i) => `<text x="${(120 + (i - (n - 1) / 2) * gap).toFixed(1)}" y="128" font-size="${size}" text-anchor="middle" dominant-baseline="central" font-family="${EMOJI_FONT}">${g}</text>`)
+    .join('');
+}
+
+/** Simple geometric shapes, drawn (no emoji). */
+function shapeArt(name, accent) {
+  const f = `fill="${accent}"`;
+  const st = `stroke="${accent}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"`;
+  const poly = (sides, r = 62, rot = -90) =>
+    Array.from({ length: sides }, (_, i) => {
+      const a = ((rot + (360 / sides) * i) * Math.PI) / 180;
+      return `${(120 + r * Math.cos(a)).toFixed(1)},${(124 + r * Math.sin(a)).toFixed(1)}`;
+    }).join(' ');
+  switch (name) {
+    case 'circle': return `<circle cx="120" cy="124" r="60" ${f}/>`;
+    case 'square': return `<rect x="66" y="70" width="108" height="108" rx="8" ${f}/>`;
+    case 'triangle': return `<polygon points="120,58 186,178 54,178" ${f} stroke="${accent}" stroke-width="6" stroke-linejoin="round"/>`;
+    case 'rectangle': return `<rect x="44" y="88" width="152" height="74" rx="8" ${f}/>`;
+    case 'oval': return `<ellipse cx="120" cy="124" rx="46" ry="64" ${f}/>`;
+    case 'diamond': return `<polygon points="120,52 176,124 120,196 64,124" ${f}/>`;
+    case 'pentagon': return `<polygon points="${poly(5)}" ${f}/>`;
+    case 'hexagon': return `<polygon points="${poly(6, 62, 0)}" ${f}/>`;
+    case 'line': return `<line x1="52" y1="124" x2="188" y2="124" ${st}/>`;
+    case 'dot': return `<circle cx="120" cy="124" r="22" ${f}/>`;
+    case 'arrow': return `<path d="M54 124 H176 M140 88 L180 124 L140 160" ${st}/>`;
+    case 'cross': return `<path d="M76 80 L164 168 M164 80 L76 168" stroke="${accent}" stroke-width="18" stroke-linecap="round" fill="none"/>`;
+    case 'crescent': return `<path d="M150 64 A62 62 0 1 0 150 184 A48 48 0 1 1 150 64 Z" ${f}/>`;
+    case 'semicircle': return `<path d="M56 150 A64 64 0 0 1 184 150 Z" ${f}/>`;
+    case 'cube':
+      return `<polygon points="120,58 176,88 120,118 64,88" fill="${accent}" fill-opacity=".55"/>
+<polygon points="64,88 120,118 120,186 64,156" fill="${accent}"/>
+<polygon points="176,88 120,118 120,186 176,156" fill="${accent}" fill-opacity=".8"/>`;
+    case 'shapes':
+      return `<circle cx="82" cy="94" r="30" fill="#EF4444"/><rect x="128" y="66" width="56" height="56" rx="6" fill="#3B82F6"/>
+<polygon points="120,124 158,188 82,188" fill="#22C55E"/>`;
+    default: throw new Error(`Unknown shape ${name}`);
+  }
+}
+
+/** Calendar page with a short label (Vietnamese, so it doesn't give the English answer away). */
+function calendarArt(label, accent) {
+  const size = label.length <= 6 ? 34 : label.length <= 8 ? 29 : 25;
+  return `<rect x="50" y="56" width="140" height="132" rx="16" fill="#fff" stroke="${accent}" stroke-width="4"/>
+<path d="M50 72 a16 16 0 0 1 16 -16 h108 a16 16 0 0 1 16 16 v24 h-140 z" fill="${accent}"/>
+<rect x="82" y="44" width="10" height="26" rx="5" fill="#334155"/><rect x="148" y="44" width="10" height="26" rx="5" fill="#334155"/>
+<text x="120" y="144" font-size="${size}" font-weight="800" text-anchor="middle" dominant-baseline="central" font-family="'Nunito','Arial Rounded MT Bold','Segoe UI',sans-serif" fill="#0F172A">${esc(label)}</text>`;
 }
 
 function swatchArt(hex) {
@@ -44,6 +100,11 @@ function swatchArt(hex) {
 }
 
 function numberArt(n, accent) {
+  if (n > 10 || n === 0) {
+    const str = String(n);
+    const size = str.length <= 2 ? 96 : str.length === 3 ? 76 : 60;
+    return `<text x="120" y="124" font-size="${size}" font-weight="800" text-anchor="middle" dominant-baseline="central" font-family="'Nunito','Arial Rounded MT Bold','Segoe UI',sans-serif" fill="${accent}">${str}</text>`;
+  }
   const dots = [];
   const perRow = 5;
   const rows = Math.ceil(n / perRow);
@@ -73,6 +134,8 @@ for (const file of readdirSync(vocabDir).filter((f) => f.endsWith('.json'))) {
     let inner;
     if (art.type === 'swatch') inner = swatchArt(art.value);
     else if (art.type === 'number') inner = numberArt(art.value, cat.accent);
+    else if (art.type === 'shape') inner = shapeArt(art.value, cat.accent);
+    else if (art.type === 'calendar') inner = calendarArt(art.value, cat.accent);
     else inner = emojiArt(art.value);
     mkdirSync(dirname(out), { recursive: true });
     writeFileSync(out, frame(cat.tint, cat.accent, inner, w.english));

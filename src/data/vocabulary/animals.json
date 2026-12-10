@@ -166,5 +166,257 @@
       "type": "emoji",
       "value": "🐴"
     }
+  },
+  {
+    "id": "hen-013",
+    "english": "Hen",
+    "vietnamese": "Con gà mái",
+    "phonetic": "/hen/",
+    "example": "The hen sits on her eggs.",
+    "exampleTranslation": "Con gà mái ấp trứng.",
+    "image": "/images/vocabulary/animals/hen.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐔"
+    }
+  },
+  {
+    "id": "rooster-014",
+    "english": "Rooster",
+    "vietnamese": "Con gà trống",
+    "phonetic": "/ˈruːstɚ/",
+    "example": "The rooster wakes me up.",
+    "exampleTranslation": "Con gà trống đánh thức tôi dậy.",
+    "image": "/images/vocabulary/animals/rooster.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐓"
+    }
+  },
+  {
+    "id": "chick-015",
+    "english": "Chick",
+    "vietnamese": "Con gà con",
+    "phonetic": "/tʃɪk/",
+    "example": "The chick is small and yellow.",
+    "exampleTranslation": "Con gà con nhỏ và màu vàng.",
+    "image": "/images/vocabulary/animals/chick.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐤"
+    }
+  },
+  {
+    "id": "pig-016",
+    "english": "Pig",
+    "vietnamese": "Con lợn",
+    "phonetic": "/pɪɡ/",
+    "example": "The pig likes mud.",
+    "exampleTranslation": "Con lợn thích bùn.",
+    "image": "/images/vocabulary/animals/pig.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐷"
+    }
+  },
+  {
+    "id": "sheep-017",
+    "english": "Sheep",
+    "vietnamese": "Con cừu",
+    "phonetic": "/ʃiːp/",
+    "example": "The sheep is white and soft.",
+    "exampleTranslation": "Con cừu trắng và mềm mại.",
+    "image": "/images/vocabulary/animals/sheep.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐑"
+    }
+  },
+  {
+    "id": "goat-018",
+    "english": "Goat",
+    "vietnamese": "Con dê",
+    "phonetic": "/ɡoʊt/",
+    "example": "The goat eats grass.",
+    "exampleTranslation": "Con dê ăn cỏ.",
+    "image": "/images/vocabulary/animals/goat.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐐"
+    }
+  },
+  {
+    "id": "mouse-019",
+    "english": "Mouse",
+    "vietnamese": "Con chuột",
+    "phonetic": "/maʊs/",
+    "example": "The mouse is very small.",
+    "exampleTranslation": "Con chuột rất nhỏ.",
+    "image": "/images/vocabulary/animals/mouse.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐭"
+    }
+  },
+  {
+    "id": "frog-020",
+    "english": "Frog",
+    "vietnamese": "Con ếch",
+    "phonetic": "/frɔːɡ/",
+    "example": "The frog can jump high.",
+    "exampleTranslation": "Con ếch có thể nhảy cao.",
+    "image": "/images/vocabulary/animals/frog.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐸"
+    }
+  },
+  {
+    "id": "turtle-021",
+    "english": "Turtle",
+    "vietnamese": "Con rùa",
+    "phonetic": "/ˈtɝːtl/",
+    "example": "The turtle walks slowly.",
+    "exampleTranslation": "Con rùa đi chậm.",
+    "image": "/images/vocabulary/animals/turtle.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐢"
+    }
+  },
+  {
+    "id": "parrot-022",
+    "english": "Parrot",
+    "vietnamese": "Con vẹt",
+    "phonetic": "/ˈpærət/",
+    "example": "The parrot can talk.",
+    "exampleTranslation": "Con vẹt có thể nói.",
+    "image": "/images/vocabulary/animals/parrot.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦜"
+    }
+  },
+  {
+    "id": "buffalo-023",
+    "english": "Buffalo",
+    "vietnamese": "Con trâu",
+    "phonetic": "/ˈbʌfəloʊ/",
+    "example": "The buffalo works in the rice field.",
+    "exampleTranslation": "Con trâu làm việc trên cánh đồng lúa.",
+    "image": "/images/vocabulary/animals/buffalo.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐃"
+    }
+  },
+  {
+    "id": "hamster-024",
+    "english": "Hamster",
+    "vietnamese": "Con chuột hamster",
+    "phonetic": "/ˈhæmstɚ/",
+    "example": "My hamster eats seeds.",
+    "exampleTranslation": "Con chuột hamster của tôi ăn hạt.",
+    "image": "/images/vocabulary/animals/hamster.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐹"
+    }
+  },
+  {
+    "id": "puppy-025",
+    "english": "Puppy",
+    "vietnamese": "Con chó con",
+    "phonetic": "/ˈpʌpi/",
+    "example": "The puppy wants to play.",
+    "exampleTranslation": "Con chó con muốn chơi.",
+    "image": "/images/vocabulary/animals/puppy.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐕"
+    }
+  },
+  {
+    "id": "kitten-026",
+    "english": "Kitten",
+    "vietnamese": "Con mèo con",
+    "phonetic": "/ˈkɪtn/",
+    "example": "The kitten is sleeping.",
+    "exampleTranslation": "Con mèo con đang ngủ.",
+    "image": "/images/vocabulary/animals/kitten.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐈"
+    }
+  },
+  {
+    "id": "pet-027",
+    "english": "Pet",
+    "vietnamese": "Thú cưng",
+    "phonetic": "/pet/",
+    "example": "Do you have a pet?",
+    "exampleTranslation": "Bạn có nuôi thú cưng không?",
+    "image": "/images/vocabulary/animals/pet.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐾"
+    }
+  },
+  {
+    "id": "farm-028",
+    "english": "Farm",
+    "vietnamese": "Trang trại",
+    "phonetic": "/fɑːrm/",
+    "example": "There are many animals on the farm.",
+    "exampleTranslation": "Có nhiều con vật ở trang trại.",
+    "image": "/images/vocabulary/animals/farm.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐄🌾"
+    }
+  },
+  {
+    "id": "lizard-029",
+    "english": "Lizard",
+    "vietnamese": "Con thằn lằn",
+    "phonetic": "/ˈlɪzɚd/",
+    "example": "The lizard is on the wall.",
+    "exampleTranslation": "Con thằn lằn ở trên tường.",
+    "image": "/images/vocabulary/animals/lizard.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦎"
+    }
+  },
+  {
+    "id": "dove-030",
+    "english": "Dove",
+    "vietnamese": "Chim bồ câu",
+    "phonetic": "/dʌv/",
+    "example": "The dove is white.",
+    "exampleTranslation": "Con chim bồ câu màu trắng.",
+    "image": "/images/vocabulary/animals/dove.svg",
+    "category": "animals",
+    "art": {
+      "type": "emoji",
+      "value": "🕊️"
+    }
   }
 ]

@@ -1,0 +1,28 @@
+---
+/** Compact topic row with learned-progress (hydrated by global.ts). */
+import type { Category } from '../types';
+import ProgressBar from './ProgressBar.astro';
+
+interface Props {
+  category: Category;
+  wordIds: string[];
+}
+const { category: c, wordIds } = Astro.props;
+---
+<a
+  href={`/vocabulary/${c.slug}`}
+  class="group flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3 shadow-soft transition hover:-translate-y-0.5 hover:border-brand-200"
+  data-cat-progress={c.slug}
+  data-word-ids={wordIds.join(',')}
+>
+  <img src={`/images/illustrations/category-${c.slug}.svg`} alt="" width="48" height="48" loading="lazy" class="size-12 shrink-0 rounded-xl" />
+  <span class="min-w-0 flex-1">
+    <span class="flex items-center justify-between gap-2">
+      <span class="truncate font-extrabold text-ink-900">
+        <span class="i18n-vi" lang="vi">{c.name.vi}</span><span class="i18n-en" lang="en">{c.name.en}</span>
+      </span>
+      <span class="shrink-0 text-xs font-bold text-ink-500"><span data-progress-text>0/{wordIds.length}</span><span data-complete-badge hidden class="ml-1 text-leaf-600">✓</span></span>
+    </span>
+    <ProgressBar label={`${c.name.en} progress`} max={wordIds.length} color={c.accent} size="sm" class="mt-2" />
+  </span>
+</a>

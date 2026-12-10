@@ -166,5 +166,145 @@
       "type": "emoji",
       "value": "🍒"
     }
+  },
+  {
+    "id": "avocado-013",
+    "english": "Avocado",
+    "vietnamese": "Quả bơ",
+    "phonetic": "/ˌævəˈkɑːdoʊ/",
+    "example": "The avocado is soft and green.",
+    "exampleTranslation": "Quả bơ mềm và có màu xanh.",
+    "image": "/images/vocabulary/fruits/avocado.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🥑"
+    }
+  },
+  {
+    "id": "kiwi-014",
+    "english": "Kiwi",
+    "vietnamese": "Quả kiwi",
+    "phonetic": "/ˈkiːwiː/",
+    "example": "The kiwi is green inside.",
+    "exampleTranslation": "Bên trong quả kiwi màu xanh.",
+    "image": "/images/vocabulary/fruits/kiwi.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🥝"
+    }
+  },
+  {
+    "id": "melon-015",
+    "english": "Melon",
+    "vietnamese": "Quả dưa lưới",
+    "phonetic": "/ˈmelən/",
+    "example": "This melon is sweet and juicy.",
+    "exampleTranslation": "Quả dưa lưới này ngọt và mọng nước.",
+    "image": "/images/vocabulary/fruits/melon.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍈"
+    }
+  },
+  {
+    "id": "blueberry-016",
+    "english": "Blueberry",
+    "vietnamese": "Quả việt quất",
+    "phonetic": "/ˈbluːberi/",
+    "example": "Blueberries are small and blue.",
+    "exampleTranslation": "Quả việt quất nhỏ và màu xanh tím.",
+    "image": "/images/vocabulary/fruits/blueberry.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🫐"
+    }
+  },
+  {
+    "id": "tangerine-017",
+    "english": "Tangerine",
+    "vietnamese": "Quả quýt",
+    "phonetic": "/ˌtændʒəˈriːn/",
+    "example": "I eat a tangerine at Tet.",
+    "exampleTranslation": "Tôi ăn một quả quýt vào dịp Tết.",
+    "image": "/images/vocabulary/fruits/tangerine.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍊"
+    }
+  },
+  {
+    "id": "olive-018",
+    "english": "Olive",
+    "vietnamese": "Quả ô liu",
+    "phonetic": "/ˈɑːlɪv/",
+    "example": "Olives are small and green.",
+    "exampleTranslation": "Quả ô liu nhỏ và màu xanh.",
+    "image": "/images/vocabulary/fruits/olive.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🫒"
+    }
+  },
+  {
+    "id": "chestnut-019",
+    "english": "Chestnut",
+    "vietnamese": "Hạt dẻ",
+    "phonetic": "/ˈtʃesnʌt/",
+    "example": "We eat hot chestnuts in winter.",
+    "exampleTranslation": "Chúng tôi ăn hạt dẻ nóng vào mùa đông.",
+    "image": "/images/vocabulary/fruits/chestnut.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🌰"
+    }
+  },
+  {
+    "id": "fruit-020",
+    "english": "Fruit",
+    "vietnamese": "Trái cây",
+    "phonetic": "/fruːt/",
+    "example": "I eat fruit every day.",
+    "exampleTranslation": "Tôi ăn trái cây mỗi ngày.",
+    "image": "/images/vocabulary/fruits/fruit.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍎🍌🍇"
+    }
+  },
+  {
+    "id": "fruit-salad-021",
+    "english": "Fruit salad",
+    "vietnamese": "Món salad trái cây",
+    "phonetic": "/ˈfruːt ˌsæləd/",
+    "example": "Mom makes a fruit salad.",
+    "exampleTranslation": "Mẹ làm món salad trái cây.",
+    "image": "/images/vocabulary/fruits/fruit-salad.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍓🥝🍌"
+    }
+  },
+  {
+    "id": "smoothie-022",
+    "english": "Smoothie",
+    "vietnamese": "Sinh tố",
+    "phonetic": "/ˈsmuːði/",
+    "example": "I drink a mango smoothie.",
+    "exampleTranslation": "Tôi uống một cốc sinh tố xoài.",
+    "image": "/images/vocabulary/fruits/smoothie.svg",
+    "category": "fruits",
+    "art": {
+      "type": "emoji",
+      "value": "🍓🥛"
+    }
   }
 ]

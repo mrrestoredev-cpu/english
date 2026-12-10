@@ -1,0 +1,254 @@
+[
+  {
+    "id": "planet-001",
+    "english": "Planet",
+    "vietnamese": "Hành tinh",
+    "phonetic": "/ˈplænɪt/",
+    "example": "There are eight planets.",
+    "exampleTranslation": "Có tám hành tinh.",
+    "image": "/images/vocabulary/space/planet.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🪐"
+    }
+  },
+  {
+    "id": "earth-002",
+    "english": "Earth",
+    "vietnamese": "Trái Đất",
+    "phonetic": "/ɝːθ/",
+    "example": "We live on Earth.",
+    "exampleTranslation": "Chúng ta sống trên Trái Đất.",
+    "image": "/images/vocabulary/space/earth.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🌍"
+    }
+  },
+  {
+    "id": "rocket-003",
+    "english": "Rocket",
+    "vietnamese": "Tên lửa",
+    "phonetic": "/ˈrɑːkɪt/",
+    "example": "The rocket goes to the moon.",
+    "exampleTranslation": "Tên lửa bay lên mặt trăng.",
+    "image": "/images/vocabulary/space/rocket.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🚀"
+    }
+  },
+  {
+    "id": "alien-004",
+    "english": "Alien",
+    "vietnamese": "Người ngoài hành tinh",
+    "phonetic": "/ˈeɪliən/",
+    "example": "The alien is green.",
+    "exampleTranslation": "Người ngoài hành tinh màu xanh lá.",
+    "image": "/images/vocabulary/space/alien.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "👽"
+    }
+  },
+  {
+    "id": "ufo-005",
+    "english": "UFO",
+    "vietnamese": "Đĩa bay",
+    "phonetic": "/ˌjuː ef ˈoʊ/",
+    "example": "I see a UFO in the cartoon.",
+    "exampleTranslation": "Tôi thấy một chiếc đĩa bay trong phim hoạt hình.",
+    "image": "/images/vocabulary/space/ufo.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🛸"
+    }
+  },
+  {
+    "id": "satellite-006",
+    "english": "Satellite",
+    "vietnamese": "Vệ tinh",
+    "phonetic": "/ˈsætəlaɪt/",
+    "example": "The satellite goes around the Earth.",
+    "exampleTranslation": "Vệ tinh bay quanh Trái Đất.",
+    "image": "/images/vocabulary/space/satellite.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🛰️"
+    }
+  },
+  {
+    "id": "telescope-007",
+    "english": "Telescope",
+    "vietnamese": "Kính thiên văn",
+    "phonetic": "/ˈtelɪskoʊp/",
+    "example": "I look at the stars with a telescope.",
+    "exampleTranslation": "Tôi ngắm sao bằng kính thiên văn.",
+    "image": "/images/vocabulary/space/telescope.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🔭"
+    }
+  },
+  {
+    "id": "galaxy-008",
+    "english": "Galaxy",
+    "vietnamese": "Dải ngân hà",
+    "phonetic": "/ˈɡæləksi/",
+    "example": "There are many stars in the galaxy.",
+    "exampleTranslation": "Có rất nhiều ngôi sao trong dải ngân hà.",
+    "image": "/images/vocabulary/space/galaxy.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🌌"
+    }
+  },
+  {
+    "id": "comet-009",
+    "english": "Comet",
+    "vietnamese": "Sao chổi",
+    "phonetic": "/ˈkɑːmɪt/",
+    "example": "A comet has a long tail.",
+    "exampleTranslation": "Sao chổi có một cái đuôi dài.",
+    "image": "/images/vocabulary/space/comet.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "☄️"
+    }
+  },
+  {
+    "id": "space-010",
+    "english": "Space",
+    "vietnamese": "Vũ trụ",
+    "phonetic": "/speɪs/",
+    "example": "Astronauts travel into space.",
+    "exampleTranslation": "Các phi hành gia du hành vào vũ trụ.",
+    "image": "/images/vocabulary/space/space.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🪐✨"
+    }
+  },
+  {
+    "id": "shooting-star-011",
+    "english": "Shooting star",
+    "vietnamese": "Sao băng",
+    "phonetic": "/ˈʃuːtɪŋ stɑːr/",
+    "example": "Look, a shooting star!",
+    "exampleTranslation": "Nhìn kìa, sao băng!",
+    "image": "/images/vocabulary/space/shooting-star.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "💫"
+    }
+  },
+  {
+    "id": "full-moon-012",
+    "english": "Full moon",
+    "vietnamese": "Trăng tròn",
+    "phonetic": "/ˌfʊl ˈmuːn/",
+    "example": "The full moon is very bright.",
+    "exampleTranslation": "Trăng tròn rất sáng.",
+    "image": "/images/vocabulary/space/full-moon.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🌕"
+    }
+  },
+  {
+    "id": "sunrise-013",
+    "english": "Sunrise",
+    "vietnamese": "Bình minh",
+    "phonetic": "/ˈsʌnraɪz/",
+    "example": "We watch the sunrise at the beach.",
+    "exampleTranslation": "Chúng tôi ngắm bình minh trên bãi biển.",
+    "image": "/images/vocabulary/space/sunrise.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🌅"
+    }
+  },
+  {
+    "id": "sunset-014",
+    "english": "Sunset",
+    "vietnamese": "Hoàng hôn",
+    "phonetic": "/ˈsʌnset/",
+    "example": "The sunset is orange and pink.",
+    "exampleTranslation": "Hoàng hôn có màu cam và hồng.",
+    "image": "/images/vocabulary/space/sunset.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🌇"
+    }
+  },
+  {
+    "id": "mars-015",
+    "english": "Mars",
+    "vietnamese": "Sao Hỏa",
+    "phonetic": "/mɑːrz/",
+    "example": "Mars is the red planet.",
+    "exampleTranslation": "Sao Hỏa là hành tinh màu đỏ.",
+    "image": "/images/vocabulary/space/mars.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🔴"
+    }
+  },
+  {
+    "id": "spacesuit-016",
+    "english": "Spacesuit",
+    "vietnamese": "Bộ đồ du hành vũ trụ",
+    "phonetic": "/ˈspeɪssuːt/",
+    "example": "Astronauts wear a spacesuit.",
+    "exampleTranslation": "Phi hành gia mặc bộ đồ du hành vũ trụ.",
+    "image": "/images/vocabulary/space/spacesuit.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🚀"
+    }
+  },
+  {
+    "id": "constellation-017",
+    "english": "Constellation",
+    "vietnamese": "Chòm sao",
+    "phonetic": "/ˌkɑːnstəˈleɪʃn/",
+    "example": "Can you see the constellation?",
+    "exampleTranslation": "Bạn có nhìn thấy chòm sao không?",
+    "image": "/images/vocabulary/space/constellation.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "✨⭐✨"
+    }
+  },
+  {
+    "id": "black-hole-018",
+    "english": "Black hole",
+    "vietnamese": "Hố đen",
+    "phonetic": "/ˌblæk ˈhoʊl/",
+    "example": "A black hole is very dark.",
+    "exampleTranslation": "Hố đen rất tối.",
+    "image": "/images/vocabulary/space/black-hole.svg",
+    "category": "space",
+    "art": {
+      "type": "emoji",
+      "value": "🕳️"
+    }
+  }
+]

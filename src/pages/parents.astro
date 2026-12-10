@@ -16,7 +16,7 @@ const benefits: UIKey[] = ['parents.benefit1', 'parents.benefit2', 'parents.bene
 const support: UIKey[] = ['parents.support1', 'parents.support2', 'parents.support3', 'parents.support4', 'parents.support5'];
 const privacy: UIKey[] = ['parents.privacy1', 'parents.privacy2', 'parents.privacy3', 'parents.privacy4', 'parents.privacy5'];
 const beginner = categories.filter((c) => c.level === 'beginner');
-const elementary = categories.filter((c) => c.level === 'elementary');
+const elementary = categories.filter((c) => c.level !== 'beginner');
 ---
 <MainLayout
   title="Góc phụ huynh · For Parents"

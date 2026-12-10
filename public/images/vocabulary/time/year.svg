@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Year">
+<rect width="240" height="240" rx="36" fill="#E0E7FF"/>
+<circle cx="204" cy="40" r="26" fill="#4F46E5" fill-opacity=".14"/>
+<circle cx="34" cy="206" r="18" fill="#4F46E5" fill-opacity=".12"/>
+<circle cx="214" cy="196" r="8" fill="#4F46E5" fill-opacity=".22"/>
+<circle cx="120" cy="124" r="78" fill="#fff" fill-opacity=".7"/>
+<rect x="50" y="56" width="140" height="132" rx="16" fill="#fff" stroke="#4F46E5" stroke-width="4"/>
+<path d="M50 72 a16 16 0 0 1 16 -16 h108 a16 16 0 0 1 16 16 v24 h-140 z" fill="#4F46E5"/>
+<rect x="82" y="44" width="10" height="26" rx="5" fill="#334155"/><rect x="148" y="44" width="10" height="26" rx="5" fill="#334155"/>
+<text x="120" y="144" font-size="29" font-weight="800" text-anchor="middle" dominant-baseline="central" font-family="'Nunito','Arial Rounded MT Bold','Segoe UI',sans-serif" fill="#0F172A">365 ngày</text>
+</svg>

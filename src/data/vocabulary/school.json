@@ -152,5 +152,313 @@
       "type": "emoji",
       "value": "✂️"
     }
+  },
+  {
+    "id": "student-012",
+    "english": "Student",
+    "vietnamese": "Học sinh",
+    "phonetic": "/ˈstuːdnt/",
+    "example": "I am a student.",
+    "exampleTranslation": "Tôi là học sinh.",
+    "image": "/images/vocabulary/school/student.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🎓"
+    }
+  },
+  {
+    "id": "homework-013",
+    "english": "Homework",
+    "vietnamese": "Bài tập về nhà",
+    "phonetic": "/ˈhoʊmwɝːk/",
+    "example": "I do my homework after dinner.",
+    "exampleTranslation": "Tôi làm bài tập về nhà sau bữa tối.",
+    "image": "/images/vocabulary/school/homework.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📝"
+    }
+  },
+  {
+    "id": "test-014",
+    "english": "Test",
+    "vietnamese": "Bài kiểm tra",
+    "phonetic": "/test/",
+    "example": "We have a test today.",
+    "exampleTranslation": "Hôm nay chúng tôi có bài kiểm tra.",
+    "image": "/images/vocabulary/school/test.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "💯"
+    }
+  },
+  {
+    "id": "paper-015",
+    "english": "Paper",
+    "vietnamese": "Giấy",
+    "phonetic": "/ˈpeɪpɚ/",
+    "example": "Write your name on the paper.",
+    "exampleTranslation": "Hãy viết tên của em lên tờ giấy.",
+    "image": "/images/vocabulary/school/paper.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📄"
+    }
+  },
+  {
+    "id": "map-016",
+    "english": "Map",
+    "vietnamese": "Bản đồ",
+    "phonetic": "/mæp/",
+    "example": "Look at the map of Vietnam.",
+    "exampleTranslation": "Hãy nhìn bản đồ Việt Nam.",
+    "image": "/images/vocabulary/school/map.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🗺️"
+    }
+  },
+  {
+    "id": "math-017",
+    "english": "Math",
+    "vietnamese": "Môn Toán",
+    "phonetic": "/mæθ/",
+    "example": "I like math.",
+    "exampleTranslation": "Tôi thích môn Toán.",
+    "image": "/images/vocabulary/school/math.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "➕"
+    }
+  },
+  {
+    "id": "english-018",
+    "english": "English",
+    "vietnamese": "Môn Tiếng Anh",
+    "phonetic": "/ˈɪŋɡlɪʃ/",
+    "example": "We learn English on Monday.",
+    "exampleTranslation": "Chúng tôi học Tiếng Anh vào thứ Hai.",
+    "image": "/images/vocabulary/school/english.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📘"
+    }
+  },
+  {
+    "id": "science-019",
+    "english": "Science",
+    "vietnamese": "Môn Khoa học",
+    "phonetic": "/ˈsaɪəns/",
+    "example": "Science is fun.",
+    "exampleTranslation": "Môn Khoa học rất thú vị.",
+    "image": "/images/vocabulary/school/science.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🔬"
+    }
+  },
+  {
+    "id": "history-020",
+    "english": "History",
+    "vietnamese": "Môn Lịch sử",
+    "phonetic": "/ˈhɪstri/",
+    "example": "We learn about kings in history.",
+    "exampleTranslation": "Chúng tôi học về các vị vua trong môn Lịch sử.",
+    "image": "/images/vocabulary/school/history.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🏛️"
+    }
+  },
+  {
+    "id": "pe-021",
+    "english": "PE",
+    "vietnamese": "Môn Thể dục",
+    "phonetic": "/ˌpiː ˈiː/",
+    "example": "We play games in PE.",
+    "exampleTranslation": "Chúng tôi chơi trò chơi trong giờ Thể dục.",
+    "image": "/images/vocabulary/school/pe.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🤸"
+    }
+  },
+  {
+    "id": "classmate-022",
+    "english": "Classmate",
+    "vietnamese": "Bạn cùng lớp",
+    "phonetic": "/ˈklæsmeɪt/",
+    "example": "Lan is my classmate.",
+    "exampleTranslation": "Lan là bạn cùng lớp của tôi.",
+    "image": "/images/vocabulary/school/classmate.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🤝‍🧑"
+    }
+  },
+  {
+    "id": "principal-023",
+    "english": "Principal",
+    "vietnamese": "Thầy/cô hiệu trưởng",
+    "phonetic": "/ˈprɪnsəpl/",
+    "example": "The principal is in the office.",
+    "exampleTranslation": "Thầy hiệu trưởng ở trong văn phòng.",
+    "image": "/images/vocabulary/school/principal.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "👨‍💼"
+    }
+  },
+  {
+    "id": "bell-024",
+    "english": "Bell",
+    "vietnamese": "Cái chuông",
+    "phonetic": "/bel/",
+    "example": "The bell rings at eight.",
+    "exampleTranslation": "Chuông reo lúc tám giờ.",
+    "image": "/images/vocabulary/school/bell.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🔔"
+    }
+  },
+  {
+    "id": "question-025",
+    "english": "Question",
+    "vietnamese": "Câu hỏi",
+    "phonetic": "/ˈkwestʃən/",
+    "example": "Can I ask a question?",
+    "exampleTranslation": "Em có thể hỏi một câu được không?",
+    "image": "/images/vocabulary/school/question.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "❓"
+    }
+  },
+  {
+    "id": "answer-026",
+    "english": "Answer",
+    "vietnamese": "Câu trả lời",
+    "phonetic": "/ˈænsɚ/",
+    "example": "I know the answer!",
+    "exampleTranslation": "Em biết câu trả lời!",
+    "image": "/images/vocabulary/school/answer.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "✅"
+    }
+  },
+  {
+    "id": "alphabet-027",
+    "english": "Alphabet",
+    "vietnamese": "Bảng chữ cái",
+    "phonetic": "/ˈælfəbet/",
+    "example": "There are twenty-six letters in the alphabet.",
+    "exampleTranslation": "Bảng chữ cái có hai mươi sáu chữ cái.",
+    "image": "/images/vocabulary/school/alphabet.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🔤"
+    }
+  },
+  {
+    "id": "word-028",
+    "english": "Word",
+    "vietnamese": "Từ",
+    "phonetic": "/wɝːd/",
+    "example": "Spell the word, please.",
+    "exampleTranslation": "Hãy đánh vần từ này.",
+    "image": "/images/vocabulary/school/word.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "💬"
+    }
+  },
+  {
+    "id": "sentence-029",
+    "english": "Sentence",
+    "vietnamese": "Câu",
+    "phonetic": "/ˈsentəns/",
+    "example": "Read the sentence aloud.",
+    "exampleTranslation": "Hãy đọc to câu này.",
+    "image": "/images/vocabulary/school/sentence.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📃"
+    }
+  },
+  {
+    "id": "page-030",
+    "english": "Page",
+    "vietnamese": "Trang sách",
+    "phonetic": "/peɪdʒ/",
+    "example": "Open your book to page ten.",
+    "exampleTranslation": "Hãy mở sách trang mười.",
+    "image": "/images/vocabulary/school/page.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📑"
+    }
+  },
+  {
+    "id": "dictionary-031",
+    "english": "Dictionary",
+    "vietnamese": "Từ điển",
+    "phonetic": "/ˈdɪkʃəneri/",
+    "example": "I look for words in the dictionary.",
+    "exampleTranslation": "Tôi tra từ trong từ điển.",
+    "image": "/images/vocabulary/school/dictionary.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "📕"
+    }
+  },
+  {
+    "id": "sticker-032",
+    "english": "Sticker",
+    "vietnamese": "Hình dán",
+    "phonetic": "/ˈstɪkɚ/",
+    "example": "The teacher gives me a sticker.",
+    "exampleTranslation": "Cô giáo cho tôi một hình dán.",
+    "image": "/images/vocabulary/school/sticker.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "🏷️"
+    }
+  },
+  {
+    "id": "class-033",
+    "english": "Class",
+    "vietnamese": "Lớp học",
+    "phonetic": "/klæs/",
+    "example": "Our class has a big window.",
+    "exampleTranslation": "Lớp học của chúng tôi có một cửa sổ lớn.",
+    "image": "/images/vocabulary/school/class.svg",
+    "category": "school",
+    "art": {
+      "type": "emoji",
+      "value": "👩‍🏫"
+    }
   }
 ]

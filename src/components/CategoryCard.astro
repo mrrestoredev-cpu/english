@@ -39,7 +39,7 @@ const { category: c, wordIds, showProgress = true, headingLevel: H = 'h3' } = As
       </H>
       <p class="mt-1 text-sm font-bold" style={`color:${c.accent}`} lang="en">
         <span class="i18n-vi">{c.name.en}</span>
-        <span class="i18n-en">{c.level === 'beginner' ? 'Beginner' : 'Elementary'}</span>
+        <span class="i18n-en">{c.level === 'beginner' ? 'Beginner' : c.level === 'elementary' ? 'Elementary' : 'Intermediate'}</span>
       </p>
     </div>
     <span data-complete-badge hidden class="badge absolute right-3 top-3 bg-leaf-500 text-white">✓ <T k="common.completed" /></span>

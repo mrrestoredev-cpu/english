@@ -1,0 +1,548 @@
+[
+  {
+    "id": "monday-001",
+    "english": "Monday",
+    "vietnamese": "Thứ Hai",
+    "phonetic": "/ˈmʌndeɪ/",
+    "example": "I have English on Monday.",
+    "exampleTranslation": "Tôi có tiết Tiếng Anh vào thứ Hai.",
+    "image": "/images/vocabulary/time/monday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Hai"
+    }
+  },
+  {
+    "id": "tuesday-002",
+    "english": "Tuesday",
+    "vietnamese": "Thứ Ba",
+    "phonetic": "/ˈtuːzdeɪ/",
+    "example": "I go swimming on Tuesday.",
+    "exampleTranslation": "Tôi đi bơi vào thứ Ba.",
+    "image": "/images/vocabulary/time/tuesday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Ba"
+    }
+  },
+  {
+    "id": "wednesday-003",
+    "english": "Wednesday",
+    "vietnamese": "Thứ Tư",
+    "phonetic": "/ˈwenzdeɪ/",
+    "example": "We have art on Wednesday.",
+    "exampleTranslation": "Chúng tôi có tiết Mỹ thuật vào thứ Tư.",
+    "image": "/images/vocabulary/time/wednesday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Tư"
+    }
+  },
+  {
+    "id": "thursday-004",
+    "english": "Thursday",
+    "vietnamese": "Thứ Năm",
+    "phonetic": "/ˈθɝːzdeɪ/",
+    "example": "Grandma visits us on Thursday.",
+    "exampleTranslation": "Bà đến thăm chúng tôi vào thứ Năm.",
+    "image": "/images/vocabulary/time/thursday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Năm"
+    }
+  },
+  {
+    "id": "friday-005",
+    "english": "Friday",
+    "vietnamese": "Thứ Sáu",
+    "phonetic": "/ˈfraɪdeɪ/",
+    "example": "Friday is my favorite day.",
+    "exampleTranslation": "Thứ Sáu là ngày tôi thích nhất.",
+    "image": "/images/vocabulary/time/friday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Sáu"
+    }
+  },
+  {
+    "id": "saturday-006",
+    "english": "Saturday",
+    "vietnamese": "Thứ Bảy",
+    "phonetic": "/ˈsætɚdeɪ/",
+    "example": "We go to the park on Saturday.",
+    "exampleTranslation": "Chúng tôi đi công viên vào thứ Bảy.",
+    "image": "/images/vocabulary/time/saturday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Thứ Bảy"
+    }
+  },
+  {
+    "id": "sunday-007",
+    "english": "Sunday",
+    "vietnamese": "Chủ Nhật",
+    "phonetic": "/ˈsʌndeɪ/",
+    "example": "There is no school on Sunday.",
+    "exampleTranslation": "Chủ Nhật không phải đi học.",
+    "image": "/images/vocabulary/time/sunday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Chủ Nhật"
+    }
+  },
+  {
+    "id": "january-008",
+    "english": "January",
+    "vietnamese": "Tháng Một",
+    "phonetic": "/ˈdʒænjueri/",
+    "example": "January is the first month.",
+    "exampleTranslation": "Tháng Một là tháng đầu tiên.",
+    "image": "/images/vocabulary/time/january.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 1"
+    }
+  },
+  {
+    "id": "february-009",
+    "english": "February",
+    "vietnamese": "Tháng Hai",
+    "phonetic": "/ˈfebrueri/",
+    "example": "Tet is often in February.",
+    "exampleTranslation": "Tết thường vào tháng Hai.",
+    "image": "/images/vocabulary/time/february.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 2"
+    }
+  },
+  {
+    "id": "march-010",
+    "english": "March",
+    "vietnamese": "Tháng Ba",
+    "phonetic": "/mɑːrtʃ/",
+    "example": "My birthday is in March.",
+    "exampleTranslation": "Sinh nhật tôi vào tháng Ba.",
+    "image": "/images/vocabulary/time/march.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 3"
+    }
+  },
+  {
+    "id": "april-011",
+    "english": "April",
+    "vietnamese": "Tháng Tư",
+    "phonetic": "/ˈeɪprəl/",
+    "example": "It is warm in April.",
+    "exampleTranslation": "Tháng Tư trời ấm áp.",
+    "image": "/images/vocabulary/time/april.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 4"
+    }
+  },
+  {
+    "id": "may-012",
+    "english": "May",
+    "vietnamese": "Tháng Năm",
+    "phonetic": "/meɪ/",
+    "example": "The school year ends in May.",
+    "exampleTranslation": "Năm học kết thúc vào tháng Năm.",
+    "image": "/images/vocabulary/time/may.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 5"
+    }
+  },
+  {
+    "id": "june-013",
+    "english": "June",
+    "vietnamese": "Tháng Sáu",
+    "phonetic": "/dʒuːn/",
+    "example": "Summer holiday starts in June.",
+    "exampleTranslation": "Kỳ nghỉ hè bắt đầu vào tháng Sáu.",
+    "image": "/images/vocabulary/time/june.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 6"
+    }
+  },
+  {
+    "id": "july-014",
+    "english": "July",
+    "vietnamese": "Tháng Bảy",
+    "phonetic": "/dʒʊˈlaɪ/",
+    "example": "It is very hot in July.",
+    "exampleTranslation": "Tháng Bảy trời rất nóng.",
+    "image": "/images/vocabulary/time/july.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 7"
+    }
+  },
+  {
+    "id": "august-015",
+    "english": "August",
+    "vietnamese": "Tháng Tám",
+    "phonetic": "/ˈɔːɡəst/",
+    "example": "We go to the beach in August.",
+    "exampleTranslation": "Chúng tôi đi biển vào tháng Tám.",
+    "image": "/images/vocabulary/time/august.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 8"
+    }
+  },
+  {
+    "id": "september-016",
+    "english": "September",
+    "vietnamese": "Tháng Chín",
+    "phonetic": "/sepˈtembɚ/",
+    "example": "School starts in September.",
+    "exampleTranslation": "Năm học bắt đầu vào tháng Chín.",
+    "image": "/images/vocabulary/time/september.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 9"
+    }
+  },
+  {
+    "id": "october-017",
+    "english": "October",
+    "vietnamese": "Tháng Mười",
+    "phonetic": "/ɑːkˈtoʊbɚ/",
+    "example": "Halloween is in October.",
+    "exampleTranslation": "Lễ hội Halloween vào tháng Mười.",
+    "image": "/images/vocabulary/time/october.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 10"
+    }
+  },
+  {
+    "id": "november-018",
+    "english": "November",
+    "vietnamese": "Tháng Mười Một",
+    "phonetic": "/noʊˈvembɚ/",
+    "example": "Teachers' Day is in November.",
+    "exampleTranslation": "Ngày Nhà giáo vào tháng Mười Một.",
+    "image": "/images/vocabulary/time/november.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 11"
+    }
+  },
+  {
+    "id": "december-019",
+    "english": "December",
+    "vietnamese": "Tháng Mười Hai",
+    "phonetic": "/dɪˈsembɚ/",
+    "example": "Christmas is in December.",
+    "exampleTranslation": "Lễ Giáng sinh vào tháng Mười Hai.",
+    "image": "/images/vocabulary/time/december.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Tháng 12"
+    }
+  },
+  {
+    "id": "morning-020",
+    "english": "Morning",
+    "vietnamese": "Buổi sáng",
+    "phonetic": "/ˈmɔːrnɪŋ/",
+    "example": "Good morning, class!",
+    "exampleTranslation": "Chào buổi sáng cả lớp!",
+    "image": "/images/vocabulary/time/morning.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🌄"
+    }
+  },
+  {
+    "id": "afternoon-021",
+    "english": "Afternoon",
+    "vietnamese": "Buổi chiều",
+    "phonetic": "/ˌæftɚˈnuːn/",
+    "example": "I play football in the afternoon.",
+    "exampleTranslation": "Tôi chơi bóng đá vào buổi chiều.",
+    "image": "/images/vocabulary/time/afternoon.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🌤️🕒"
+    }
+  },
+  {
+    "id": "evening-022",
+    "english": "Evening",
+    "vietnamese": "Buổi tối",
+    "phonetic": "/ˈiːvnɪŋ/",
+    "example": "We have dinner in the evening.",
+    "exampleTranslation": "Chúng tôi ăn tối vào buổi tối.",
+    "image": "/images/vocabulary/time/evening.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🌆"
+    }
+  },
+  {
+    "id": "night-023",
+    "english": "Night",
+    "vietnamese": "Ban đêm",
+    "phonetic": "/naɪt/",
+    "example": "Owls are awake at night.",
+    "exampleTranslation": "Cú thức vào ban đêm.",
+    "image": "/images/vocabulary/time/night.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🌃"
+    }
+  },
+  {
+    "id": "day-024",
+    "english": "Day",
+    "vietnamese": "Ngày",
+    "phonetic": "/deɪ/",
+    "example": "Have a nice day!",
+    "exampleTranslation": "Chúc bạn một ngày tốt lành!",
+    "image": "/images/vocabulary/time/day.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🏙️☀️"
+    }
+  },
+  {
+    "id": "today-025",
+    "english": "Today",
+    "vietnamese": "Hôm nay",
+    "phonetic": "/təˈdeɪ/",
+    "example": "Today is Monday.",
+    "exampleTranslation": "Hôm nay là thứ Hai.",
+    "image": "/images/vocabulary/time/today.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Hôm nay"
+    }
+  },
+  {
+    "id": "tomorrow-026",
+    "english": "Tomorrow",
+    "vietnamese": "Ngày mai",
+    "phonetic": "/təˈmɑːroʊ/",
+    "example": "See you tomorrow!",
+    "exampleTranslation": "Hẹn gặp lại ngày mai!",
+    "image": "/images/vocabulary/time/tomorrow.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Ngày mai"
+    }
+  },
+  {
+    "id": "yesterday-027",
+    "english": "Yesterday",
+    "vietnamese": "Hôm qua",
+    "phonetic": "/ˈjestɚdeɪ/",
+    "example": "Yesterday was Sunday.",
+    "exampleTranslation": "Hôm qua là Chủ nhật.",
+    "image": "/images/vocabulary/time/yesterday.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "Hôm qua"
+    }
+  },
+  {
+    "id": "week-028",
+    "english": "Week",
+    "vietnamese": "Tuần",
+    "phonetic": "/wiːk/",
+    "example": "There are seven days in a week.",
+    "exampleTranslation": "Một tuần có bảy ngày.",
+    "image": "/images/vocabulary/time/week.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "7 ngày"
+    }
+  },
+  {
+    "id": "weekend-029",
+    "english": "Weekend",
+    "vietnamese": "Cuối tuần",
+    "phonetic": "/ˈwiːkend/",
+    "example": "What do you do at the weekend?",
+    "exampleTranslation": "Bạn làm gì vào cuối tuần?",
+    "image": "/images/vocabulary/time/weekend.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "T7 · CN"
+    }
+  },
+  {
+    "id": "month-030",
+    "english": "Month",
+    "vietnamese": "Tháng",
+    "phonetic": "/mʌnθ/",
+    "example": "My birthday is next month.",
+    "exampleTranslation": "Sinh nhật tôi vào tháng sau.",
+    "image": "/images/vocabulary/time/month.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "30 ngày"
+    }
+  },
+  {
+    "id": "year-031",
+    "english": "Year",
+    "vietnamese": "Năm",
+    "phonetic": "/jɪr/",
+    "example": "Happy New Year!",
+    "exampleTranslation": "Chúc mừng năm mới!",
+    "image": "/images/vocabulary/time/year.svg",
+    "category": "time",
+    "art": {
+      "type": "calendar",
+      "value": "365 ngày"
+    }
+  },
+  {
+    "id": "hour-032",
+    "english": "Hour",
+    "vietnamese": "Giờ (60 phút)",
+    "phonetic": "/aʊɚ/",
+    "example": "The film is two hours long.",
+    "exampleTranslation": "Bộ phim dài hai tiếng.",
+    "image": "/images/vocabulary/time/hour.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🕐"
+    }
+  },
+  {
+    "id": "minute-033",
+    "english": "Minute",
+    "vietnamese": "Phút",
+    "phonetic": "/ˈmɪnɪt/",
+    "example": "Wait a minute, please.",
+    "exampleTranslation": "Làm ơn đợi một phút.",
+    "image": "/images/vocabulary/time/minute.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "⏱️"
+    }
+  },
+  {
+    "id": "second-034",
+    "english": "Second",
+    "vietnamese": "Giây",
+    "phonetic": "/ˈsekənd/",
+    "example": "Count to ten seconds.",
+    "exampleTranslation": "Hãy đếm mười giây.",
+    "image": "/images/vocabulary/time/second.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "⏲️"
+    }
+  },
+  {
+    "id": "time-035",
+    "english": "Time",
+    "vietnamese": "Thời gian",
+    "phonetic": "/taɪm/",
+    "example": "What time is it?",
+    "exampleTranslation": "Mấy giờ rồi?",
+    "image": "/images/vocabulary/time/time.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "⌛"
+    }
+  },
+  {
+    "id": "calendar-036",
+    "english": "Calendar",
+    "vietnamese": "Lịch",
+    "phonetic": "/ˈkæləndɚ/",
+    "example": "Look at the calendar.",
+    "exampleTranslation": "Hãy nhìn vào tờ lịch.",
+    "image": "/images/vocabulary/time/calendar.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "📅"
+    }
+  },
+  {
+    "id": "noon-037",
+    "english": "Noon",
+    "vietnamese": "Buổi trưa",
+    "phonetic": "/nuːn/",
+    "example": "We have lunch at noon.",
+    "exampleTranslation": "Chúng tôi ăn trưa vào buổi trưa.",
+    "image": "/images/vocabulary/time/noon.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🕛"
+    }
+  },
+  {
+    "id": "midnight-038",
+    "english": "Midnight",
+    "vietnamese": "Nửa đêm",
+    "phonetic": "/ˈmɪdnaɪt/",
+    "example": "Everyone is asleep at midnight.",
+    "exampleTranslation": "Mọi người đều ngủ lúc nửa đêm.",
+    "image": "/images/vocabulary/time/midnight.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "🕛🌙"
+    }
+  },
+  {
+    "id": "now-039",
+    "english": "Now",
+    "vietnamese": "Bây giờ",
+    "phonetic": "/naʊ/",
+    "example": "Let's go now!",
+    "exampleTranslation": "Chúng ta đi ngay bây giờ nhé!",
+    "image": "/images/vocabulary/time/now.svg",
+    "category": "time",
+    "art": {
+      "type": "emoji",
+      "value": "👉⏰"
+    }
+  }
+]

@@ -32,7 +32,7 @@ for (const file of readdirSync(join(root, 'src/data/vocabulary')).filter((f) => 
     if (file !== `${w.category}.json`) errors.push(`${w.id}: category "${w.category}" stored in ${file}`);
     if (!/^\/.+\/$/.test(w.phonetic ?? '')) errors.push(`${w.id}: phonetic should look like /.../`);
     if (!existsSync(join(root, 'public', w.image))) errors.push(`${w.id}: image not found ${w.image} (run npm run images)`);
-    const slug = w.english.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    const slug = w.english.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
     for (const a of [`audio/${w.category}/${slug}.mp3`, `audio/${w.category}/${slug}-example.mp3`]) {
       if (!existsSync(join(root, 'public', a))) warnings.push(`${w.id}: audio missing /${a} (cd tools/tts && npm run generate) – browser voice will be used`);
     }

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "music-001",
+    "english": "Music",
+    "vietnamese": "Âm nhạc",
+    "phonetic": "/ˈmjuːzɪk/",
+    "example": "I love music.",
+    "exampleTranslation": "Tôi yêu âm nhạc.",
+    "image": "/images/vocabulary/music-art/music.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎵"
+    }
+  },
+  {
+    "id": "song-002",
+    "english": "Song",
+    "vietnamese": "Bài hát",
+    "phonetic": "/sɔːŋ/",
+    "example": "Let's sing a song together.",
+    "exampleTranslation": "Cùng hát một bài nào.",
+    "image": "/images/vocabulary/music-art/song.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎶"
+    }
+  },
+  {
+    "id": "guitar-003",
+    "english": "Guitar",
+    "vietnamese": "Đàn ghi-ta",
+    "phonetic": "/ɡɪˈtɑːr/",
+    "example": "My brother plays the guitar.",
+    "exampleTranslation": "Anh tôi chơi đàn ghi-ta.",
+    "image": "/images/vocabulary/music-art/guitar.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎸"
+    }
+  },
+  {
+    "id": "piano-004",
+    "english": "Piano",
+    "vietnamese": "Đàn piano",
+    "phonetic": "/piˈænoʊ/",
+    "example": "She practices the piano every day.",
+    "exampleTranslation": "Cô ấy tập đàn piano mỗi ngày.",
+    "image": "/images/vocabulary/music-art/piano.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎹"
+    }
+  },
+  {
+    "id": "drum-005",
+    "english": "Drum",
+    "vietnamese": "Cái trống",
+    "phonetic": "/drʌm/",
+    "example": "The drum is loud.",
+    "exampleTranslation": "Tiếng trống rất to.",
+    "image": "/images/vocabulary/music-art/drum.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🥁"
+    }
+  },
+  {
+    "id": "violin-006",
+    "english": "Violin",
+    "vietnamese": "Đàn vi-ô-lông",
+    "phonetic": "/ˌvaɪəˈlɪn/",
+    "example": "He plays the violin beautifully.",
+    "exampleTranslation": "Anh ấy chơi vi-ô-lông rất hay.",
+    "image": "/images/vocabulary/music-art/violin.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎻"
+    }
+  },
+  {
+    "id": "trumpet-007",
+    "english": "Trumpet",
+    "vietnamese": "Kèn trumpet",
+    "phonetic": "/ˈtrʌmpɪt/",
+    "example": "The trumpet is shiny.",
+    "exampleTranslation": "Cây kèn trumpet sáng bóng.",
+    "image": "/images/vocabulary/music-art/trumpet.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎺"
+    }
+  },
+  {
+    "id": "saxophone-008",
+    "english": "Saxophone",
+    "vietnamese": "Kèn saxophone",
+    "phonetic": "/ˈsæksəfoʊn/",
+    "example": "Uncle plays the saxophone.",
+    "exampleTranslation": "Chú tôi chơi kèn saxophone.",
+    "image": "/images/vocabulary/music-art/saxophone.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎷"
+    }
+  },
+  {
+    "id": "microphone-009",
+    "english": "Microphone",
+    "vietnamese": "Cái micro",
+    "phonetic": "/ˈmaɪkrəfoʊn/",
+    "example": "Sing into the microphone.",
+    "exampleTranslation": "Hãy hát vào micro.",
+    "image": "/images/vocabulary/music-art/microphone.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎤"
+    }
+  },
+  {
+    "id": "radio-010",
+    "english": "Radio",
+    "vietnamese": "Đài, radio",
+    "phonetic": "/ˈreɪdioʊ/",
+    "example": "Grandpa listens to the radio.",
+    "exampleTranslation": "Ông nghe đài.",
+    "image": "/images/vocabulary/music-art/radio.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "📻"
+    }
+  },
+  {
+    "id": "concert-011",
+    "english": "Concert",
+    "vietnamese": "Buổi hòa nhạc",
+    "phonetic": "/ˈkɑːnsɚt/",
+    "example": "We go to a concert tonight.",
+    "exampleTranslation": "Tối nay chúng tôi đi xem hòa nhạc.",
+    "image": "/images/vocabulary/music-art/concert.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎟️🎵"
+    }
+  },
+  {
+    "id": "art-012",
+    "english": "Art",
+    "vietnamese": "Môn Mỹ thuật",
+    "phonetic": "/ɑːrt/",
+    "example": "Art is my favorite subject.",
+    "exampleTranslation": "Mỹ thuật là môn tôi thích nhất.",
+    "image": "/images/vocabulary/music-art/art.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎨"
+    }
+  },
+  {
+    "id": "paint-013",
+    "english": "Paint",
+    "vietnamese": "Sơn, tô màu",
+    "phonetic": "/peɪnt/",
+    "example": "Let's paint the wall yellow.",
+    "exampleTranslation": "Cùng sơn bức tường màu vàng nào.",
+    "image": "/images/vocabulary/music-art/paint.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🖌️"
+    }
+  },
+  {
+    "id": "statue-014",
+    "english": "Statue",
+    "vietnamese": "Bức tượng",
+    "phonetic": "/ˈstætʃuː/",
+    "example": "There is a statue in the park.",
+    "exampleTranslation": "Có một bức tượng trong công viên.",
+    "image": "/images/vocabulary/music-art/statue.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🗽"
+    }
+  },
+  {
+    "id": "theater-015",
+    "english": "Theater",
+    "vietnamese": "Nhà hát",
+    "phonetic": "/ˈθiːətɚ/",
+    "example": "We see a play at the theater.",
+    "exampleTranslation": "Chúng tôi xem kịch ở nhà hát.",
+    "image": "/images/vocabulary/music-art/theater.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎭"
+    }
+  },
+  {
+    "id": "band-016",
+    "english": "Band",
+    "vietnamese": "Ban nhạc",
+    "phonetic": "/bænd/",
+    "example": "The band plays rock music.",
+    "exampleTranslation": "Ban nhạc chơi nhạc rock.",
+    "image": "/images/vocabulary/music-art/band.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎸🥁"
+    }
+  },
+  {
+    "id": "accordion-017",
+    "english": "Accordion",
+    "vietnamese": "Đàn accordion",
+    "phonetic": "/əˈkɔːrdiən/",
+    "example": "He plays the accordion.",
+    "exampleTranslation": "Ông ấy chơi đàn accordion.",
+    "image": "/images/vocabulary/music-art/accordion.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🪗"
+    }
+  },
+  {
+    "id": "film-018",
+    "english": "Film",
+    "vietnamese": "Bộ phim",
+    "phonetic": "/fɪlm/",
+    "example": "This film is very funny.",
+    "exampleTranslation": "Bộ phim này rất vui nhộn.",
+    "image": "/images/vocabulary/music-art/film.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎞️"
+    }
+  },
+  {
+    "id": "cartoon-019",
+    "english": "Cartoon",
+    "vietnamese": "Phim hoạt hình",
+    "phonetic": "/kɑːrˈtuːn/",
+    "example": "I watch cartoons on Sunday.",
+    "exampleTranslation": "Tôi xem phim hoạt hình vào Chủ nhật.",
+    "image": "/images/vocabulary/music-art/cartoon.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "📺🐰"
+    }
+  },
+  {
+    "id": "poem-020",
+    "english": "Poem",
+    "vietnamese": "Bài thơ",
+    "phonetic": "/ˈpoʊəm/",
+    "example": "I read a poem in class.",
+    "exampleTranslation": "Tôi đọc một bài thơ trong lớp.",
+    "image": "/images/vocabulary/music-art/poem.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "📜"
+    }
+  },
+  {
+    "id": "story-021",
+    "english": "Story",
+    "vietnamese": "Câu chuyện",
+    "phonetic": "/ˈstɔːri/",
+    "example": "Grandma tells me a story.",
+    "exampleTranslation": "Bà kể cho tôi nghe một câu chuyện.",
+    "image": "/images/vocabulary/music-art/story.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "📚✨"
+    }
+  },
+  {
+    "id": "musical-note-022",
+    "english": "Musical note",
+    "vietnamese": "Nốt nhạc",
+    "phonetic": "/ˈmjuːzɪkl noʊt/",
+    "example": "Do is the first musical note.",
+    "exampleTranslation": "Đô là nốt nhạc đầu tiên.",
+    "image": "/images/vocabulary/music-art/musical-note.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🎼"
+    }
+  },
+  {
+    "id": "painting-023",
+    "english": "Painting",
+    "vietnamese": "Bức tranh vẽ",
+    "phonetic": "/ˈpeɪntɪŋ/",
+    "example": "Her painting is in the museum.",
+    "exampleTranslation": "Bức tranh của cô ấy ở trong bảo tàng.",
+    "image": "/images/vocabulary/music-art/painting.svg",
+    "category": "music-art",
+    "art": {
+      "type": "emoji",
+      "value": "🖼️"
+    }
+  }
+]

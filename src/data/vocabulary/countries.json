@@ -1,0 +1,366 @@
+[
+  {
+    "id": "vietnam-001",
+    "english": "Vietnam",
+    "vietnamese": "Việt Nam",
+    "phonetic": "/ˌviːetˈnɑːm/",
+    "example": "I am from Vietnam.",
+    "exampleTranslation": "Tôi đến từ Việt Nam.",
+    "image": "/images/vocabulary/countries/vietnam.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇻🇳"
+    }
+  },
+  {
+    "id": "the-uk-002",
+    "english": "The UK",
+    "vietnamese": "Vương quốc Anh",
+    "phonetic": "/ðə ˌjuː ˈkeɪ/",
+    "example": "London is in the UK.",
+    "exampleTranslation": "Luân Đôn ở Vương quốc Anh.",
+    "image": "/images/vocabulary/countries/the-uk.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇬🇧"
+    }
+  },
+  {
+    "id": "the-usa-003",
+    "english": "The USA",
+    "vietnamese": "Nước Mỹ",
+    "phonetic": "/ðə ˌjuː es ˈeɪ/",
+    "example": "My uncle lives in the USA.",
+    "exampleTranslation": "Chú tôi sống ở Mỹ.",
+    "image": "/images/vocabulary/countries/the-usa.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇺🇸"
+    }
+  },
+  {
+    "id": "japan-004",
+    "english": "Japan",
+    "vietnamese": "Nhật Bản",
+    "phonetic": "/dʒəˈpæn/",
+    "example": "Mount Fuji is in Japan.",
+    "exampleTranslation": "Núi Phú Sĩ ở Nhật Bản.",
+    "image": "/images/vocabulary/countries/japan.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇯🇵"
+    }
+  },
+  {
+    "id": "china-005",
+    "english": "China",
+    "vietnamese": "Trung Quốc",
+    "phonetic": "/ˈtʃaɪnə/",
+    "example": "Pandas come from China.",
+    "exampleTranslation": "Gấu trúc đến từ Trung Quốc.",
+    "image": "/images/vocabulary/countries/china.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇨🇳"
+    }
+  },
+  {
+    "id": "south-korea-006",
+    "english": "South Korea",
+    "vietnamese": "Hàn Quốc",
+    "phonetic": "/ˌsaʊθ kəˈriːə/",
+    "example": "Kimchi comes from South Korea.",
+    "exampleTranslation": "Món kim chi đến từ Hàn Quốc.",
+    "image": "/images/vocabulary/countries/south-korea.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇰🇷"
+    }
+  },
+  {
+    "id": "thailand-007",
+    "english": "Thailand",
+    "vietnamese": "Thái Lan",
+    "phonetic": "/ˈtaɪlænd/",
+    "example": "Thailand has many elephants.",
+    "exampleTranslation": "Thái Lan có nhiều voi.",
+    "image": "/images/vocabulary/countries/thailand.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇹🇭"
+    }
+  },
+  {
+    "id": "laos-008",
+    "english": "Laos",
+    "vietnamese": "Lào",
+    "phonetic": "/laʊs/",
+    "example": "Laos is next to Vietnam.",
+    "exampleTranslation": "Lào ở cạnh Việt Nam.",
+    "image": "/images/vocabulary/countries/laos.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇱🇦"
+    }
+  },
+  {
+    "id": "cambodia-009",
+    "english": "Cambodia",
+    "vietnamese": "Cam-pu-chia",
+    "phonetic": "/kæmˈboʊdiə/",
+    "example": "Angkor Wat is in Cambodia.",
+    "exampleTranslation": "Đền Angkor Wat ở Cam-pu-chia.",
+    "image": "/images/vocabulary/countries/cambodia.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇰🇭"
+    }
+  },
+  {
+    "id": "singapore-010",
+    "english": "Singapore",
+    "vietnamese": "Xin-ga-po",
+    "phonetic": "/ˈsɪŋəpɔːr/",
+    "example": "Singapore is very clean.",
+    "exampleTranslation": "Xin-ga-po rất sạch sẽ.",
+    "image": "/images/vocabulary/countries/singapore.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇸🇬"
+    }
+  },
+  {
+    "id": "australia-011",
+    "english": "Australia",
+    "vietnamese": "Nước Úc",
+    "phonetic": "/ɔːˈstreɪliə/",
+    "example": "Kangaroos live in Australia.",
+    "exampleTranslation": "Chuột túi sống ở Úc.",
+    "image": "/images/vocabulary/countries/australia.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇦🇺"
+    }
+  },
+  {
+    "id": "france-012",
+    "english": "France",
+    "vietnamese": "Nước Pháp",
+    "phonetic": "/fræns/",
+    "example": "Paris is in France.",
+    "exampleTranslation": "Pa-ri ở nước Pháp.",
+    "image": "/images/vocabulary/countries/france.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇫🇷"
+    }
+  },
+  {
+    "id": "germany-013",
+    "english": "Germany",
+    "vietnamese": "Nước Đức",
+    "phonetic": "/ˈdʒɝːməni/",
+    "example": "Germany makes good cars.",
+    "exampleTranslation": "Nước Đức sản xuất ô tô tốt.",
+    "image": "/images/vocabulary/countries/germany.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇩🇪"
+    }
+  },
+  {
+    "id": "italy-014",
+    "english": "Italy",
+    "vietnamese": "Nước Ý",
+    "phonetic": "/ˈɪtəli/",
+    "example": "Pizza comes from Italy.",
+    "exampleTranslation": "Bánh pizza đến từ nước Ý.",
+    "image": "/images/vocabulary/countries/italy.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇮🇹"
+    }
+  },
+  {
+    "id": "spain-015",
+    "english": "Spain",
+    "vietnamese": "Tây Ban Nha",
+    "phonetic": "/speɪn/",
+    "example": "People speak Spanish in Spain.",
+    "exampleTranslation": "Người dân ở Tây Ban Nha nói tiếng Tây Ban Nha.",
+    "image": "/images/vocabulary/countries/spain.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇪🇸"
+    }
+  },
+  {
+    "id": "russia-016",
+    "english": "Russia",
+    "vietnamese": "Nước Nga",
+    "phonetic": "/ˈrʌʃə/",
+    "example": "Russia is very big and cold.",
+    "exampleTranslation": "Nước Nga rất rộng và lạnh.",
+    "image": "/images/vocabulary/countries/russia.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇷🇺"
+    }
+  },
+  {
+    "id": "india-017",
+    "english": "India",
+    "vietnamese": "Ấn Độ",
+    "phonetic": "/ˈɪndiə/",
+    "example": "India has many tigers.",
+    "exampleTranslation": "Ấn Độ có nhiều hổ.",
+    "image": "/images/vocabulary/countries/india.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇮🇳"
+    }
+  },
+  {
+    "id": "brazil-018",
+    "english": "Brazil",
+    "vietnamese": "Bra-xin",
+    "phonetic": "/brəˈzɪl/",
+    "example": "Brazil is famous for football.",
+    "exampleTranslation": "Bra-xin nổi tiếng về bóng đá.",
+    "image": "/images/vocabulary/countries/brazil.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇧🇷"
+    }
+  },
+  {
+    "id": "canada-019",
+    "english": "Canada",
+    "vietnamese": "Ca-na-đa",
+    "phonetic": "/ˈkænədə/",
+    "example": "It is very cold in Canada in winter.",
+    "exampleTranslation": "Mùa đông ở Ca-na-đa rất lạnh.",
+    "image": "/images/vocabulary/countries/canada.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇨🇦"
+    }
+  },
+  {
+    "id": "egypt-020",
+    "english": "Egypt",
+    "vietnamese": "Ai Cập",
+    "phonetic": "/ˈiːdʒɪpt/",
+    "example": "The pyramids are in Egypt.",
+    "exampleTranslation": "Kim tự tháp ở Ai Cập.",
+    "image": "/images/vocabulary/countries/egypt.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇪🇬"
+    }
+  },
+  {
+    "id": "country-021",
+    "english": "Country",
+    "vietnamese": "Đất nước, quốc gia",
+    "phonetic": "/ˈkʌntri/",
+    "example": "Which country are you from?",
+    "exampleTranslation": "Bạn đến từ đất nước nào?",
+    "image": "/images/vocabulary/countries/country.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🌏"
+    }
+  },
+  {
+    "id": "flag-022",
+    "english": "Flag",
+    "vietnamese": "Lá cờ",
+    "phonetic": "/flæɡ/",
+    "example": "The flag of Vietnam is red with a yellow star.",
+    "exampleTranslation": "Lá cờ Việt Nam màu đỏ có ngôi sao vàng.",
+    "image": "/images/vocabulary/countries/flag.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🚩"
+    }
+  },
+  {
+    "id": "world-023",
+    "english": "World",
+    "vietnamese": "Thế giới",
+    "phonetic": "/wɝːld/",
+    "example": "I want to travel around the world.",
+    "exampleTranslation": "Tôi muốn đi du lịch vòng quanh thế giới.",
+    "image": "/images/vocabulary/countries/world.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🌎"
+    }
+  },
+  {
+    "id": "indonesia-024",
+    "english": "Indonesia",
+    "vietnamese": "In-đô-nê-xi-a",
+    "phonetic": "/ˌɪndəˈniːʒə/",
+    "example": "Indonesia has many islands.",
+    "exampleTranslation": "In-đô-nê-xi-a có rất nhiều hòn đảo.",
+    "image": "/images/vocabulary/countries/indonesia.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇮🇩"
+    }
+  },
+  {
+    "id": "malaysia-025",
+    "english": "Malaysia",
+    "vietnamese": "Ma-lai-xi-a",
+    "phonetic": "/məˈleɪʒə/",
+    "example": "My friend lives in Malaysia.",
+    "exampleTranslation": "Bạn tôi sống ở Ma-lai-xi-a.",
+    "image": "/images/vocabulary/countries/malaysia.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇲🇾"
+    }
+  },
+  {
+    "id": "the-philippines-026",
+    "english": "The Philippines",
+    "vietnamese": "Phi-líp-pin",
+    "phonetic": "/ðə ˈfɪlɪpiːnz/",
+    "example": "The Philippines has beautiful beaches.",
+    "exampleTranslation": "Phi-líp-pin có những bãi biển đẹp.",
+    "image": "/images/vocabulary/countries/the-philippines.svg",
+    "category": "countries",
+    "art": {
+      "type": "emoji",
+      "value": "🇵🇭"
+    }
+  }
+]

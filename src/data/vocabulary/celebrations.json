@@ -1,0 +1,366 @@
+[
+  {
+    "id": "birthday-001",
+    "english": "Birthday",
+    "vietnamese": "Sinh nhật",
+    "phonetic": "/ˈbɝːθdeɪ/",
+    "example": "Happy birthday to you!",
+    "exampleTranslation": "Chúc mừng sinh nhật bạn!",
+    "image": "/images/vocabulary/celebrations/birthday.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎂"
+    }
+  },
+  {
+    "id": "party-002",
+    "english": "Party",
+    "vietnamese": "Bữa tiệc",
+    "phonetic": "/ˈpɑːrti/",
+    "example": "Come to my birthday party!",
+    "exampleTranslation": "Hãy đến dự tiệc sinh nhật của tôi nhé!",
+    "image": "/images/vocabulary/celebrations/party.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🥳"
+    }
+  },
+  {
+    "id": "gift-003",
+    "english": "Gift",
+    "vietnamese": "Món quà",
+    "phonetic": "/ɡɪft/",
+    "example": "Thank you for the gift.",
+    "exampleTranslation": "Cảm ơn bạn vì món quà.",
+    "image": "/images/vocabulary/celebrations/gift.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎁"
+    }
+  },
+  {
+    "id": "card-004",
+    "english": "Card",
+    "vietnamese": "Tấm thiệp",
+    "phonetic": "/kɑːrd/",
+    "example": "I make a card for my teacher.",
+    "exampleTranslation": "Tôi làm một tấm thiệp tặng cô giáo.",
+    "image": "/images/vocabulary/celebrations/card.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "💌"
+    }
+  },
+  {
+    "id": "christmas-005",
+    "english": "Christmas",
+    "vietnamese": "Lễ Giáng sinh",
+    "phonetic": "/ˈkrɪsməs/",
+    "example": "Merry Christmas!",
+    "exampleTranslation": "Chúc mừng Giáng sinh!",
+    "image": "/images/vocabulary/celebrations/christmas.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎄"
+    }
+  },
+  {
+    "id": "santa-claus-006",
+    "english": "Santa Claus",
+    "vietnamese": "Ông già Noel",
+    "phonetic": "/ˈsæntə klɔːz/",
+    "example": "Santa Claus brings presents.",
+    "exampleTranslation": "Ông già Noel mang quà đến.",
+    "image": "/images/vocabulary/celebrations/santa-claus.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎅"
+    }
+  },
+  {
+    "id": "tet-007",
+    "english": "Tet",
+    "vietnamese": "Tết Nguyên đán",
+    "phonetic": "/tet/",
+    "example": "We visit our relatives at Tet.",
+    "exampleTranslation": "Chúng tôi đi thăm họ hàng vào dịp Tết.",
+    "image": "/images/vocabulary/celebrations/tet.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🏮🌸"
+    }
+  },
+  {
+    "id": "lucky-money-008",
+    "english": "Lucky money",
+    "vietnamese": "Tiền lì xì",
+    "phonetic": "/ˈlʌki ˌmʌni/",
+    "example": "I get lucky money at Tet.",
+    "exampleTranslation": "Tôi được nhận tiền lì xì vào dịp Tết.",
+    "image": "/images/vocabulary/celebrations/lucky-money.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🧧"
+    }
+  },
+  {
+    "id": "lantern-009",
+    "english": "Lantern",
+    "vietnamese": "Đèn lồng",
+    "phonetic": "/ˈlæntɚn/",
+    "example": "My lantern is shaped like a star.",
+    "exampleTranslation": "Chiếc đèn lồng của tôi có hình ngôi sao.",
+    "image": "/images/vocabulary/celebrations/lantern.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🏮"
+    }
+  },
+  {
+    "id": "mid-autumn-festival-010",
+    "english": "Mid-Autumn Festival",
+    "vietnamese": "Tết Trung thu",
+    "phonetic": "/ˌmɪd ˈɔːtəm ˌfestɪvl/",
+    "example": "Children love the Mid-Autumn Festival.",
+    "exampleTranslation": "Trẻ em rất thích Tết Trung thu.",
+    "image": "/images/vocabulary/celebrations/mid-autumn-festival.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🏮🌕"
+    }
+  },
+  {
+    "id": "mooncake-011",
+    "english": "Mooncake",
+    "vietnamese": "Bánh trung thu",
+    "phonetic": "/ˈmuːnkeɪk/",
+    "example": "We eat mooncakes under the full moon.",
+    "exampleTranslation": "Chúng tôi ăn bánh trung thu dưới trăng rằm.",
+    "image": "/images/vocabulary/celebrations/mooncake.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🥮"
+    }
+  },
+  {
+    "id": "fireworks-012",
+    "english": "Fireworks",
+    "vietnamese": "Pháo hoa",
+    "phonetic": "/ˈfaɪɚwɝːks/",
+    "example": "We watch fireworks at New Year.",
+    "exampleTranslation": "Chúng tôi xem pháo hoa vào dịp năm mới.",
+    "image": "/images/vocabulary/celebrations/fireworks.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎆"
+    }
+  },
+  {
+    "id": "halloween-013",
+    "english": "Halloween",
+    "vietnamese": "Lễ hội Halloween",
+    "phonetic": "/ˌhæloʊˈiːn/",
+    "example": "Kids wear costumes at Halloween.",
+    "exampleTranslation": "Trẻ em mặc trang phục hóa trang vào dịp Halloween.",
+    "image": "/images/vocabulary/celebrations/halloween.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎃👻"
+    }
+  },
+  {
+    "id": "wedding-014",
+    "english": "Wedding",
+    "vietnamese": "Đám cưới",
+    "phonetic": "/ˈwedɪŋ/",
+    "example": "My aunt's wedding is on Sunday.",
+    "exampleTranslation": "Đám cưới của cô tôi vào Chủ nhật.",
+    "image": "/images/vocabulary/celebrations/wedding.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "💒"
+    }
+  },
+  {
+    "id": "holiday-015",
+    "english": "Holiday",
+    "vietnamese": "Kỳ nghỉ",
+    "phonetic": "/ˈhɑːlədeɪ/",
+    "example": "We go on holiday in summer.",
+    "exampleTranslation": "Chúng tôi đi nghỉ vào mùa hè.",
+    "image": "/images/vocabulary/celebrations/holiday.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🧳🌴"
+    }
+  },
+  {
+    "id": "festival-016",
+    "english": "Festival",
+    "vietnamese": "Lễ hội",
+    "phonetic": "/ˈfestɪvl/",
+    "example": "There is a music festival in the park.",
+    "exampleTranslation": "Có một lễ hội âm nhạc trong công viên.",
+    "image": "/images/vocabulary/celebrations/festival.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎏"
+    }
+  },
+  {
+    "id": "lion-dance-017",
+    "english": "Lion dance",
+    "vietnamese": "Múa lân",
+    "phonetic": "/ˈlaɪən dæns/",
+    "example": "We watch the lion dance at Mid-Autumn.",
+    "exampleTranslation": "Chúng tôi xem múa lân vào dịp Trung thu.",
+    "image": "/images/vocabulary/celebrations/lion-dance.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🦁🥁"
+    }
+  },
+  {
+    "id": "celebrate-018",
+    "english": "Celebrate",
+    "vietnamese": "Ăn mừng, tổ chức",
+    "phonetic": "/ˈseləbreɪt/",
+    "example": "Let's celebrate!",
+    "exampleTranslation": "Cùng ăn mừng nào!",
+    "image": "/images/vocabulary/celebrations/celebrate.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎉"
+    }
+  },
+  {
+    "id": "invite-019",
+    "english": "Invite",
+    "vietnamese": "Mời",
+    "phonetic": "/ɪnˈvaɪt/",
+    "example": "I invite my friends to my party.",
+    "exampleTranslation": "Tôi mời các bạn đến dự tiệc.",
+    "image": "/images/vocabulary/celebrations/invite.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "✉️"
+    }
+  },
+  {
+    "id": "wish-020",
+    "english": "Wish",
+    "vietnamese": "Điều ước, lời chúc",
+    "phonetic": "/wɪʃ/",
+    "example": "Make a wish!",
+    "exampleTranslation": "Hãy ước một điều đi!",
+    "image": "/images/vocabulary/celebrations/wish.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🌠"
+    }
+  },
+  {
+    "id": "peach-blossom-021",
+    "english": "Peach blossom",
+    "vietnamese": "Hoa đào",
+    "phonetic": "/ˈpiːtʃ ˌblɑːsəm/",
+    "example": "Peach blossoms are pink at Tet.",
+    "exampleTranslation": "Hoa đào nở hồng vào dịp Tết.",
+    "image": "/images/vocabulary/celebrations/peach-blossom.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🌸"
+    }
+  },
+  {
+    "id": "congratulations-022",
+    "english": "Congratulations",
+    "vietnamese": "Chúc mừng",
+    "phonetic": "/kənˌɡrætʃəˈleɪʃnz/",
+    "example": "Congratulations on your prize!",
+    "exampleTranslation": "Chúc mừng bạn đã đạt giải!",
+    "image": "/images/vocabulary/celebrations/congratulations.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎊"
+    }
+  },
+  {
+    "id": "costume-023",
+    "english": "Costume",
+    "vietnamese": "Trang phục hóa trang",
+    "phonetic": "/ˈkɑːstuːm/",
+    "example": "I wear a superhero costume.",
+    "exampleTranslation": "Tôi mặc trang phục siêu anh hùng.",
+    "image": "/images/vocabulary/celebrations/costume.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🦸‍♀️"
+    }
+  },
+  {
+    "id": "new-year-024",
+    "english": "New Year",
+    "vietnamese": "Năm mới",
+    "phonetic": "/ˌnuː ˈjɪr/",
+    "example": "Happy New Year, everyone!",
+    "exampleTranslation": "Chúc mừng năm mới mọi người!",
+    "image": "/images/vocabulary/celebrations/new-year.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🎇"
+    }
+  },
+  {
+    "id": "childrens-day-025",
+    "english": "Children's Day",
+    "vietnamese": "Ngày Quốc tế Thiếu nhi",
+    "phonetic": "/ˈtʃɪldrənz deɪ/",
+    "example": "Children's Day is on June first.",
+    "exampleTranslation": "Ngày Quốc tế Thiếu nhi là ngày một tháng Sáu.",
+    "image": "/images/vocabulary/celebrations/childrens-day.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "🧒🎈"
+    }
+  },
+  {
+    "id": "teachers-day-026",
+    "english": "Teachers' Day",
+    "vietnamese": "Ngày Nhà giáo",
+    "phonetic": "/ˈtiːtʃɚz deɪ/",
+    "example": "We give flowers to our teachers on Teachers' Day.",
+    "exampleTranslation": "Chúng tôi tặng hoa cho thầy cô vào Ngày Nhà giáo.",
+    "image": "/images/vocabulary/celebrations/teachers-day.svg",
+    "category": "celebrations",
+    "art": {
+      "type": "emoji",
+      "value": "👩‍🏫💐"
+    }
+  }
+]

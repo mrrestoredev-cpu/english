@@ -23,6 +23,10 @@ pnpm-debug.log*
 !.vscode/extensions.json
 .idea/
 
+# AI model files / caches (never commit: 88 MB+)
+*.onnx
+.cache/
+
 # TTS voice samples (local listening only)
 tools/tts/samples/
 

@@ -1,0 +1,464 @@
+[
+  {
+    "id": "park-001",
+    "english": "Park",
+    "vietnamese": "Công viên",
+    "phonetic": "/pɑːrk/",
+    "example": "We play in the park.",
+    "exampleTranslation": "Chúng tôi chơi ở công viên.",
+    "image": "/images/vocabulary/places/park.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "⛲"
+    }
+  },
+  {
+    "id": "zoo-002",
+    "english": "Zoo",
+    "vietnamese": "Sở thú",
+    "phonetic": "/zuː/",
+    "example": "We see lions at the zoo.",
+    "exampleTranslation": "Chúng tôi thấy sư tử ở sở thú.",
+    "image": "/images/vocabulary/places/zoo.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🐘🦒"
+    }
+  },
+  {
+    "id": "hospital-003",
+    "english": "Hospital",
+    "vietnamese": "Bệnh viện",
+    "phonetic": "/ˈhɑːspɪtl/",
+    "example": "The doctor works at the hospital.",
+    "exampleTranslation": "Bác sĩ làm việc ở bệnh viện.",
+    "image": "/images/vocabulary/places/hospital.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏥"
+    }
+  },
+  {
+    "id": "supermarket-004",
+    "english": "Supermarket",
+    "vietnamese": "Siêu thị",
+    "phonetic": "/ˈsuːpɚmɑːrkɪt/",
+    "example": "We buy food at the supermarket.",
+    "exampleTranslation": "Chúng tôi mua đồ ăn ở siêu thị.",
+    "image": "/images/vocabulary/places/supermarket.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🛒"
+    }
+  },
+  {
+    "id": "shop-005",
+    "english": "Shop",
+    "vietnamese": "Cửa hàng",
+    "phonetic": "/ʃɑːp/",
+    "example": "The shop opens at eight.",
+    "exampleTranslation": "Cửa hàng mở cửa lúc tám giờ.",
+    "image": "/images/vocabulary/places/shop.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏪"
+    }
+  },
+  {
+    "id": "bank-006",
+    "english": "Bank",
+    "vietnamese": "Ngân hàng",
+    "phonetic": "/bæŋk/",
+    "example": "Dad goes to the bank.",
+    "exampleTranslation": "Bố đi đến ngân hàng.",
+    "image": "/images/vocabulary/places/bank.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏦"
+    }
+  },
+  {
+    "id": "post-office-007",
+    "english": "Post office",
+    "vietnamese": "Bưu điện",
+    "phonetic": "/ˈpoʊst ˌɔːfɪs/",
+    "example": "I send a letter at the post office.",
+    "exampleTranslation": "Tôi gửi thư ở bưu điện.",
+    "image": "/images/vocabulary/places/post-office.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏤"
+    }
+  },
+  {
+    "id": "hotel-008",
+    "english": "Hotel",
+    "vietnamese": "Khách sạn",
+    "phonetic": "/hoʊˈtel/",
+    "example": "We stay at a hotel by the sea.",
+    "exampleTranslation": "Chúng tôi ở một khách sạn gần biển.",
+    "image": "/images/vocabulary/places/hotel.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏨"
+    }
+  },
+  {
+    "id": "library-009",
+    "english": "Library",
+    "vietnamese": "Thư viện",
+    "phonetic": "/ˈlaɪbreri/",
+    "example": "I borrow books from the library.",
+    "exampleTranslation": "Tôi mượn sách ở thư viện.",
+    "image": "/images/vocabulary/places/library.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "📖🏢"
+    }
+  },
+  {
+    "id": "museum-010",
+    "english": "Museum",
+    "vietnamese": "Bảo tàng",
+    "phonetic": "/mjuˈziːəm/",
+    "example": "We visit the museum on Saturday.",
+    "exampleTranslation": "Chúng tôi đi thăm bảo tàng vào thứ Bảy.",
+    "image": "/images/vocabulary/places/museum.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🖼️🏛️"
+    }
+  },
+  {
+    "id": "movie-theater-011",
+    "english": "Movie theater",
+    "vietnamese": "Rạp chiếu phim",
+    "phonetic": "/ˈmuːvi ˌθiːətɚ/",
+    "example": "We watch a film at the movie theater.",
+    "exampleTranslation": "Chúng tôi xem phim ở rạp chiếu phim.",
+    "image": "/images/vocabulary/places/movie-theater.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🎬"
+    }
+  },
+  {
+    "id": "restaurant-012",
+    "english": "Restaurant",
+    "vietnamese": "Nhà hàng",
+    "phonetic": "/ˈrestərɑːnt/",
+    "example": "We have dinner at a restaurant.",
+    "exampleTranslation": "Chúng tôi ăn tối ở nhà hàng.",
+    "image": "/images/vocabulary/places/restaurant.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🍴"
+    }
+  },
+  {
+    "id": "cafe-013",
+    "english": "Cafe",
+    "vietnamese": "Quán cà phê",
+    "phonetic": "/kæˈfeɪ/",
+    "example": "Mom meets her friend at a cafe.",
+    "exampleTranslation": "Mẹ gặp bạn ở quán cà phê.",
+    "image": "/images/vocabulary/places/cafe.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "☕🪑"
+    }
+  },
+  {
+    "id": "market-014",
+    "english": "Market",
+    "vietnamese": "Chợ",
+    "phonetic": "/ˈmɑːrkɪt/",
+    "example": "Grandma buys vegetables at the market.",
+    "exampleTranslation": "Bà mua rau ở chợ.",
+    "image": "/images/vocabulary/places/market.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🥬🧺"
+    }
+  },
+  {
+    "id": "swimming-pool-015",
+    "english": "Swimming pool",
+    "vietnamese": "Bể bơi",
+    "phonetic": "/ˈswɪmɪŋ puːl/",
+    "example": "The swimming pool is blue.",
+    "exampleTranslation": "Bể bơi có màu xanh.",
+    "image": "/images/vocabulary/places/swimming-pool.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🩱💦"
+    }
+  },
+  {
+    "id": "playground-016",
+    "english": "Playground",
+    "vietnamese": "Sân chơi",
+    "phonetic": "/ˈpleɪɡraʊnd/",
+    "example": "Children play on the playground.",
+    "exampleTranslation": "Trẻ em chơi ở sân chơi.",
+    "image": "/images/vocabulary/places/playground.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🛝"
+    }
+  },
+  {
+    "id": "stadium-017",
+    "english": "Stadium",
+    "vietnamese": "Sân vận động",
+    "phonetic": "/ˈsteɪdiəm/",
+    "example": "We watch football at the stadium.",
+    "exampleTranslation": "Chúng tôi xem bóng đá ở sân vận động.",
+    "image": "/images/vocabulary/places/stadium.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏟️"
+    }
+  },
+  {
+    "id": "church-018",
+    "english": "Church",
+    "vietnamese": "Nhà thờ",
+    "phonetic": "/tʃɝːtʃ/",
+    "example": "The church is very old.",
+    "exampleTranslation": "Nhà thờ rất cổ.",
+    "image": "/images/vocabulary/places/church.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "⛪"
+    }
+  },
+  {
+    "id": "temple-019",
+    "english": "Temple",
+    "vietnamese": "Ngôi đền, ngôi chùa",
+    "phonetic": "/ˈtempl/",
+    "example": "We visit the temple at Tet.",
+    "exampleTranslation": "Chúng tôi đi chùa vào dịp Tết.",
+    "image": "/images/vocabulary/places/temple.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🛕"
+    }
+  },
+  {
+    "id": "city-020",
+    "english": "City",
+    "vietnamese": "Thành phố",
+    "phonetic": "/ˈsɪti/",
+    "example": "Ho Chi Minh City is very big.",
+    "exampleTranslation": "Thành phố Hồ Chí Minh rất lớn.",
+    "image": "/images/vocabulary/places/city.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏙️"
+    }
+  },
+  {
+    "id": "village-021",
+    "english": "Village",
+    "vietnamese": "Ngôi làng",
+    "phonetic": "/ˈvɪlɪdʒ/",
+    "example": "My grandparents live in a village.",
+    "exampleTranslation": "Ông bà tôi sống ở một ngôi làng.",
+    "image": "/images/vocabulary/places/village.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏘️"
+    }
+  },
+  {
+    "id": "countryside-022",
+    "english": "Countryside",
+    "vietnamese": "Nông thôn",
+    "phonetic": "/ˈkʌntrisaɪd/",
+    "example": "The air is fresh in the countryside.",
+    "exampleTranslation": "Không khí ở nông thôn rất trong lành.",
+    "image": "/images/vocabulary/places/countryside.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🌾🏡"
+    }
+  },
+  {
+    "id": "castle-023",
+    "english": "Castle",
+    "vietnamese": "Lâu đài",
+    "phonetic": "/ˈkæsl/",
+    "example": "The princess lives in a castle.",
+    "exampleTranslation": "Công chúa sống trong lâu đài.",
+    "image": "/images/vocabulary/places/castle.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏰"
+    }
+  },
+  {
+    "id": "tower-024",
+    "english": "Tower",
+    "vietnamese": "Tòa tháp",
+    "phonetic": "/ˈtaʊɚ/",
+    "example": "The tower is very tall.",
+    "exampleTranslation": "Tòa tháp rất cao.",
+    "image": "/images/vocabulary/places/tower.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🗼"
+    }
+  },
+  {
+    "id": "factory-025",
+    "english": "Factory",
+    "vietnamese": "Nhà máy",
+    "phonetic": "/ˈfæktri/",
+    "example": "They make cars in the factory.",
+    "exampleTranslation": "Họ sản xuất ô tô trong nhà máy.",
+    "image": "/images/vocabulary/places/factory.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏭"
+    }
+  },
+  {
+    "id": "bakery-026",
+    "english": "Bakery",
+    "vietnamese": "Tiệm bánh",
+    "phonetic": "/ˈbeɪkəri/",
+    "example": "The bakery smells good.",
+    "exampleTranslation": "Tiệm bánh có mùi thơm.",
+    "image": "/images/vocabulary/places/bakery.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🍞🏪"
+    }
+  },
+  {
+    "id": "bookshop-027",
+    "english": "Bookshop",
+    "vietnamese": "Hiệu sách",
+    "phonetic": "/ˈbʊkʃɑːp/",
+    "example": "I buy a comic at the bookshop.",
+    "exampleTranslation": "Tôi mua một cuốn truyện tranh ở hiệu sách.",
+    "image": "/images/vocabulary/places/bookshop.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "📚🏪"
+    }
+  },
+  {
+    "id": "pharmacy-028",
+    "english": "Pharmacy",
+    "vietnamese": "Hiệu thuốc",
+    "phonetic": "/ˈfɑːrməsi/",
+    "example": "Mom buys medicine at the pharmacy.",
+    "exampleTranslation": "Mẹ mua thuốc ở hiệu thuốc.",
+    "image": "/images/vocabulary/places/pharmacy.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "💊🏪"
+    }
+  },
+  {
+    "id": "campsite-029",
+    "english": "Campsite",
+    "vietnamese": "Khu cắm trại",
+    "phonetic": "/ˈkæmpsaɪt/",
+    "example": "We sleep in a tent at the campsite.",
+    "exampleTranslation": "Chúng tôi ngủ trong lều ở khu cắm trại.",
+    "image": "/images/vocabulary/places/campsite.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "⛺"
+    }
+  },
+  {
+    "id": "theme-park-030",
+    "english": "Theme park",
+    "vietnamese": "Công viên giải trí",
+    "phonetic": "/ˈθiːm pɑːrk/",
+    "example": "The theme park has a big roller coaster.",
+    "exampleTranslation": "Công viên giải trí có một tàu lượn siêu tốc lớn.",
+    "image": "/images/vocabulary/places/theme-park.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🎢"
+    }
+  },
+  {
+    "id": "circus-031",
+    "english": "Circus",
+    "vietnamese": "Rạp xiếc",
+    "phonetic": "/ˈsɝːkəs/",
+    "example": "We see clowns at the circus.",
+    "exampleTranslation": "Chúng tôi xem chú hề ở rạp xiếc.",
+    "image": "/images/vocabulary/places/circus.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🎪"
+    }
+  },
+  {
+    "id": "mall-032",
+    "english": "Mall",
+    "vietnamese": "Trung tâm thương mại",
+    "phonetic": "/mɔːl/",
+    "example": "The mall has many shops.",
+    "exampleTranslation": "Trung tâm thương mại có nhiều cửa hàng.",
+    "image": "/images/vocabulary/places/mall.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "🏬"
+    }
+  },
+  {
+    "id": "place-033",
+    "english": "Place",
+    "vietnamese": "Địa điểm",
+    "phonetic": "/pleɪs/",
+    "example": "This is my favorite place.",
+    "exampleTranslation": "Đây là địa điểm tôi thích nhất.",
+    "image": "/images/vocabulary/places/place.svg",
+    "category": "places",
+    "art": {
+      "type": "emoji",
+      "value": "📍"
+    }
+  }
+]

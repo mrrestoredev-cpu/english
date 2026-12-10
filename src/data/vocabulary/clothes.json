@@ -1,0 +1,380 @@
+[
+  {
+    "id": "shirt-001",
+    "english": "Shirt",
+    "vietnamese": "Áo sơ mi",
+    "phonetic": "/ʃɝːt/",
+    "example": "Dad wears a white shirt.",
+    "exampleTranslation": "Bố mặc một chiếc áo sơ mi trắng.",
+    "image": "/images/vocabulary/clothes/shirt.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👔"
+    }
+  },
+  {
+    "id": "t-shirt-002",
+    "english": "T-shirt",
+    "vietnamese": "Áo phông",
+    "phonetic": "/ˈtiː ʃɝːt/",
+    "example": "My T-shirt is blue.",
+    "exampleTranslation": "Áo phông của tôi màu xanh dương.",
+    "image": "/images/vocabulary/clothes/t-shirt.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👕"
+    }
+  },
+  {
+    "id": "dress-003",
+    "english": "Dress",
+    "vietnamese": "Váy liền",
+    "phonetic": "/dres/",
+    "example": "She has a pretty dress.",
+    "exampleTranslation": "Cô ấy có một chiếc váy đẹp.",
+    "image": "/images/vocabulary/clothes/dress.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👗"
+    }
+  },
+  {
+    "id": "jeans-004",
+    "english": "Jeans",
+    "vietnamese": "Quần bò",
+    "phonetic": "/dʒiːnz/",
+    "example": "I wear jeans on the weekend.",
+    "exampleTranslation": "Tôi mặc quần bò vào cuối tuần.",
+    "image": "/images/vocabulary/clothes/jeans.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👖"
+    }
+  },
+  {
+    "id": "shorts-005",
+    "english": "Shorts",
+    "vietnamese": "Quần soóc",
+    "phonetic": "/ʃɔːrts/",
+    "example": "I wear shorts in summer.",
+    "exampleTranslation": "Tôi mặc quần soóc vào mùa hè.",
+    "image": "/images/vocabulary/clothes/shorts.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🩳"
+    }
+  },
+  {
+    "id": "coat-006",
+    "english": "Coat",
+    "vietnamese": "Áo khoác",
+    "phonetic": "/koʊt/",
+    "example": "Put on your coat. It is cold.",
+    "exampleTranslation": "Mặc áo khoác vào. Trời lạnh đấy.",
+    "image": "/images/vocabulary/clothes/coat.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🧥"
+    }
+  },
+  {
+    "id": "scarf-007",
+    "english": "Scarf",
+    "vietnamese": "Khăn quàng cổ",
+    "phonetic": "/skɑːrf/",
+    "example": "My scarf keeps me warm.",
+    "exampleTranslation": "Khăn quàng cổ giữ ấm cho tôi.",
+    "image": "/images/vocabulary/clothes/scarf.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🧣"
+    }
+  },
+  {
+    "id": "gloves-008",
+    "english": "Gloves",
+    "vietnamese": "Găng tay",
+    "phonetic": "/ɡlʌvz/",
+    "example": "I wear gloves in winter.",
+    "exampleTranslation": "Tôi đeo găng tay vào mùa đông.",
+    "image": "/images/vocabulary/clothes/gloves.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🧤"
+    }
+  },
+  {
+    "id": "socks-009",
+    "english": "Socks",
+    "vietnamese": "Tất, vớ",
+    "phonetic": "/sɑːks/",
+    "example": "My socks are red.",
+    "exampleTranslation": "Đôi tất của tôi màu đỏ.",
+    "image": "/images/vocabulary/clothes/socks.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🧦"
+    }
+  },
+  {
+    "id": "shoes-010",
+    "english": "Shoes",
+    "vietnamese": "Đôi giày",
+    "phonetic": "/ʃuːz/",
+    "example": "These shoes are new.",
+    "exampleTranslation": "Đôi giày này còn mới.",
+    "image": "/images/vocabulary/clothes/shoes.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👟"
+    }
+  },
+  {
+    "id": "boots-011",
+    "english": "Boots",
+    "vietnamese": "Đôi ủng, bốt",
+    "phonetic": "/buːts/",
+    "example": "I wear boots in the rain.",
+    "exampleTranslation": "Tôi đi ủng khi trời mưa.",
+    "image": "/images/vocabulary/clothes/boots.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👢"
+    }
+  },
+  {
+    "id": "sandals-012",
+    "english": "Sandals",
+    "vietnamese": "Dép xăng-đan",
+    "phonetic": "/ˈsændlz/",
+    "example": "I wear sandals at the beach.",
+    "exampleTranslation": "Tôi đi dép xăng-đan ở bãi biển.",
+    "image": "/images/vocabulary/clothes/sandals.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👡"
+    }
+  },
+  {
+    "id": "hat-013",
+    "english": "Hat",
+    "vietnamese": "Cái mũ",
+    "phonetic": "/hæt/",
+    "example": "She wears a big hat.",
+    "exampleTranslation": "Cô ấy đội một cái mũ to.",
+    "image": "/images/vocabulary/clothes/hat.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👒"
+    }
+  },
+  {
+    "id": "cap-014",
+    "english": "Cap",
+    "vietnamese": "Mũ lưỡi trai",
+    "phonetic": "/kæp/",
+    "example": "His cap is red.",
+    "exampleTranslation": "Mũ lưỡi trai của cậu ấy màu đỏ.",
+    "image": "/images/vocabulary/clothes/cap.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🧢"
+    }
+  },
+  {
+    "id": "helmet-015",
+    "english": "Helmet",
+    "vietnamese": "Mũ bảo hiểm",
+    "phonetic": "/ˈhelmɪt/",
+    "example": "Wear a helmet on a motorbike.",
+    "exampleTranslation": "Hãy đội mũ bảo hiểm khi đi xe máy.",
+    "image": "/images/vocabulary/clothes/helmet.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "⛑️"
+    }
+  },
+  {
+    "id": "glasses-016",
+    "english": "Glasses",
+    "vietnamese": "Kính mắt",
+    "phonetic": "/ˈɡlæsɪz/",
+    "example": "Grandpa wears glasses.",
+    "exampleTranslation": "Ông đeo kính.",
+    "image": "/images/vocabulary/clothes/glasses.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👓"
+    }
+  },
+  {
+    "id": "sunglasses-017",
+    "english": "Sunglasses",
+    "vietnamese": "Kính râm",
+    "phonetic": "/ˈsʌnɡlæsɪz/",
+    "example": "I wear sunglasses in the sun.",
+    "exampleTranslation": "Tôi đeo kính râm khi trời nắng.",
+    "image": "/images/vocabulary/clothes/sunglasses.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🕶️"
+    }
+  },
+  {
+    "id": "handbag-018",
+    "english": "Handbag",
+    "vietnamese": "Túi xách",
+    "phonetic": "/ˈhændbæɡ/",
+    "example": "Mom has a black handbag.",
+    "exampleTranslation": "Mẹ có một chiếc túi xách màu đen.",
+    "image": "/images/vocabulary/clothes/handbag.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👜"
+    }
+  },
+  {
+    "id": "purse-019",
+    "english": "Purse",
+    "vietnamese": "Ví tiền",
+    "phonetic": "/pɝːs/",
+    "example": "My money is in my purse.",
+    "exampleTranslation": "Tiền của tôi ở trong ví.",
+    "image": "/images/vocabulary/clothes/purse.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👛"
+    }
+  },
+  {
+    "id": "ring-020",
+    "english": "Ring",
+    "vietnamese": "Chiếc nhẫn",
+    "phonetic": "/rɪŋ/",
+    "example": "She has a gold ring.",
+    "exampleTranslation": "Cô ấy có một chiếc nhẫn vàng.",
+    "image": "/images/vocabulary/clothes/ring.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "💍"
+    }
+  },
+  {
+    "id": "crown-021",
+    "english": "Crown",
+    "vietnamese": "Vương miện",
+    "phonetic": "/kraʊn/",
+    "example": "The king has a crown.",
+    "exampleTranslation": "Nhà vua đội vương miện.",
+    "image": "/images/vocabulary/clothes/crown.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👑"
+    }
+  },
+  {
+    "id": "swimsuit-022",
+    "english": "Swimsuit",
+    "vietnamese": "Đồ bơi",
+    "phonetic": "/ˈswɪmsuːt/",
+    "example": "I wear a swimsuit at the pool.",
+    "exampleTranslation": "Tôi mặc đồ bơi ở bể bơi.",
+    "image": "/images/vocabulary/clothes/swimsuit.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🩱"
+    }
+  },
+  {
+    "id": "watch-023",
+    "english": "Watch",
+    "vietnamese": "Đồng hồ đeo tay",
+    "phonetic": "/wɑːtʃ/",
+    "example": "My watch is on my wrist.",
+    "exampleTranslation": "Đồng hồ ở trên cổ tay tôi.",
+    "image": "/images/vocabulary/clothes/watch.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "⌚"
+    }
+  },
+  {
+    "id": "lipstick-024",
+    "english": "Lipstick",
+    "vietnamese": "Son môi",
+    "phonetic": "/ˈlɪpstɪk/",
+    "example": "Mom wears red lipstick.",
+    "exampleTranslation": "Mẹ tô son môi màu đỏ.",
+    "image": "/images/vocabulary/clothes/lipstick.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "💄"
+    }
+  },
+  {
+    "id": "high-heels-025",
+    "english": "High heels",
+    "vietnamese": "Giày cao gót",
+    "phonetic": "/ˌhaɪ ˈhiːlz/",
+    "example": "My aunt wears high heels.",
+    "exampleTranslation": "Cô tôi đi giày cao gót.",
+    "image": "/images/vocabulary/clothes/high-heels.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👠"
+    }
+  },
+  {
+    "id": "ballet-shoes-026",
+    "english": "Ballet shoes",
+    "vietnamese": "Giày múa ba lê",
+    "phonetic": "/bæˈleɪ ʃuːz/",
+    "example": "My sister has pink ballet shoes.",
+    "exampleTranslation": "Chị tôi có đôi giày múa ba lê màu hồng.",
+    "image": "/images/vocabulary/clothes/ballet-shoes.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "🩰"
+    }
+  },
+  {
+    "id": "clothes-027",
+    "english": "Clothes",
+    "vietnamese": "Quần áo",
+    "phonetic": "/kloʊðz/",
+    "example": "Put your clothes in the basket.",
+    "exampleTranslation": "Hãy bỏ quần áo vào giỏ.",
+    "image": "/images/vocabulary/clothes/clothes.svg",
+    "category": "clothes",
+    "art": {
+      "type": "emoji",
+      "value": "👕👖"
+    }
+  }
+]

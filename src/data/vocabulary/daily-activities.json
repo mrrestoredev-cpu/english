@@ -166,5 +166,313 @@
       "type": "emoji",
       "value": "🎨"
     }
+  },
+  {
+    "id": "wash-face-013",
+    "english": "Wash face",
+    "vietnamese": "Rửa mặt",
+    "phonetic": "/wɑːʃ feɪs/",
+    "example": "I wash my face in the morning.",
+    "exampleTranslation": "Tôi rửa mặt vào buổi sáng.",
+    "image": "/images/vocabulary/daily-activities/wash-face.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🧼💦"
+    }
+  },
+  {
+    "id": "take-a-shower-014",
+    "english": "Take a shower",
+    "vietnamese": "Tắm vòi sen",
+    "phonetic": "/teɪk ə ˈʃaʊɚ/",
+    "example": "I take a shower every evening.",
+    "exampleTranslation": "Tôi tắm vòi sen mỗi tối.",
+    "image": "/images/vocabulary/daily-activities/take-a-shower.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🚿"
+    }
+  },
+  {
+    "id": "take-a-bath-015",
+    "english": "Take a bath",
+    "vietnamese": "Tắm bồn",
+    "phonetic": "/teɪk ə bæθ/",
+    "example": "The baby takes a bath.",
+    "exampleTranslation": "Em bé tắm bồn.",
+    "image": "/images/vocabulary/daily-activities/take-a-bath.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🛁"
+    }
+  },
+  {
+    "id": "go-to-school-016",
+    "english": "Go to school",
+    "vietnamese": "Đi học",
+    "phonetic": "/ɡoʊ tə skuːl/",
+    "example": "I go to school by bike.",
+    "exampleTranslation": "Tôi đi học bằng xe đạp.",
+    "image": "/images/vocabulary/daily-activities/go-to-school.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🚸"
+    }
+  },
+  {
+    "id": "go-home-017",
+    "english": "Go home",
+    "vietnamese": "Về nhà",
+    "phonetic": "/ɡoʊ hoʊm/",
+    "example": "We go home at four o'clock.",
+    "exampleTranslation": "Chúng tôi về nhà lúc bốn giờ.",
+    "image": "/images/vocabulary/daily-activities/go-home.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🏃🏠"
+    }
+  },
+  {
+    "id": "do-homework-018",
+    "english": "Do homework",
+    "vietnamese": "Làm bài tập về nhà",
+    "phonetic": "/duː ˈhoʊmwɝːk/",
+    "example": "I do homework at my desk.",
+    "exampleTranslation": "Tôi làm bài tập ở bàn học.",
+    "image": "/images/vocabulary/daily-activities/do-homework.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "📒"
+    }
+  },
+  {
+    "id": "watch-tv-019",
+    "english": "Watch TV",
+    "vietnamese": "Xem tivi",
+    "phonetic": "/wɑːtʃ ˌtiːˈviː/",
+    "example": "We watch TV after dinner.",
+    "exampleTranslation": "Chúng tôi xem tivi sau bữa tối.",
+    "image": "/images/vocabulary/daily-activities/watch-tv.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "📺"
+    }
+  },
+  {
+    "id": "listen-to-music-020",
+    "english": "Listen to music",
+    "vietnamese": "Nghe nhạc",
+    "phonetic": "/ˈlɪsn tə ˈmjuːzɪk/",
+    "example": "I listen to music in my room.",
+    "exampleTranslation": "Tôi nghe nhạc trong phòng.",
+    "image": "/images/vocabulary/daily-activities/listen-to-music.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🎧"
+    }
+  },
+  {
+    "id": "play-games-021",
+    "english": "Play games",
+    "vietnamese": "Chơi trò chơi",
+    "phonetic": "/pleɪ ɡeɪmz/",
+    "example": "We play games with friends.",
+    "exampleTranslation": "Chúng tôi chơi trò chơi với bạn bè.",
+    "image": "/images/vocabulary/daily-activities/play-games.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🎮"
+    }
+  },
+  {
+    "id": "ride-a-bike-022",
+    "english": "Ride a bike",
+    "vietnamese": "Đạp xe",
+    "phonetic": "/raɪd ə baɪk/",
+    "example": "I ride a bike in the park.",
+    "exampleTranslation": "Tôi đạp xe trong công viên.",
+    "image": "/images/vocabulary/daily-activities/ride-a-bike.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🚴"
+    }
+  },
+  {
+    "id": "go-to-bed-023",
+    "english": "Go to bed",
+    "vietnamese": "Đi ngủ",
+    "phonetic": "/ɡoʊ tə bed/",
+    "example": "I go to bed at nine.",
+    "exampleTranslation": "Tôi đi ngủ lúc chín giờ.",
+    "image": "/images/vocabulary/daily-activities/go-to-bed.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🛌"
+    }
+  },
+  {
+    "id": "clean-the-room-024",
+    "english": "Clean the room",
+    "vietnamese": "Dọn phòng",
+    "phonetic": "/kliːn ðə ruːm/",
+    "example": "I clean my room on Saturday.",
+    "exampleTranslation": "Tôi dọn phòng vào thứ Bảy.",
+    "image": "/images/vocabulary/daily-activities/clean-the-room.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🧹✨"
+    }
+  },
+  {
+    "id": "wash-the-dishes-025",
+    "english": "Wash the dishes",
+    "vietnamese": "Rửa bát",
+    "phonetic": "/wɑːʃ ðə ˈdɪʃɪz/",
+    "example": "I help Mom wash the dishes.",
+    "exampleTranslation": "Tôi giúp mẹ rửa bát.",
+    "image": "/images/vocabulary/daily-activities/wash-the-dishes.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🧽"
+    }
+  },
+  {
+    "id": "walk-the-dog-026",
+    "english": "Walk the dog",
+    "vietnamese": "Dắt chó đi dạo",
+    "phonetic": "/wɔːk ðə dɔːɡ/",
+    "example": "Dad walks the dog every morning.",
+    "exampleTranslation": "Bố dắt chó đi dạo mỗi sáng.",
+    "image": "/images/vocabulary/daily-activities/walk-the-dog.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🦮"
+    }
+  },
+  {
+    "id": "water-the-plants-027",
+    "english": "Water the plants",
+    "vietnamese": "Tưới cây",
+    "phonetic": "/ˈwɔːtɚ ðə plænts/",
+    "example": "I water the plants in the garden.",
+    "exampleTranslation": "Tôi tưới cây trong vườn.",
+    "image": "/images/vocabulary/daily-activities/water-the-plants.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "💧🌱"
+    }
+  },
+  {
+    "id": "take-a-nap-028",
+    "english": "Take a nap",
+    "vietnamese": "Ngủ trưa",
+    "phonetic": "/teɪk ə næp/",
+    "example": "The baby takes a nap after lunch.",
+    "exampleTranslation": "Em bé ngủ trưa sau bữa ăn.",
+    "image": "/images/vocabulary/daily-activities/take-a-nap.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "💤"
+    }
+  },
+  {
+    "id": "go-shopping-029",
+    "english": "Go shopping",
+    "vietnamese": "Đi mua sắm",
+    "phonetic": "/ɡoʊ ˈʃɑːpɪŋ/",
+    "example": "We go shopping on Sunday.",
+    "exampleTranslation": "Chúng tôi đi mua sắm vào Chủ nhật.",
+    "image": "/images/vocabulary/daily-activities/go-shopping.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🛍️"
+    }
+  },
+  {
+    "id": "say-hello-030",
+    "english": "Say hello",
+    "vietnamese": "Chào hỏi",
+    "phonetic": "/seɪ həˈloʊ/",
+    "example": "Say hello to your teacher.",
+    "exampleTranslation": "Hãy chào cô giáo của em.",
+    "image": "/images/vocabulary/daily-activities/say-hello.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "👋"
+    }
+  },
+  {
+    "id": "say-goodbye-031",
+    "english": "Say goodbye",
+    "vietnamese": "Chào tạm biệt",
+    "phonetic": "/seɪ ɡʊdˈbaɪ/",
+    "example": "I say goodbye to my friends.",
+    "exampleTranslation": "Tôi chào tạm biệt các bạn.",
+    "image": "/images/vocabulary/daily-activities/say-goodbye.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🚌👋"
+    }
+  },
+  {
+    "id": "make-the-bed-032",
+    "english": "Make the bed",
+    "vietnamese": "Dọn giường",
+    "phonetic": "/meɪk ðə bed/",
+    "example": "I make my bed every morning.",
+    "exampleTranslation": "Tôi dọn giường mỗi sáng.",
+    "image": "/images/vocabulary/daily-activities/make-the-bed.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🛏️🧸"
+    }
+  },
+  {
+    "id": "study-033",
+    "english": "Study",
+    "vietnamese": "Học bài",
+    "phonetic": "/ˈstʌdi/",
+    "example": "I study English every day.",
+    "exampleTranslation": "Tôi học tiếng Anh mỗi ngày.",
+    "image": "/images/vocabulary/daily-activities/study.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "🤓"
+    }
+  },
+  {
+    "id": "get-dressed-034",
+    "english": "Get dressed",
+    "vietnamese": "Mặc quần áo",
+    "phonetic": "/ɡet drest/",
+    "example": "I get dressed for school.",
+    "exampleTranslation": "Tôi mặc quần áo đi học.",
+    "image": "/images/vocabulary/daily-activities/get-dressed.svg",
+    "category": "daily-activities",
+    "art": {
+      "type": "emoji",
+      "value": "👚"
+    }
   }
 ]

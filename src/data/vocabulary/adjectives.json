@@ -1,0 +1,800 @@
+[
+  {
+    "id": "big-001",
+    "english": "Big",
+    "vietnamese": "To, lớn",
+    "phonetic": "/bɪɡ/",
+    "example": "The dinosaur is very big.",
+    "exampleTranslation": "Con khủng long rất to.",
+    "image": "/images/vocabulary/adjectives/big.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🦖"
+    }
+  },
+  {
+    "id": "small-002",
+    "english": "Small",
+    "vietnamese": "Nhỏ, bé",
+    "phonetic": "/smɔːl/",
+    "example": "The bug is very small.",
+    "exampleTranslation": "Con bọ rất nhỏ.",
+    "image": "/images/vocabulary/adjectives/small.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🤏"
+    }
+  },
+  {
+    "id": "tall-003",
+    "english": "Tall",
+    "vietnamese": "Cao",
+    "phonetic": "/tɔːl/",
+    "example": "My brother is tall.",
+    "exampleTranslation": "Anh trai tôi cao.",
+    "image": "/images/vocabulary/adjectives/tall.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🦒"
+    }
+  },
+  {
+    "id": "long-004",
+    "english": "Long",
+    "vietnamese": "Dài",
+    "phonetic": "/lɔːŋ/",
+    "example": "The snake is long.",
+    "exampleTranslation": "Con rắn dài.",
+    "image": "/images/vocabulary/adjectives/long.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐍"
+    }
+  },
+  {
+    "id": "short-005",
+    "english": "Short",
+    "vietnamese": "Ngắn, thấp",
+    "phonetic": "/ʃɔːrt/",
+    "example": "My hair is short.",
+    "exampleTranslation": "Tóc của tôi ngắn.",
+    "image": "/images/vocabulary/adjectives/short.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐛"
+    }
+  },
+  {
+    "id": "fast-006",
+    "english": "Fast",
+    "vietnamese": "Nhanh",
+    "phonetic": "/fæst/",
+    "example": "The rabbit is fast.",
+    "exampleTranslation": "Con thỏ chạy nhanh.",
+    "image": "/images/vocabulary/adjectives/fast.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "⚡🏃"
+    }
+  },
+  {
+    "id": "slow-007",
+    "english": "Slow",
+    "vietnamese": "Chậm",
+    "phonetic": "/sloʊ/",
+    "example": "The snail is slow.",
+    "exampleTranslation": "Con ốc sên chậm chạp.",
+    "image": "/images/vocabulary/adjectives/slow.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐌"
+    }
+  },
+  {
+    "id": "old-008",
+    "english": "Old",
+    "vietnamese": "Già, cũ",
+    "phonetic": "/oʊld/",
+    "example": "My grandfather is old.",
+    "exampleTranslation": "Ông tôi đã già.",
+    "image": "/images/vocabulary/adjectives/old.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "👴"
+    }
+  },
+  {
+    "id": "young-009",
+    "english": "Young",
+    "vietnamese": "Trẻ",
+    "phonetic": "/jʌŋ/",
+    "example": "The baby is very young.",
+    "exampleTranslation": "Em bé còn rất nhỏ tuổi.",
+    "image": "/images/vocabulary/adjectives/young.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "👶"
+    }
+  },
+  {
+    "id": "new-010",
+    "english": "New",
+    "vietnamese": "Mới",
+    "phonetic": "/nuː/",
+    "example": "I have a new bag.",
+    "exampleTranslation": "Tôi có một chiếc cặp mới.",
+    "image": "/images/vocabulary/adjectives/new.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "✨"
+    }
+  },
+  {
+    "id": "clean-011",
+    "english": "Clean",
+    "vietnamese": "Sạch sẽ",
+    "phonetic": "/kliːn/",
+    "example": "My hands are clean.",
+    "exampleTranslation": "Tay tôi sạch sẽ.",
+    "image": "/images/vocabulary/adjectives/clean.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🧼✨"
+    }
+  },
+  {
+    "id": "dirty-012",
+    "english": "Dirty",
+    "vietnamese": "Bẩn",
+    "phonetic": "/ˈdɝːti/",
+    "example": "My shoes are dirty.",
+    "exampleTranslation": "Giày của tôi bị bẩn.",
+    "image": "/images/vocabulary/adjectives/dirty.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐖"
+    }
+  },
+  {
+    "id": "heavy-013",
+    "english": "Heavy",
+    "vietnamese": "Nặng",
+    "phonetic": "/ˈhevi/",
+    "example": "This box is heavy.",
+    "exampleTranslation": "Cái hộp này nặng.",
+    "image": "/images/vocabulary/adjectives/heavy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🏋️"
+    }
+  },
+  {
+    "id": "light-014",
+    "english": "Light",
+    "vietnamese": "Nhẹ",
+    "phonetic": "/laɪt/",
+    "example": "A feather is light.",
+    "exampleTranslation": "Chiếc lông vũ rất nhẹ.",
+    "image": "/images/vocabulary/adjectives/light.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🪶"
+    }
+  },
+  {
+    "id": "full-015",
+    "english": "Full",
+    "vietnamese": "Đầy",
+    "phonetic": "/fʊl/",
+    "example": "The battery is full.",
+    "exampleTranslation": "Pin đã đầy.",
+    "image": "/images/vocabulary/adjectives/full.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔋"
+    }
+  },
+  {
+    "id": "empty-016",
+    "english": "Empty",
+    "vietnamese": "Trống rỗng",
+    "phonetic": "/ˈempti/",
+    "example": "The battery is empty.",
+    "exampleTranslation": "Pin đã hết.",
+    "image": "/images/vocabulary/adjectives/empty.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🪫"
+    }
+  },
+  {
+    "id": "strong-017",
+    "english": "Strong",
+    "vietnamese": "Khỏe mạnh",
+    "phonetic": "/strɔːŋ/",
+    "example": "Dad is very strong.",
+    "exampleTranslation": "Bố rất khỏe.",
+    "image": "/images/vocabulary/adjectives/strong.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "💪"
+    }
+  },
+  {
+    "id": "good-018",
+    "english": "Good",
+    "vietnamese": "Tốt, giỏi",
+    "phonetic": "/ɡʊd/",
+    "example": "You are a good student.",
+    "exampleTranslation": "Em là một học sinh giỏi.",
+    "image": "/images/vocabulary/adjectives/good.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "👍"
+    }
+  },
+  {
+    "id": "bad-019",
+    "english": "Bad",
+    "vietnamese": "Tệ, xấu",
+    "phonetic": "/bæd/",
+    "example": "This milk smells bad.",
+    "exampleTranslation": "Sữa này có mùi khó chịu.",
+    "image": "/images/vocabulary/adjectives/bad.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "👎"
+    }
+  },
+  {
+    "id": "easy-020",
+    "english": "Easy",
+    "vietnamese": "Dễ",
+    "phonetic": "/ˈiːzi/",
+    "example": "This question is easy.",
+    "exampleTranslation": "Câu hỏi này dễ.",
+    "image": "/images/vocabulary/adjectives/easy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "😎"
+    }
+  },
+  {
+    "id": "difficult-021",
+    "english": "Difficult",
+    "vietnamese": "Khó",
+    "phonetic": "/ˈdɪfɪkəlt/",
+    "example": "Math is difficult for me.",
+    "exampleTranslation": "Môn Toán khó đối với tôi.",
+    "image": "/images/vocabulary/adjectives/difficult.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🤯"
+    }
+  },
+  {
+    "id": "right-022",
+    "english": "Right",
+    "vietnamese": "Đúng",
+    "phonetic": "/raɪt/",
+    "example": "Your answer is right!",
+    "exampleTranslation": "Câu trả lời của em đúng rồi!",
+    "image": "/images/vocabulary/adjectives/right.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "✔️"
+    }
+  },
+  {
+    "id": "wrong-023",
+    "english": "Wrong",
+    "vietnamese": "Sai",
+    "phonetic": "/rɔːŋ/",
+    "example": "Oops, that is wrong.",
+    "exampleTranslation": "Ôi, cái đó sai rồi.",
+    "image": "/images/vocabulary/adjectives/wrong.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "❌"
+    }
+  },
+  {
+    "id": "open-024",
+    "english": "Open",
+    "vietnamese": "Mở",
+    "phonetic": "/ˈoʊpən/",
+    "example": "The door is open.",
+    "exampleTranslation": "Cửa đang mở.",
+    "image": "/images/vocabulary/adjectives/open.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔓"
+    }
+  },
+  {
+    "id": "closed-025",
+    "english": "Closed",
+    "vietnamese": "Đóng",
+    "phonetic": "/kloʊzd/",
+    "example": "The shop is closed.",
+    "exampleTranslation": "Cửa hàng đã đóng cửa.",
+    "image": "/images/vocabulary/adjectives/closed.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔐"
+    }
+  },
+  {
+    "id": "wet-026",
+    "english": "Wet",
+    "vietnamese": "Ướt",
+    "phonetic": "/wet/",
+    "example": "My hair is wet.",
+    "exampleTranslation": "Tóc tôi bị ướt.",
+    "image": "/images/vocabulary/adjectives/wet.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "💦"
+    }
+  },
+  {
+    "id": "dry-027",
+    "english": "Dry",
+    "vietnamese": "Khô",
+    "phonetic": "/draɪ/",
+    "example": "The towel is dry now.",
+    "exampleTranslation": "Cái khăn giờ đã khô.",
+    "image": "/images/vocabulary/adjectives/dry.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "☀️👕"
+    }
+  },
+  {
+    "id": "quiet-028",
+    "english": "Quiet",
+    "vietnamese": "Yên lặng",
+    "phonetic": "/ˈkwaɪət/",
+    "example": "Please be quiet in the library.",
+    "exampleTranslation": "Hãy giữ yên lặng trong thư viện.",
+    "image": "/images/vocabulary/adjectives/quiet.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🤫"
+    }
+  },
+  {
+    "id": "noisy-029",
+    "english": "Noisy",
+    "vietnamese": "Ồn ào",
+    "phonetic": "/ˈnɔɪzi/",
+    "example": "The classroom is noisy.",
+    "exampleTranslation": "Lớp học rất ồn ào.",
+    "image": "/images/vocabulary/adjectives/noisy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "📢"
+    }
+  },
+  {
+    "id": "soft-030",
+    "english": "Soft",
+    "vietnamese": "Mềm",
+    "phonetic": "/sɔːft/",
+    "example": "The pillow is soft.",
+    "exampleTranslation": "Cái gối mềm.",
+    "image": "/images/vocabulary/adjectives/soft.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "☁️"
+    }
+  },
+  {
+    "id": "hard-031",
+    "english": "Hard",
+    "vietnamese": "Cứng",
+    "phonetic": "/hɑːrd/",
+    "example": "The rock is hard.",
+    "exampleTranslation": "Hòn đá rất cứng.",
+    "image": "/images/vocabulary/adjectives/hard.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🧱"
+    }
+  },
+  {
+    "id": "sharp-032",
+    "english": "Sharp",
+    "vietnamese": "Sắc, nhọn",
+    "phonetic": "/ʃɑːrp/",
+    "example": "The knife is sharp.",
+    "exampleTranslation": "Con dao sắc.",
+    "image": "/images/vocabulary/adjectives/sharp.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔪"
+    }
+  },
+  {
+    "id": "round-033",
+    "english": "Round",
+    "vietnamese": "Tròn",
+    "phonetic": "/raʊnd/",
+    "example": "The ball is round.",
+    "exampleTranslation": "Quả bóng tròn.",
+    "image": "/images/vocabulary/adjectives/round.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔵"
+    }
+  },
+  {
+    "id": "sweet-034",
+    "english": "Sweet",
+    "vietnamese": "Ngọt",
+    "phonetic": "/swiːt/",
+    "example": "Candy is sweet.",
+    "exampleTranslation": "Kẹo ngọt.",
+    "image": "/images/vocabulary/adjectives/sweet.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🍬"
+    }
+  },
+  {
+    "id": "sour-035",
+    "english": "Sour",
+    "vietnamese": "Chua",
+    "phonetic": "/saʊɚ/",
+    "example": "Lemons are sour.",
+    "exampleTranslation": "Chanh thì chua.",
+    "image": "/images/vocabulary/adjectives/sour.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🍋"
+    }
+  },
+  {
+    "id": "salty-036",
+    "english": "Salty",
+    "vietnamese": "Mặn",
+    "phonetic": "/ˈsɔːlti/",
+    "example": "The sea water is salty.",
+    "exampleTranslation": "Nước biển mặn.",
+    "image": "/images/vocabulary/adjectives/salty.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🧂"
+    }
+  },
+  {
+    "id": "spicy-037",
+    "english": "Spicy",
+    "vietnamese": "Cay",
+    "phonetic": "/ˈspaɪsi/",
+    "example": "This soup is spicy.",
+    "exampleTranslation": "Món súp này cay.",
+    "image": "/images/vocabulary/adjectives/spicy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🌶️"
+    }
+  },
+  {
+    "id": "delicious-038",
+    "english": "Delicious",
+    "vietnamese": "Ngon",
+    "phonetic": "/dɪˈlɪʃəs/",
+    "example": "Mom's food is delicious.",
+    "exampleTranslation": "Đồ ăn mẹ nấu rất ngon.",
+    "image": "/images/vocabulary/adjectives/delicious.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "😋"
+    }
+  },
+  {
+    "id": "beautiful-039",
+    "english": "Beautiful",
+    "vietnamese": "Đẹp",
+    "phonetic": "/ˈbjuːtɪfl/",
+    "example": "The flowers are beautiful.",
+    "exampleTranslation": "Những bông hoa rất đẹp.",
+    "image": "/images/vocabulary/adjectives/beautiful.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "💐"
+    }
+  },
+  {
+    "id": "cute-040",
+    "english": "Cute",
+    "vietnamese": "Dễ thương",
+    "phonetic": "/kjuːt/",
+    "example": "The kitten is so cute.",
+    "exampleTranslation": "Con mèo con thật dễ thương.",
+    "image": "/images/vocabulary/adjectives/cute.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐣"
+    }
+  },
+  {
+    "id": "kind-041",
+    "english": "Kind",
+    "vietnamese": "Tốt bụng",
+    "phonetic": "/kaɪnd/",
+    "example": "My teacher is kind.",
+    "exampleTranslation": "Cô giáo tôi rất tốt bụng.",
+    "image": "/images/vocabulary/adjectives/kind.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "💝"
+    }
+  },
+  {
+    "id": "smart-042",
+    "english": "Smart",
+    "vietnamese": "Thông minh",
+    "phonetic": "/smɑːrt/",
+    "example": "She is a smart girl.",
+    "exampleTranslation": "Cô ấy là một cô bé thông minh.",
+    "image": "/images/vocabulary/adjectives/smart.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🧠💡"
+    }
+  },
+  {
+    "id": "lazy-043",
+    "english": "Lazy",
+    "vietnamese": "Lười biếng",
+    "phonetic": "/ˈleɪzi/",
+    "example": "The cat is lazy today.",
+    "exampleTranslation": "Hôm nay con mèo lười biếng.",
+    "image": "/images/vocabulary/adjectives/lazy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🦥"
+    }
+  },
+  {
+    "id": "busy-044",
+    "english": "Busy",
+    "vietnamese": "Bận rộn",
+    "phonetic": "/ˈbɪzi/",
+    "example": "Dad is busy at work.",
+    "exampleTranslation": "Bố bận rộn ở chỗ làm.",
+    "image": "/images/vocabulary/adjectives/busy.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🏃‍♀️💨"
+    }
+  },
+  {
+    "id": "careful-045",
+    "english": "Careful",
+    "vietnamese": "Cẩn thận",
+    "phonetic": "/ˈkerfl/",
+    "example": "Be careful on the stairs.",
+    "exampleTranslation": "Hãy cẩn thận khi đi cầu thang.",
+    "image": "/images/vocabulary/adjectives/careful.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "⚠️"
+    }
+  },
+  {
+    "id": "dangerous-046",
+    "english": "Dangerous",
+    "vietnamese": "Nguy hiểm",
+    "phonetic": "/ˈdeɪndʒərəs/",
+    "example": "Fire is dangerous.",
+    "exampleTranslation": "Lửa rất nguy hiểm.",
+    "image": "/images/vocabulary/adjectives/dangerous.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔥"
+    }
+  },
+  {
+    "id": "safe-047",
+    "english": "Safe",
+    "vietnamese": "An toàn",
+    "phonetic": "/seɪf/",
+    "example": "Wear a helmet to be safe.",
+    "exampleTranslation": "Hãy đội mũ bảo hiểm để được an toàn.",
+    "image": "/images/vocabulary/adjectives/safe.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🦺"
+    }
+  },
+  {
+    "id": "expensive-048",
+    "english": "Expensive",
+    "vietnamese": "Đắt",
+    "phonetic": "/ɪkˈspensɪv/",
+    "example": "This diamond is expensive.",
+    "exampleTranslation": "Viên kim cương này rất đắt.",
+    "image": "/images/vocabulary/adjectives/expensive.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "💎"
+    }
+  },
+  {
+    "id": "cheap-049",
+    "english": "Cheap",
+    "vietnamese": "Rẻ",
+    "phonetic": "/tʃiːp/",
+    "example": "This pencil is cheap.",
+    "exampleTranslation": "Cây bút chì này rẻ.",
+    "image": "/images/vocabulary/adjectives/cheap.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🪙"
+    }
+  },
+  {
+    "id": "bright-050",
+    "english": "Bright",
+    "vietnamese": "Sáng",
+    "phonetic": "/braɪt/",
+    "example": "The light is too bright.",
+    "exampleTranslation": "Đèn sáng quá.",
+    "image": "/images/vocabulary/adjectives/bright.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🔆"
+    }
+  },
+  {
+    "id": "dark-051",
+    "english": "Dark",
+    "vietnamese": "Tối",
+    "phonetic": "/dɑːrk/",
+    "example": "It is dark at night.",
+    "exampleTranslation": "Ban đêm trời tối.",
+    "image": "/images/vocabulary/adjectives/dark.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🌑"
+    }
+  },
+  {
+    "id": "early-052",
+    "english": "Early",
+    "vietnamese": "Sớm",
+    "phonetic": "/ˈɝːli/",
+    "example": "I get up early.",
+    "exampleTranslation": "Tôi dậy sớm.",
+    "image": "/images/vocabulary/adjectives/early.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🌅"
+    }
+  },
+  {
+    "id": "late-053",
+    "english": "Late",
+    "vietnamese": "Muộn",
+    "phonetic": "/leɪt/",
+    "example": "Hurry up! We are late.",
+    "exampleTranslation": "Nhanh lên! Chúng ta muộn rồi.",
+    "image": "/images/vocabulary/adjectives/late.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🐢⏰"
+    }
+  },
+  {
+    "id": "same-054",
+    "english": "Same",
+    "vietnamese": "Giống nhau",
+    "phonetic": "/seɪm/",
+    "example": "We have the same bag.",
+    "exampleTranslation": "Chúng tôi có chiếc cặp giống nhau.",
+    "image": "/images/vocabulary/adjectives/same.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🍎🍎"
+    }
+  },
+  {
+    "id": "different-055",
+    "english": "Different",
+    "vietnamese": "Khác nhau",
+    "phonetic": "/ˈdɪfrənt/",
+    "example": "These two pictures are different.",
+    "exampleTranslation": "Hai bức tranh này khác nhau.",
+    "image": "/images/vocabulary/adjectives/different.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🍎🍐"
+    }
+  },
+  {
+    "id": "famous-056",
+    "english": "Famous",
+    "vietnamese": "Nổi tiếng",
+    "phonetic": "/ˈfeɪməs/",
+    "example": "He is a famous footballer.",
+    "exampleTranslation": "Anh ấy là một cầu thủ bóng đá nổi tiếng.",
+    "image": "/images/vocabulary/adjectives/famous.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "🌟"
+    }
+  },
+  {
+    "id": "favorite-057",
+    "english": "Favorite",
+    "vietnamese": "Yêu thích nhất",
+    "phonetic": "/ˈfeɪvərɪt/",
+    "example": "Blue is my favorite color.",
+    "exampleTranslation": "Màu xanh dương là màu tôi thích nhất.",
+    "image": "/images/vocabulary/adjectives/favorite.svg",
+    "category": "adjectives",
+    "art": {
+      "type": "emoji",
+      "value": "⭐❤️"
+    }
+  }
+]

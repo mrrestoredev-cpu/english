@@ -7,6 +7,7 @@ import { vocabulary, vocabularyByCategory } from '../../data/vocabulary';
 
 const beginner = categories.filter((c) => c.level === 'beginner');
 const elementary = categories.filter((c) => c.level === 'elementary');
+const intermediate = categories.filter((c) => c.level === 'intermediate');
 ---
 <MainLayout
   title="Từ vựng theo chủ đề · Vocabulary"
@@ -24,6 +25,7 @@ const elementary = categories.filter((c) => c.level === 'elementary');
     [
       { key: 'common.beginner' as const, list: beginner, icon: '🌱' },
       { key: 'common.elementary' as const, list: elementary, icon: '🚀' },
+      { key: 'common.intermediate' as const, list: intermediate, icon: '🏆' },
     ].map((group) => (
       <section class="container-page pb-14" aria-labelledby={`lvl-${group.key}`}>
         <h2 id={`lvl-${group.key}`} class="flex items-center gap-2 text-h3 font-black">

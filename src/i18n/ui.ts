@@ -35,6 +35,7 @@ export const ui = {
   'common.open': { vi: 'Học ngay', en: 'Learn now' },
   'common.beginner': { vi: 'Cơ bản', en: 'Beginner' },
   'common.elementary': { vi: 'Sơ cấp', en: 'Elementary' },
+  'common.intermediate': { vi: 'Trung cấp', en: 'Intermediate' },
   'common.back': { vi: 'Quay lại', en: 'Back' },
   'common.completed': { vi: 'Hoàn thành', en: 'Completed' },
   'speech.unsupported': {
@@ -277,6 +278,7 @@ export const ui = {
   'quiz.historyEmpty': { vi: 'Chưa có kết quả nào. Hãy làm bài đầu tiên!', en: 'No results yet. Take your first quiz!' },
   'quiz.best': { vi: 'Điểm cao nhất', en: 'Best score' },
   'quiz.studyTopic': { vi: 'Học lại chủ đề', en: 'Study this topic' },
+  'quiz.loadError': { vi: 'Không tải được dữ liệu. Kiểm tra mạng rồi thử lại nhé.', en: 'Could not load the words. Check your connection and try again.' },
   'quiz.answerLabel': { vi: 'Đáp án {n}', en: 'Answer {n}' },
 
   // Parents
@@ -318,7 +320,7 @@ export const ui = {
     en: 'Children can study Elementary topics on their own – school, body, nature, daily activities – and take quizzes independently.',
   },
   'parents.benefitsTitle': { vi: 'Lợi ích khi học', en: 'Learning benefits' },
-  'parents.benefit1': { vi: 'Xây dựng vốn từ vựng nền tảng hơn 100 từ thông dụng.', en: 'Builds a foundation of 100+ everyday words.' },
+  'parents.benefit1': { vi: 'Xây dựng vốn từ vựng nền tảng với 1000 từ thông dụng theo 3 cấp độ.', en: 'Builds a foundation of 1,000 everyday words across 3 levels.' },
   'parents.benefit2': { vi: 'Làm quen với phát âm chuẩn và phiên âm quốc tế IPA.', en: 'Introduces correct pronunciation and IPA.' },
   'parents.benefit3': { vi: 'Hiểu từ trong câu, không chỉ học từ đơn lẻ.', en: 'Understands words in sentences, not just in isolation.' },
   'parents.benefit4': { vi: 'Rèn tính tự giác và thói quen học mỗi ngày.', en: 'Develops independence and a daily learning habit.' },

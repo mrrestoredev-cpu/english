@@ -166,5 +166,439 @@
       "type": "emoji",
       "value": "🍲"
     }
+  },
+  {
+    "id": "pizza-013",
+    "english": "Pizza",
+    "vietnamese": "Bánh pizza",
+    "phonetic": "/ˈpiːtsə/",
+    "example": "We eat pizza on Sunday.",
+    "exampleTranslation": "Chúng tôi ăn pizza vào Chủ nhật.",
+    "image": "/images/vocabulary/food-drinks/pizza.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍕"
+    }
+  },
+  {
+    "id": "hamburger-014",
+    "english": "Hamburger",
+    "vietnamese": "Bánh hamburger",
+    "phonetic": "/ˈhæmbɝːɡɚ/",
+    "example": "The hamburger is big.",
+    "exampleTranslation": "Cái bánh hamburger rất to.",
+    "image": "/images/vocabulary/food-drinks/hamburger.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍔"
+    }
+  },
+  {
+    "id": "sandwich-015",
+    "english": "Sandwich",
+    "vietnamese": "Bánh mì kẹp",
+    "phonetic": "/ˈsænwɪtʃ/",
+    "example": "I have a sandwich for lunch.",
+    "exampleTranslation": "Tôi ăn bánh mì kẹp vào bữa trưa.",
+    "image": "/images/vocabulary/food-drinks/sandwich.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥪"
+    }
+  },
+  {
+    "id": "hot-dog-016",
+    "english": "Hot dog",
+    "vietnamese": "Bánh mì xúc xích",
+    "phonetic": "/ˈhɑːt dɔːɡ/",
+    "example": "He wants a hot dog.",
+    "exampleTranslation": "Cậu ấy muốn một cái bánh mì xúc xích.",
+    "image": "/images/vocabulary/food-drinks/hot-dog.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🌭"
+    }
+  },
+  {
+    "id": "french-fries-017",
+    "english": "French fries",
+    "vietnamese": "Khoai tây chiên",
+    "phonetic": "/ˌfrentʃ ˈfraɪz/",
+    "example": "I like French fries.",
+    "exampleTranslation": "Tôi thích khoai tây chiên.",
+    "image": "/images/vocabulary/food-drinks/french-fries.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍟"
+    }
+  },
+  {
+    "id": "pasta-018",
+    "english": "Pasta",
+    "vietnamese": "Mì Ý",
+    "phonetic": "/ˈpɑːstə/",
+    "example": "The pasta is delicious.",
+    "exampleTranslation": "Món mì Ý rất ngon.",
+    "image": "/images/vocabulary/food-drinks/pasta.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍝"
+    }
+  },
+  {
+    "id": "cheese-019",
+    "english": "Cheese",
+    "vietnamese": "Phô mai",
+    "phonetic": "/tʃiːz/",
+    "example": "The mouse likes cheese.",
+    "exampleTranslation": "Con chuột thích phô mai.",
+    "image": "/images/vocabulary/food-drinks/cheese.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🧀"
+    }
+  },
+  {
+    "id": "butter-020",
+    "english": "Butter",
+    "vietnamese": "Bơ (làm từ sữa)",
+    "phonetic": "/ˈbʌtɚ/",
+    "example": "I put butter on my bread.",
+    "exampleTranslation": "Tôi phết bơ lên bánh mì.",
+    "image": "/images/vocabulary/food-drinks/butter.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🧈"
+    }
+  },
+  {
+    "id": "honey-021",
+    "english": "Honey",
+    "vietnamese": "Mật ong",
+    "phonetic": "/ˈhʌni/",
+    "example": "Bees make honey.",
+    "exampleTranslation": "Con ong làm ra mật ong.",
+    "image": "/images/vocabulary/food-drinks/honey.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍯"
+    }
+  },
+  {
+    "id": "cookie-022",
+    "english": "Cookie",
+    "vietnamese": "Bánh quy",
+    "phonetic": "/ˈkʊki/",
+    "example": "Can I have a cookie, please?",
+    "exampleTranslation": "Cho tôi xin một cái bánh quy nhé?",
+    "image": "/images/vocabulary/food-drinks/cookie.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍪"
+    }
+  },
+  {
+    "id": "chocolate-023",
+    "english": "Chocolate",
+    "vietnamese": "Sô-cô-la",
+    "phonetic": "/ˈtʃɑːklət/",
+    "example": "This chocolate is sweet.",
+    "exampleTranslation": "Thanh sô-cô-la này ngọt.",
+    "image": "/images/vocabulary/food-drinks/chocolate.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍫"
+    }
+  },
+  {
+    "id": "popcorn-024",
+    "english": "Popcorn",
+    "vietnamese": "Bỏng ngô",
+    "phonetic": "/ˈpɑːpkɔːrn/",
+    "example": "We eat popcorn at the cinema.",
+    "exampleTranslation": "Chúng tôi ăn bỏng ngô ở rạp chiếu phim.",
+    "image": "/images/vocabulary/food-drinks/popcorn.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍿"
+    }
+  },
+  {
+    "id": "meat-025",
+    "english": "Meat",
+    "vietnamese": "Thịt",
+    "phonetic": "/miːt/",
+    "example": "Lions eat meat.",
+    "exampleTranslation": "Sư tử ăn thịt.",
+    "image": "/images/vocabulary/food-drinks/meat.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥩"
+    }
+  },
+  {
+    "id": "shrimp-026",
+    "english": "Shrimp",
+    "vietnamese": "Con tôm",
+    "phonetic": "/ʃrɪmp/",
+    "example": "I like fried shrimp.",
+    "exampleTranslation": "Tôi thích tôm chiên.",
+    "image": "/images/vocabulary/food-drinks/shrimp.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🦐"
+    }
+  },
+  {
+    "id": "tea-027",
+    "english": "Tea",
+    "vietnamese": "Trà",
+    "phonetic": "/tiː/",
+    "example": "Grandpa drinks green tea.",
+    "exampleTranslation": "Ông uống trà xanh.",
+    "image": "/images/vocabulary/food-drinks/tea.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍵"
+    }
+  },
+  {
+    "id": "coffee-028",
+    "english": "Coffee",
+    "vietnamese": "Cà phê",
+    "phonetic": "/ˈkɔːfi/",
+    "example": "My dad drinks coffee.",
+    "exampleTranslation": "Bố tôi uống cà phê.",
+    "image": "/images/vocabulary/food-drinks/coffee.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "☕"
+    }
+  },
+  {
+    "id": "salad-029",
+    "english": "Salad",
+    "vietnamese": "Món rau trộn (salad)",
+    "phonetic": "/ˈsæləd/",
+    "example": "The salad is fresh.",
+    "exampleTranslation": "Món rau trộn rất tươi.",
+    "image": "/images/vocabulary/food-drinks/salad.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥗"
+    }
+  },
+  {
+    "id": "pancake-030",
+    "english": "Pancake",
+    "vietnamese": "Bánh kếp",
+    "phonetic": "/ˈpænkeɪk/",
+    "example": "I eat pancakes with honey.",
+    "exampleTranslation": "Tôi ăn bánh kếp với mật ong.",
+    "image": "/images/vocabulary/food-drinks/pancake.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥞"
+    }
+  },
+  {
+    "id": "dumpling-031",
+    "english": "Dumpling",
+    "vietnamese": "Bánh bao, sủi cảo",
+    "phonetic": "/ˈdʌmplɪŋ/",
+    "example": "The dumplings are hot.",
+    "exampleTranslation": "Những cái bánh bao còn nóng.",
+    "image": "/images/vocabulary/food-drinks/dumpling.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥟"
+    }
+  },
+  {
+    "id": "breakfast-032",
+    "english": "Breakfast",
+    "vietnamese": "Bữa sáng",
+    "phonetic": "/ˈbrekfəst/",
+    "example": "I have breakfast at seven.",
+    "exampleTranslation": "Tôi ăn sáng lúc bảy giờ.",
+    "image": "/images/vocabulary/food-drinks/breakfast.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "☕🥐"
+    }
+  },
+  {
+    "id": "lunch-033",
+    "english": "Lunch",
+    "vietnamese": "Bữa trưa",
+    "phonetic": "/lʌntʃ/",
+    "example": "We have lunch at school.",
+    "exampleTranslation": "Chúng tôi ăn trưa ở trường.",
+    "image": "/images/vocabulary/food-drinks/lunch.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍱"
+    }
+  },
+  {
+    "id": "dinner-034",
+    "english": "Dinner",
+    "vietnamese": "Bữa tối",
+    "phonetic": "/ˈdɪnɚ/",
+    "example": "My family has dinner together.",
+    "exampleTranslation": "Gia đình tôi ăn tối cùng nhau.",
+    "image": "/images/vocabulary/food-drinks/dinner.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍛"
+    }
+  },
+  {
+    "id": "snack-035",
+    "english": "Snack",
+    "vietnamese": "Đồ ăn vặt",
+    "phonetic": "/snæk/",
+    "example": "I have a snack after school.",
+    "exampleTranslation": "Tôi ăn vặt sau giờ học.",
+    "image": "/images/vocabulary/food-drinks/snack.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍘"
+    }
+  },
+  {
+    "id": "salt-036",
+    "english": "Salt",
+    "vietnamese": "Muối",
+    "phonetic": "/sɔːlt/",
+    "example": "The soup needs some salt.",
+    "exampleTranslation": "Món súp cần thêm một chút muối.",
+    "image": "/images/vocabulary/food-drinks/salt.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🧂"
+    }
+  },
+  {
+    "id": "croissant-037",
+    "english": "Croissant",
+    "vietnamese": "Bánh sừng bò",
+    "phonetic": "/kwɑːˈsɑːnt/",
+    "example": "The croissant is warm.",
+    "exampleTranslation": "Cái bánh sừng bò còn ấm.",
+    "image": "/images/vocabulary/food-drinks/croissant.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥐"
+    }
+  },
+  {
+    "id": "donut-038",
+    "english": "Donut",
+    "vietnamese": "Bánh vòng",
+    "phonetic": "/ˈdoʊnʌt/",
+    "example": "The donut has pink sugar on top.",
+    "exampleTranslation": "Cái bánh vòng có đường màu hồng ở trên.",
+    "image": "/images/vocabulary/food-drinks/donut.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍩"
+    }
+  },
+  {
+    "id": "pie-039",
+    "english": "Pie",
+    "vietnamese": "Bánh nướng nhân",
+    "phonetic": "/paɪ/",
+    "example": "Grandma makes an apple pie.",
+    "exampleTranslation": "Bà làm một cái bánh nướng nhân táo.",
+    "image": "/images/vocabulary/food-drinks/pie.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥧"
+    }
+  },
+  {
+    "id": "lollipop-040",
+    "english": "Lollipop",
+    "vietnamese": "Kẹo mút",
+    "phonetic": "/ˈlɑːlipɑːp/",
+    "example": "The lollipop is red.",
+    "exampleTranslation": "Cây kẹo mút màu đỏ.",
+    "image": "/images/vocabulary/food-drinks/lollipop.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍭"
+    }
+  },
+  {
+    "id": "bubble-tea-041",
+    "english": "Bubble tea",
+    "vietnamese": "Trà sữa trân châu",
+    "phonetic": "/ˈbʌbl tiː/",
+    "example": "My sister loves bubble tea.",
+    "exampleTranslation": "Chị tôi rất thích trà sữa trân châu.",
+    "image": "/images/vocabulary/food-drinks/bubble-tea.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🧋"
+    }
+  },
+  {
+    "id": "soft-drink-042",
+    "english": "Soft drink",
+    "vietnamese": "Nước ngọt",
+    "phonetic": "/ˌsɔːft ˈdrɪŋk/",
+    "example": "Don't drink too many soft drinks.",
+    "exampleTranslation": "Đừng uống quá nhiều nước ngọt.",
+    "image": "/images/vocabulary/food-drinks/soft-drink.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🥤"
+    }
+  },
+  {
+    "id": "sushi-043",
+    "english": "Sushi",
+    "vietnamese": "Món sushi",
+    "phonetic": "/ˈsuːʃi/",
+    "example": "Sushi comes from Japan.",
+    "exampleTranslation": "Món sushi đến từ Nhật Bản.",
+    "image": "/images/vocabulary/food-drinks/sushi.svg",
+    "category": "food-drinks",
+    "art": {
+      "type": "emoji",
+      "value": "🍣"
+    }
   }
 ]

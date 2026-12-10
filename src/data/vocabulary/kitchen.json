@@ -1,0 +1,408 @@
+[
+  {
+    "id": "kitchen-001",
+    "english": "Kitchen",
+    "vietnamese": "Nhà bếp",
+    "phonetic": "/ˈkɪtʃɪn/",
+    "example": "Mom is cooking in the kitchen.",
+    "exampleTranslation": "Mẹ đang nấu ăn trong bếp.",
+    "image": "/images/vocabulary/kitchen/kitchen.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🏠🍳"
+    }
+  },
+  {
+    "id": "plate-002",
+    "english": "Plate",
+    "vietnamese": "Cái đĩa",
+    "phonetic": "/pleɪt/",
+    "example": "Put the rice on the plate.",
+    "exampleTranslation": "Hãy cho cơm vào đĩa.",
+    "image": "/images/vocabulary/kitchen/plate.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍽️"
+    }
+  },
+  {
+    "id": "bowl-003",
+    "english": "Bowl",
+    "vietnamese": "Cái bát",
+    "phonetic": "/boʊl/",
+    "example": "I eat soup from a bowl.",
+    "exampleTranslation": "Tôi ăn súp bằng bát.",
+    "image": "/images/vocabulary/kitchen/bowl.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥣"
+    }
+  },
+  {
+    "id": "cup-004",
+    "english": "Cup",
+    "vietnamese": "Cái cốc, tách",
+    "phonetic": "/kʌp/",
+    "example": "Would you like a cup of tea?",
+    "exampleTranslation": "Bạn có muốn một tách trà không?",
+    "image": "/images/vocabulary/kitchen/cup.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "☕"
+    }
+  },
+  {
+    "id": "glass-005",
+    "english": "Glass",
+    "vietnamese": "Cái cốc thủy tinh",
+    "phonetic": "/ɡlæs/",
+    "example": "Drink a glass of milk.",
+    "exampleTranslation": "Hãy uống một cốc sữa.",
+    "image": "/images/vocabulary/kitchen/glass.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥛"
+    }
+  },
+  {
+    "id": "spoon-006",
+    "english": "Spoon",
+    "vietnamese": "Cái thìa",
+    "phonetic": "/spuːn/",
+    "example": "Eat your soup with a spoon.",
+    "exampleTranslation": "Hãy ăn súp bằng thìa.",
+    "image": "/images/vocabulary/kitchen/spoon.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥄"
+    }
+  },
+  {
+    "id": "fork-007",
+    "english": "Fork",
+    "vietnamese": "Cái nĩa",
+    "phonetic": "/fɔːrk/",
+    "example": "I eat pasta with a fork.",
+    "exampleTranslation": "Tôi ăn mì Ý bằng nĩa.",
+    "image": "/images/vocabulary/kitchen/fork.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍴"
+    }
+  },
+  {
+    "id": "knife-008",
+    "english": "Knife",
+    "vietnamese": "Con dao",
+    "phonetic": "/naɪf/",
+    "example": "Be careful with the knife.",
+    "exampleTranslation": "Hãy cẩn thận với con dao.",
+    "image": "/images/vocabulary/kitchen/knife.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🔪"
+    }
+  },
+  {
+    "id": "chopsticks-009",
+    "english": "Chopsticks",
+    "vietnamese": "Đôi đũa",
+    "phonetic": "/ˈtʃɑːpstɪks/",
+    "example": "We eat rice with chopsticks.",
+    "exampleTranslation": "Chúng tôi ăn cơm bằng đũa.",
+    "image": "/images/vocabulary/kitchen/chopsticks.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥢"
+    }
+  },
+  {
+    "id": "pan-010",
+    "english": "Pan",
+    "vietnamese": "Cái chảo",
+    "phonetic": "/pæn/",
+    "example": "Dad fries eggs in a pan.",
+    "exampleTranslation": "Bố rán trứng bằng chảo.",
+    "image": "/images/vocabulary/kitchen/pan.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍳"
+    }
+  },
+  {
+    "id": "pot-011",
+    "english": "Pot",
+    "vietnamese": "Cái nồi",
+    "phonetic": "/pɑːt/",
+    "example": "The soup is in the pot.",
+    "exampleTranslation": "Món canh ở trong nồi.",
+    "image": "/images/vocabulary/kitchen/pot.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🫕"
+    }
+  },
+  {
+    "id": "teapot-012",
+    "english": "Teapot",
+    "vietnamese": "Ấm trà",
+    "phonetic": "/ˈtiːpɑːt/",
+    "example": "Grandpa has an old teapot.",
+    "exampleTranslation": "Ông có một cái ấm trà cũ.",
+    "image": "/images/vocabulary/kitchen/teapot.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🫖"
+    }
+  },
+  {
+    "id": "bottle-013",
+    "english": "Bottle",
+    "vietnamese": "Cái chai",
+    "phonetic": "/ˈbɑːtl/",
+    "example": "I have a bottle of water.",
+    "exampleTranslation": "Tôi có một chai nước.",
+    "image": "/images/vocabulary/kitchen/bottle.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍶"
+    }
+  },
+  {
+    "id": "jar-014",
+    "english": "Jar",
+    "vietnamese": "Cái lọ",
+    "phonetic": "/dʒɑːr/",
+    "example": "The cookies are in the jar.",
+    "exampleTranslation": "Bánh quy ở trong lọ.",
+    "image": "/images/vocabulary/kitchen/jar.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🫙"
+    }
+  },
+  {
+    "id": "can-015",
+    "english": "Can",
+    "vietnamese": "Lon, hộp thiếc",
+    "phonetic": "/kæn/",
+    "example": "Open the can of beans.",
+    "exampleTranslation": "Hãy mở hộp đậu ra.",
+    "image": "/images/vocabulary/kitchen/can.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥫"
+    }
+  },
+  {
+    "id": "fry-016",
+    "english": "Fry",
+    "vietnamese": "Rán, chiên",
+    "phonetic": "/fraɪ/",
+    "example": "Mom fries the fish.",
+    "exampleTranslation": "Mẹ rán cá.",
+    "image": "/images/vocabulary/kitchen/fry.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍤"
+    }
+  },
+  {
+    "id": "boil-017",
+    "english": "Boil",
+    "vietnamese": "Luộc, đun sôi",
+    "phonetic": "/bɔɪl/",
+    "example": "Boil the eggs for ten minutes.",
+    "exampleTranslation": "Hãy luộc trứng trong mười phút.",
+    "image": "/images/vocabulary/kitchen/boil.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥚💧"
+    }
+  },
+  {
+    "id": "bake-018",
+    "english": "Bake",
+    "vietnamese": "Nướng (bằng lò)",
+    "phonetic": "/beɪk/",
+    "example": "Let's bake a cake!",
+    "exampleTranslation": "Cùng nướng bánh nào!",
+    "image": "/images/vocabulary/kitchen/bake.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍞🔥"
+    }
+  },
+  {
+    "id": "grill-019",
+    "english": "Grill",
+    "vietnamese": "Nướng (trên vỉ)",
+    "phonetic": "/ɡrɪl/",
+    "example": "Dad grills meat in the garden.",
+    "exampleTranslation": "Bố nướng thịt trong vườn.",
+    "image": "/images/vocabulary/kitchen/grill.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍢"
+    }
+  },
+  {
+    "id": "recipe-020",
+    "english": "Recipe",
+    "vietnamese": "Công thức nấu ăn",
+    "phonetic": "/ˈresəpi/",
+    "example": "This is Grandma's recipe.",
+    "exampleTranslation": "Đây là công thức nấu ăn của bà.",
+    "image": "/images/vocabulary/kitchen/recipe.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "📋"
+    }
+  },
+  {
+    "id": "meal-021",
+    "english": "Meal",
+    "vietnamese": "Bữa ăn",
+    "phonetic": "/miːl/",
+    "example": "We have three meals a day.",
+    "exampleTranslation": "Chúng tôi ăn ba bữa một ngày.",
+    "image": "/images/vocabulary/kitchen/meal.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥘"
+    }
+  },
+  {
+    "id": "menu-022",
+    "english": "Menu",
+    "vietnamese": "Thực đơn",
+    "phonetic": "/ˈmenjuː/",
+    "example": "Can I see the menu, please?",
+    "exampleTranslation": "Cho tôi xem thực đơn được không?",
+    "image": "/images/vocabulary/kitchen/menu.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🧾"
+    }
+  },
+  {
+    "id": "oil-023",
+    "english": "Oil",
+    "vietnamese": "Dầu ăn",
+    "phonetic": "/ɔɪl/",
+    "example": "Put some oil in the pan.",
+    "exampleTranslation": "Hãy cho một ít dầu vào chảo.",
+    "image": "/images/vocabulary/kitchen/oil.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🫗"
+    }
+  },
+  {
+    "id": "mix-024",
+    "english": "Mix",
+    "vietnamese": "Trộn",
+    "phonetic": "/mɪks/",
+    "example": "Mix the eggs and the flour.",
+    "exampleTranslation": "Hãy trộn trứng với bột.",
+    "image": "/images/vocabulary/kitchen/mix.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥣🥄"
+    }
+  },
+  {
+    "id": "peel-025",
+    "english": "Peel",
+    "vietnamese": "Gọt vỏ, bóc vỏ",
+    "phonetic": "/piːl/",
+    "example": "Peel the banana.",
+    "exampleTranslation": "Hãy bóc vỏ quả chuối.",
+    "image": "/images/vocabulary/kitchen/peel.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🥔🔪"
+    }
+  },
+  {
+    "id": "napkin-026",
+    "english": "Napkin",
+    "vietnamese": "Khăn ăn, giấy ăn",
+    "phonetic": "/ˈnæpkɪn/",
+    "example": "Wipe your mouth with a napkin.",
+    "exampleTranslation": "Hãy lau miệng bằng giấy ăn.",
+    "image": "/images/vocabulary/kitchen/napkin.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🧻"
+    }
+  },
+  {
+    "id": "lunch-box-027",
+    "english": "Lunch box",
+    "vietnamese": "Hộp cơm",
+    "phonetic": "/ˈlʌntʃ bɑːks/",
+    "example": "My lunch box has rice and chicken.",
+    "exampleTranslation": "Hộp cơm của tôi có cơm và thịt gà.",
+    "image": "/images/vocabulary/kitchen/lunch-box.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍱"
+    }
+  },
+  {
+    "id": "fridge-028",
+    "english": "Fridge",
+    "vietnamese": "Tủ lạnh",
+    "phonetic": "/frɪdʒ/",
+    "example": "Put the milk in the fridge.",
+    "exampleTranslation": "Hãy cất sữa vào tủ lạnh.",
+    "image": "/images/vocabulary/kitchen/fridge.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🧊🚪"
+    }
+  },
+  {
+    "id": "rice-cooker-029",
+    "english": "Rice cooker",
+    "vietnamese": "Nồi cơm điện",
+    "phonetic": "/ˈraɪs ˌkʊkɚ/",
+    "example": "The rice cooker makes rice.",
+    "exampleTranslation": "Nồi cơm điện nấu cơm.",
+    "image": "/images/vocabulary/kitchen/rice-cooker.svg",
+    "category": "kitchen",
+    "art": {
+      "type": "emoji",
+      "value": "🍚♨️"
+    }
+  }
+]

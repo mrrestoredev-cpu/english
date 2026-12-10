@@ -1,0 +1,366 @@
+[
+  {
+    "id": "happy-001",
+    "english": "Happy",
+    "vietnamese": "Vui vẻ",
+    "phonetic": "/ˈhæpi/",
+    "example": "I am happy today.",
+    "exampleTranslation": "Hôm nay tôi rất vui.",
+    "image": "/images/vocabulary/feelings/happy.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😊"
+    }
+  },
+  {
+    "id": "sad-002",
+    "english": "Sad",
+    "vietnamese": "Buồn",
+    "phonetic": "/sæd/",
+    "example": "Why are you sad?",
+    "exampleTranslation": "Tại sao bạn buồn?",
+    "image": "/images/vocabulary/feelings/sad.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😢"
+    }
+  },
+  {
+    "id": "angry-003",
+    "english": "Angry",
+    "vietnamese": "Tức giận",
+    "phonetic": "/ˈæŋɡri/",
+    "example": "Don't be angry with me.",
+    "exampleTranslation": "Đừng giận tôi nhé.",
+    "image": "/images/vocabulary/feelings/angry.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😠"
+    }
+  },
+  {
+    "id": "scared-004",
+    "english": "Scared",
+    "vietnamese": "Sợ hãi",
+    "phonetic": "/skerd/",
+    "example": "I am scared of the dark.",
+    "exampleTranslation": "Tôi sợ bóng tối.",
+    "image": "/images/vocabulary/feelings/scared.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😨"
+    }
+  },
+  {
+    "id": "tired-005",
+    "english": "Tired",
+    "vietnamese": "Mệt mỏi",
+    "phonetic": "/ˈtaɪɚd/",
+    "example": "I am tired after school.",
+    "exampleTranslation": "Tôi mệt sau giờ học.",
+    "image": "/images/vocabulary/feelings/tired.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😫"
+    }
+  },
+  {
+    "id": "hungry-006",
+    "english": "Hungry",
+    "vietnamese": "Đói",
+    "phonetic": "/ˈhʌŋɡri/",
+    "example": "I am hungry. Can I have a snack?",
+    "exampleTranslation": "Con đói rồi. Con ăn vặt được không?",
+    "image": "/images/vocabulary/feelings/hungry.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🤤"
+    }
+  },
+  {
+    "id": "thirsty-007",
+    "english": "Thirsty",
+    "vietnamese": "Khát nước",
+    "phonetic": "/ˈθɝːsti/",
+    "example": "I am thirsty. I want some water.",
+    "exampleTranslation": "Tôi khát. Tôi muốn uống nước.",
+    "image": "/images/vocabulary/feelings/thirsty.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "💧😩"
+    }
+  },
+  {
+    "id": "bored-008",
+    "english": "Bored",
+    "vietnamese": "Chán",
+    "phonetic": "/bɔːrd/",
+    "example": "I am bored. Let's play a game!",
+    "exampleTranslation": "Tôi chán quá. Cùng chơi trò chơi đi!",
+    "image": "/images/vocabulary/feelings/bored.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🥱"
+    }
+  },
+  {
+    "id": "surprised-009",
+    "english": "Surprised",
+    "vietnamese": "Ngạc nhiên",
+    "phonetic": "/sɚˈpraɪzd/",
+    "example": "She is surprised by the gift.",
+    "exampleTranslation": "Cô ấy ngạc nhiên vì món quà.",
+    "image": "/images/vocabulary/feelings/surprised.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😲"
+    }
+  },
+  {
+    "id": "excited-010",
+    "english": "Excited",
+    "vietnamese": "Hào hứng",
+    "phonetic": "/ɪkˈsaɪtɪd/",
+    "example": "I am excited about the trip.",
+    "exampleTranslation": "Tôi rất háo hức về chuyến đi.",
+    "image": "/images/vocabulary/feelings/excited.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🤩"
+    }
+  },
+  {
+    "id": "worried-011",
+    "english": "Worried",
+    "vietnamese": "Lo lắng",
+    "phonetic": "/ˈwɝːid/",
+    "example": "Mom is worried about me.",
+    "exampleTranslation": "Mẹ lo lắng cho tôi.",
+    "image": "/images/vocabulary/feelings/worried.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😟"
+    }
+  },
+  {
+    "id": "shy-012",
+    "english": "Shy",
+    "vietnamese": "Ngại ngùng, xấu hổ",
+    "phonetic": "/ʃaɪ/",
+    "example": "The new student is shy.",
+    "exampleTranslation": "Bạn học sinh mới rất ngại ngùng.",
+    "image": "/images/vocabulary/feelings/shy.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😳"
+    }
+  },
+  {
+    "id": "proud-013",
+    "english": "Proud",
+    "vietnamese": "Tự hào",
+    "phonetic": "/praʊd/",
+    "example": "My parents are proud of me.",
+    "exampleTranslation": "Bố mẹ tự hào về tôi.",
+    "image": "/images/vocabulary/feelings/proud.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😌"
+    }
+  },
+  {
+    "id": "sleepy-014",
+    "english": "Sleepy",
+    "vietnamese": "Buồn ngủ",
+    "phonetic": "/ˈsliːpi/",
+    "example": "The baby is sleepy.",
+    "exampleTranslation": "Em bé buồn ngủ.",
+    "image": "/images/vocabulary/feelings/sleepy.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😪"
+    }
+  },
+  {
+    "id": "funny-015",
+    "english": "Funny",
+    "vietnamese": "Buồn cười, hài hước",
+    "phonetic": "/ˈfʌni/",
+    "example": "The clown is very funny.",
+    "exampleTranslation": "Chú hề rất hài hước.",
+    "image": "/images/vocabulary/feelings/funny.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😂"
+    }
+  },
+  {
+    "id": "love-016",
+    "english": "Love",
+    "vietnamese": "Yêu thương",
+    "phonetic": "/lʌv/",
+    "example": "I love my family.",
+    "exampleTranslation": "Tôi yêu gia đình mình.",
+    "image": "/images/vocabulary/feelings/love.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🥰"
+    }
+  },
+  {
+    "id": "lonely-017",
+    "english": "Lonely",
+    "vietnamese": "Cô đơn",
+    "phonetic": "/ˈloʊnli/",
+    "example": "The puppy feels lonely.",
+    "exampleTranslation": "Chú chó con cảm thấy cô đơn.",
+    "image": "/images/vocabulary/feelings/lonely.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😔"
+    }
+  },
+  {
+    "id": "confused-018",
+    "english": "Confused",
+    "vietnamese": "Bối rối",
+    "phonetic": "/kənˈfjuːzd/",
+    "example": "I am confused. Can you help me?",
+    "exampleTranslation": "Tôi đang bối rối. Bạn giúp tôi được không?",
+    "image": "/images/vocabulary/feelings/confused.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😕"
+    }
+  },
+  {
+    "id": "nervous-019",
+    "english": "Nervous",
+    "vietnamese": "Hồi hộp",
+    "phonetic": "/ˈnɝːvəs/",
+    "example": "I am nervous before the test.",
+    "exampleTranslation": "Tôi hồi hộp trước bài kiểm tra.",
+    "image": "/images/vocabulary/feelings/nervous.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😬"
+    }
+  },
+  {
+    "id": "cry-020",
+    "english": "Cry",
+    "vietnamese": "Khóc",
+    "phonetic": "/kraɪ/",
+    "example": "The baby starts to cry.",
+    "exampleTranslation": "Em bé bắt đầu khóc.",
+    "image": "/images/vocabulary/feelings/cry.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😭"
+    }
+  },
+  {
+    "id": "laugh-021",
+    "english": "Laugh",
+    "vietnamese": "Cười lớn",
+    "phonetic": "/læf/",
+    "example": "We laugh at the funny story.",
+    "exampleTranslation": "Chúng tôi cười vì câu chuyện vui.",
+    "image": "/images/vocabulary/feelings/laugh.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😆"
+    }
+  },
+  {
+    "id": "smile-022",
+    "english": "Smile",
+    "vietnamese": "Mỉm cười",
+    "phonetic": "/smaɪl/",
+    "example": "Smile for the camera!",
+    "exampleTranslation": "Hãy mỉm cười trước ống kính nào!",
+    "image": "/images/vocabulary/feelings/smile.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😁"
+    }
+  },
+  {
+    "id": "brave-023",
+    "english": "Brave",
+    "vietnamese": "Dũng cảm",
+    "phonetic": "/breɪv/",
+    "example": "The little boy is very brave.",
+    "exampleTranslation": "Cậu bé rất dũng cảm.",
+    "image": "/images/vocabulary/feelings/brave.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🦁💪"
+    }
+  },
+  {
+    "id": "friendly-024",
+    "english": "Friendly",
+    "vietnamese": "Thân thiện",
+    "phonetic": "/ˈfrendli/",
+    "example": "Our new neighbor is friendly.",
+    "exampleTranslation": "Người hàng xóm mới của chúng tôi rất thân thiện.",
+    "image": "/images/vocabulary/feelings/friendly.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🤗"
+    }
+  },
+  {
+    "id": "silly-025",
+    "english": "Silly",
+    "vietnamese": "Ngốc nghếch, ngớ ngẩn",
+    "phonetic": "/ˈsɪli/",
+    "example": "Don't be silly!",
+    "exampleTranslation": "Đừng ngốc nghếch thế!",
+    "image": "/images/vocabulary/feelings/silly.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "🤪"
+    }
+  },
+  {
+    "id": "feeling-026",
+    "english": "Feeling",
+    "vietnamese": "Cảm xúc",
+    "phonetic": "/ˈfiːlɪŋ/",
+    "example": "How are you feeling today?",
+    "exampleTranslation": "Hôm nay bạn cảm thấy thế nào?",
+    "image": "/images/vocabulary/feelings/feeling.svg",
+    "category": "feelings",
+    "art": {
+      "type": "emoji",
+      "value": "😀😢😠"
+    }
+  }
+]

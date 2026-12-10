@@ -2,17 +2,16 @@
 import MainLayout from '../layouts/MainLayout.astro';
 import Button from '../components/Button.astro';
 import Card from '../components/Card.astro';
-import CategoryCard from '../components/CategoryCard.astro';
+import CategoryRow from '../components/CategoryRow.astro';
 import T from '../components/T.astro';
 import { categories } from '../data/categories';
-import { vocabulary, vocabularyByCategory, toClientWord } from '../data/vocabulary';
+import { vocabulary, vocabularyByCategory } from '../data/vocabulary';
 import { grammarLessons } from '../data/grammar';
 import GrammarCard from '../components/GrammarCard.astro';
 import type { UIKey } from '../i18n/ui';
 
 const dashData = {
   categories: categories.map((c) => ({ slug: c.slug, name: c.name, icon: c.icon, wordIds: vocabularyByCategory[c.slug].map((w) => w.id) })),
-  words: vocabulary.map(toClientWord),
   grammar: grammarLessons.map((l) => ({ slug: l.slug, pattern: l.pattern })),
 };
 
@@ -95,11 +94,11 @@ const stats: { key: UIKey; id: string; icon: string; bg: string; suffix?: string
         <h2 id="topics-title" class="section-title"><T k="learning.categoriesTitle" /></h2>
         <a href="/vocabulary" class="font-extrabold text-brand-600 hover:underline"><T k="common.seeAll" /> →</a>
       </div>
-      <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {
           categories.map((c) => (
             <li>
-              <CategoryCard category={c} wordIds={vocabularyByCategory[c.slug].map((w) => w.id)} />
+              <CategoryRow category={c} wordIds={vocabularyByCategory[c.slug].map((w) => w.id)} />
             </li>
           ))
         }

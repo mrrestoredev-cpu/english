@@ -1,32 +1,578 @@
 [
-  { "slug": "animals", "order": 1, "icon": "🐱", "accent": "#F59E0B", "tint": "#FEF3C7", "level": "beginner",
-    "name": { "en": "Animals", "vi": "Động vật" },
-    "description": { "en": "Pets, farm and wild animals.", "vi": "Thú cưng, vật nuôi và động vật hoang dã." } },
-  { "slug": "colors", "order": 2, "icon": "🎨", "accent": "#EC4899", "tint": "#FCE7F3", "level": "beginner",
-    "name": { "en": "Colors", "vi": "Màu sắc" },
-    "description": { "en": "Name the colors all around you.", "vi": "Gọi tên các màu sắc xung quanh em." } },
-  { "slug": "numbers", "order": 3, "icon": "🔢", "accent": "#3B82F6", "tint": "#DBEAFE", "level": "beginner",
-    "name": { "en": "Numbers", "vi": "Số đếm" },
-    "description": { "en": "Count from one to ten.", "vi": "Đếm từ một đến mười." } },
-  { "slug": "fruits", "order": 4, "icon": "🍎", "accent": "#EF4444", "tint": "#FEE2E2", "level": "beginner",
-    "name": { "en": "Fruits", "vi": "Trái cây" },
-    "description": { "en": "Sweet, sour and juicy fruits.", "vi": "Các loại quả ngọt, chua và mọng nước." } },
-  { "slug": "food-drinks", "order": 5, "icon": "🍜", "accent": "#F97316", "tint": "#FFEDD5", "level": "beginner",
-    "name": { "en": "Food & Drinks", "vi": "Đồ ăn & Đồ uống" },
-    "description": { "en": "What we eat and drink every day.", "vi": "Những món ăn, đồ uống hằng ngày." } },
-  { "slug": "family", "order": 6, "icon": "👪", "accent": "#8B5CF6", "tint": "#EDE9FE", "level": "beginner",
-    "name": { "en": "Family", "vi": "Gia đình" },
-    "description": { "en": "Talk about the people you love.", "vi": "Nói về những người thân yêu." } },
-  { "slug": "school", "order": 7, "icon": "🎒", "accent": "#0EA5E9", "tint": "#E0F2FE", "level": "elementary",
-    "name": { "en": "School", "vi": "Trường học" },
-    "description": { "en": "Things in your classroom and school bag.", "vi": "Đồ vật trong lớp học và cặp sách." } },
-  { "slug": "body-parts", "order": 8, "icon": "✋", "accent": "#14B8A6", "tint": "#CCFBF1", "level": "elementary",
-    "name": { "en": "Body Parts", "vi": "Bộ phận cơ thể" },
-    "description": { "en": "Head, shoulders, knees and toes!", "vi": "Đầu, vai, đầu gối và ngón chân!" } },
-  { "slug": "nature", "order": 9, "icon": "🌳", "accent": "#22C55E", "tint": "#DCFCE7", "level": "elementary",
-    "name": { "en": "Nature", "vi": "Thiên nhiên" },
-    "description": { "en": "Sun, rain, trees and the sea.", "vi": "Mặt trời, mưa, cây cối và biển cả." } },
-  { "slug": "daily-activities", "order": 10, "icon": "⏰", "accent": "#6366F1", "tint": "#E0E7FF", "level": "elementary",
-    "name": { "en": "Daily Activities", "vi": "Hoạt động hằng ngày" },
-    "description": { "en": "Things you do every day.", "vi": "Những việc em làm mỗi ngày." } }
+  {
+    "slug": "animals",
+    "order": 1,
+    "icon": "🐱",
+    "accent": "#F59E0B",
+    "tint": "#FEF3C7",
+    "level": "beginner",
+    "name": {
+      "en": "Animals",
+      "vi": "Động vật"
+    },
+    "description": {
+      "en": "Pets and farm animals.",
+      "vi": "Thú cưng và vật nuôi trong trang trại."
+    }
+  },
+  {
+    "slug": "colors",
+    "order": 2,
+    "icon": "🎨",
+    "accent": "#EC4899",
+    "tint": "#FCE7F3",
+    "level": "beginner",
+    "name": {
+      "en": "Colors",
+      "vi": "Màu sắc"
+    },
+    "description": {
+      "en": "Name the colors all around you.",
+      "vi": "Gọi tên các màu sắc xung quanh em."
+    }
+  },
+  {
+    "slug": "numbers",
+    "order": 3,
+    "icon": "🔢",
+    "accent": "#3B82F6",
+    "tint": "#DBEAFE",
+    "level": "beginner",
+    "name": {
+      "en": "Numbers",
+      "vi": "Số đếm"
+    },
+    "description": {
+      "en": "Count from 0 to 1000.",
+      "vi": "Đếm từ 0 đến 1000."
+    }
+  },
+  {
+    "slug": "fruits",
+    "order": 4,
+    "icon": "🍎",
+    "accent": "#EF4444",
+    "tint": "#FEE2E2",
+    "level": "beginner",
+    "name": {
+      "en": "Fruits",
+      "vi": "Trái cây"
+    },
+    "description": {
+      "en": "Sweet, sour and juicy fruits.",
+      "vi": "Các loại quả ngọt, chua và mọng nước."
+    }
+  },
+  {
+    "slug": "vegetables",
+    "order": 5,
+    "icon": "🥕",
+    "accent": "#16A34A",
+    "tint": "#DCFCE7",
+    "level": "beginner",
+    "name": {
+      "en": "Vegetables",
+      "vi": "Rau củ"
+    },
+    "description": {
+      "en": "Healthy vegetables.",
+      "vi": "Rau, củ, quả tốt cho sức khỏe."
+    }
+  },
+  {
+    "slug": "food-drinks",
+    "order": 6,
+    "icon": "🍜",
+    "accent": "#F97316",
+    "tint": "#FFEDD5",
+    "level": "beginner",
+    "name": {
+      "en": "Food & Drinks",
+      "vi": "Đồ ăn & Đồ uống"
+    },
+    "description": {
+      "en": "What we eat and drink every day.",
+      "vi": "Những món ăn, đồ uống hằng ngày."
+    }
+  },
+  {
+    "slug": "family",
+    "order": 7,
+    "icon": "👪",
+    "accent": "#8B5CF6",
+    "tint": "#EDE9FE",
+    "level": "beginner",
+    "name": {
+      "en": "Family",
+      "vi": "Gia đình"
+    },
+    "description": {
+      "en": "Talk about the people you love.",
+      "vi": "Nói về những người thân yêu."
+    }
+  },
+  {
+    "slug": "body-parts",
+    "order": 8,
+    "icon": "✋",
+    "accent": "#14B8A6",
+    "tint": "#CCFBF1",
+    "level": "beginner",
+    "name": {
+      "en": "Body Parts",
+      "vi": "Bộ phận cơ thể"
+    },
+    "description": {
+      "en": "Head, shoulders, knees and toes!",
+      "vi": "Đầu, vai, đầu gối và ngón chân!"
+    }
+  },
+  {
+    "slug": "clothes",
+    "order": 9,
+    "icon": "👕",
+    "accent": "#DB2777",
+    "tint": "#FCE7F3",
+    "level": "beginner",
+    "name": {
+      "en": "Clothes",
+      "vi": "Quần áo"
+    },
+    "description": {
+      "en": "Clothes, shoes and accessories.",
+      "vi": "Quần áo, giày dép và phụ kiện."
+    }
+  },
+  {
+    "slug": "toys",
+    "order": 10,
+    "icon": "🧸",
+    "accent": "#F59E0B",
+    "tint": "#FEF3C7",
+    "level": "beginner",
+    "name": {
+      "en": "Toys",
+      "vi": "Đồ chơi"
+    },
+    "description": {
+      "en": "Your favorite toys.",
+      "vi": "Những món đồ chơi em yêu thích."
+    }
+  },
+  {
+    "slug": "school",
+    "order": 11,
+    "icon": "🎒",
+    "accent": "#0EA5E9",
+    "tint": "#E0F2FE",
+    "level": "beginner",
+    "name": {
+      "en": "School",
+      "vi": "Trường học"
+    },
+    "description": {
+      "en": "Things, subjects and people at school.",
+      "vi": "Đồ dùng, môn học và lớp học."
+    }
+  },
+  {
+    "slug": "home",
+    "order": 12,
+    "icon": "🏠",
+    "accent": "#0D9488",
+    "tint": "#CCFBF1",
+    "level": "beginner",
+    "name": {
+      "en": "Home",
+      "vi": "Ngôi nhà"
+    },
+    "description": {
+      "en": "Rooms and things at home.",
+      "vi": "Các phòng và đồ vật trong nhà."
+    }
+  },
+  {
+    "slug": "daily-activities",
+    "order": 13,
+    "icon": "⏰",
+    "accent": "#6366F1",
+    "tint": "#E0E7FF",
+    "level": "beginner",
+    "name": {
+      "en": "Daily Activities",
+      "vi": "Hoạt động hằng ngày"
+    },
+    "description": {
+      "en": "Things you do every day.",
+      "vi": "Những việc em làm mỗi ngày."
+    }
+  },
+  {
+    "slug": "wild-animals",
+    "order": 14,
+    "icon": "🦒",
+    "accent": "#CA8A04",
+    "tint": "#FEF9C3",
+    "level": "beginner",
+    "name": {
+      "en": "Wild Animals",
+      "vi": "Động vật hoang dã"
+    },
+    "description": {
+      "en": "Animals of the jungle and the zoo.",
+      "vi": "Các con vật trong rừng và sở thú."
+    }
+  },
+  {
+    "slug": "sea-animals",
+    "order": 15,
+    "icon": "🐬",
+    "accent": "#0284C7",
+    "tint": "#E0F2FE",
+    "level": "beginner",
+    "name": {
+      "en": "Sea Animals",
+      "vi": "Sinh vật biển"
+    },
+    "description": {
+      "en": "Explore life under the sea.",
+      "vi": "Khám phá thế giới dưới đại dương."
+    }
+  },
+  {
+    "slug": "insects",
+    "order": 16,
+    "icon": "🐞",
+    "accent": "#65A30D",
+    "tint": "#ECFCCB",
+    "level": "beginner",
+    "name": {
+      "en": "Bugs & Insects",
+      "vi": "Côn trùng"
+    },
+    "description": {
+      "en": "Little creatures all around us.",
+      "vi": "Những con vật nhỏ bé quanh ta."
+    }
+  },
+  {
+    "slug": "nature",
+    "order": 17,
+    "icon": "🌳",
+    "accent": "#22C55E",
+    "tint": "#DCFCE7",
+    "level": "beginner",
+    "name": {
+      "en": "Nature",
+      "vi": "Thiên nhiên"
+    },
+    "description": {
+      "en": "Trees, mountains, sea and sky.",
+      "vi": "Cây cối, núi, biển và bầu trời."
+    }
+  },
+  {
+    "slug": "weather",
+    "order": 18,
+    "icon": "⛅",
+    "accent": "#0EA5E9",
+    "tint": "#E0F2FE",
+    "level": "beginner",
+    "name": {
+      "en": "Weather & Seasons",
+      "vi": "Thời tiết & Mùa"
+    },
+    "description": {
+      "en": "Sun, rain, wind and the four seasons.",
+      "vi": "Nắng, mưa, gió và bốn mùa."
+    }
+  },
+  {
+    "slug": "shapes",
+    "order": 19,
+    "icon": "🔷",
+    "accent": "#7C3AED",
+    "tint": "#EDE9FE",
+    "level": "beginner",
+    "name": {
+      "en": "Shapes",
+      "vi": "Hình khối"
+    },
+    "description": {
+      "en": "Circles, squares, triangles…",
+      "vi": "Hình tròn, vuông, tam giác…"
+    }
+  },
+  {
+    "slug": "transport",
+    "order": 20,
+    "icon": "🚌",
+    "accent": "#EA580C",
+    "tint": "#FFEDD5",
+    "level": "beginner",
+    "name": {
+      "en": "Transport",
+      "vi": "Phương tiện giao thông"
+    },
+    "description": {
+      "en": "Cars, boats and planes.",
+      "vi": "Xe cộ, tàu thuyền và máy bay."
+    }
+  },
+  {
+    "slug": "jobs",
+    "order": 21,
+    "icon": "👩‍⚕️",
+    "accent": "#2563EB",
+    "tint": "#DBEAFE",
+    "level": "elementary",
+    "name": {
+      "en": "Jobs",
+      "vi": "Nghề nghiệp"
+    },
+    "description": {
+      "en": "What do people do?",
+      "vi": "Mọi người làm nghề gì?"
+    }
+  },
+  {
+    "slug": "places",
+    "order": 22,
+    "icon": "🏙️",
+    "accent": "#9333EA",
+    "tint": "#F3E8FF",
+    "level": "elementary",
+    "name": {
+      "en": "Places in Town",
+      "vi": "Địa điểm"
+    },
+    "description": {
+      "en": "Places in the city and the countryside.",
+      "vi": "Những nơi trong thành phố và làng quê."
+    }
+  },
+  {
+    "slug": "sports",
+    "order": 23,
+    "icon": "🏀",
+    "accent": "#EF4444",
+    "tint": "#FEE2E2",
+    "level": "elementary",
+    "name": {
+      "en": "Sports & Hobbies",
+      "vi": "Thể thao & Sở thích"
+    },
+    "description": {
+      "en": "Sports and free-time activities.",
+      "vi": "Các môn thể thao và sở thích."
+    }
+  },
+  {
+    "slug": "feelings",
+    "order": 24,
+    "icon": "😊",
+    "accent": "#F59E0B",
+    "tint": "#FEF3C7",
+    "level": "elementary",
+    "name": {
+      "en": "Feelings",
+      "vi": "Cảm xúc"
+    },
+    "description": {
+      "en": "Talk about how you feel.",
+      "vi": "Nói về cảm xúc của em."
+    }
+  },
+  {
+    "slug": "adjectives",
+    "order": 25,
+    "icon": "🔍",
+    "accent": "#0891B2",
+    "tint": "#CFFAFE",
+    "level": "elementary",
+    "name": {
+      "en": "Describing Words",
+      "vi": "Từ miêu tả"
+    },
+    "description": {
+      "en": "Adjectives and opposites.",
+      "vi": "Tính từ và các cặp từ trái nghĩa."
+    }
+  },
+  {
+    "slug": "actions",
+    "order": 26,
+    "icon": "🏃",
+    "accent": "#16A34A",
+    "tint": "#DCFCE7",
+    "level": "elementary",
+    "name": {
+      "en": "Action Verbs",
+      "vi": "Hành động"
+    },
+    "description": {
+      "en": "Verbs for things we do.",
+      "vi": "Các động từ chỉ hành động."
+    }
+  },
+  {
+    "slug": "time",
+    "order": 27,
+    "icon": "📅",
+    "accent": "#4F46E5",
+    "tint": "#E0E7FF",
+    "level": "elementary",
+    "name": {
+      "en": "Time & Calendar",
+      "vi": "Thời gian"
+    },
+    "description": {
+      "en": "Days, months and times of day.",
+      "vi": "Thứ, tháng và các buổi trong ngày."
+    }
+  },
+  {
+    "slug": "health",
+    "order": 28,
+    "icon": "🩺",
+    "accent": "#DC2626",
+    "tint": "#FEE2E2",
+    "level": "elementary",
+    "name": {
+      "en": "Health",
+      "vi": "Sức khỏe"
+    },
+    "description": {
+      "en": "Feeling ill and staying healthy.",
+      "vi": "Ốm đau, thuốc men và giữ gìn sức khỏe."
+    }
+  },
+  {
+    "slug": "music-art",
+    "order": 29,
+    "icon": "🎵",
+    "accent": "#C026D3",
+    "tint": "#FAE8FF",
+    "level": "elementary",
+    "name": {
+      "en": "Music & Art",
+      "vi": "Âm nhạc & Nghệ thuật"
+    },
+    "description": {
+      "en": "Instruments, songs and art.",
+      "vi": "Nhạc cụ, bài hát và hội họa."
+    }
+  },
+  {
+    "slug": "fairy-tales",
+    "order": 30,
+    "icon": "🧚",
+    "accent": "#DB2777",
+    "tint": "#FCE7F3",
+    "level": "elementary",
+    "name": {
+      "en": "Fairy Tales",
+      "vi": "Truyện cổ tích"
+    },
+    "description": {
+      "en": "Dragons, fairies, witches and treasure.",
+      "vi": "Rồng, tiên, phù thủy và kho báu."
+    }
+  },
+  {
+    "slug": "kitchen",
+    "order": 31,
+    "icon": "🍳",
+    "accent": "#EA580C",
+    "tint": "#FFEDD5",
+    "level": "intermediate",
+    "name": {
+      "en": "Kitchen & Cooking",
+      "vi": "Nhà bếp & Nấu ăn"
+    },
+    "description": {
+      "en": "Kitchen things and cooking words.",
+      "vi": "Dụng cụ nhà bếp và cách nấu ăn."
+    }
+  },
+  {
+    "slug": "celebrations",
+    "order": 32,
+    "icon": "🎉",
+    "accent": "#E11D48",
+    "tint": "#FFE4E6",
+    "level": "intermediate",
+    "name": {
+      "en": "Celebrations",
+      "vi": "Lễ hội"
+    },
+    "description": {
+      "en": "Tet, Mid-Autumn, birthdays and holidays.",
+      "vi": "Tết, Trung thu, sinh nhật và các ngày lễ."
+    }
+  },
+  {
+    "slug": "technology",
+    "order": 33,
+    "icon": "💻",
+    "accent": "#475569",
+    "tint": "#F1F5F9",
+    "level": "intermediate",
+    "name": {
+      "en": "Technology",
+      "vi": "Công nghệ"
+    },
+    "description": {
+      "en": "Computers, phones and the internet.",
+      "vi": "Máy tính, điện thoại và Internet."
+    }
+  },
+  {
+    "slug": "space",
+    "order": 34,
+    "icon": "🚀",
+    "accent": "#1E40AF",
+    "tint": "#DBEAFE",
+    "level": "intermediate",
+    "name": {
+      "en": "Space",
+      "vi": "Vũ trụ"
+    },
+    "description": {
+      "en": "Planets, rockets and stars.",
+      "vi": "Hành tinh, tên lửa và các vì sao."
+    }
+  },
+  {
+    "slug": "countries",
+    "order": 35,
+    "icon": "🌏",
+    "accent": "#059669",
+    "tint": "#D1FAE5",
+    "level": "intermediate",
+    "name": {
+      "en": "Countries",
+      "vi": "Quốc gia"
+    },
+    "description": {
+      "en": "Countries around the world.",
+      "vi": "Các đất nước trên thế giới."
+    }
+  },
+  {
+    "slug": "environment",
+    "order": 36,
+    "icon": "♻️",
+    "accent": "#15803D",
+    "tint": "#DCFCE7",
+    "level": "intermediate",
+    "name": {
+      "en": "Environment",
+      "vi": "Môi trường"
+    },
+    "description": {
+      "en": "Taking care of our planet.",
+      "vi": "Bảo vệ Trái Đất của chúng ta."
+    }
+  }
 ]

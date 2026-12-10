@@ -1,0 +1,464 @@
+[
+  {
+    "id": "doctor-001",
+    "english": "Doctor",
+    "vietnamese": "Bác sĩ",
+    "phonetic": "/ˈdɑːktɚ/",
+    "example": "The doctor helps sick people.",
+    "exampleTranslation": "Bác sĩ giúp đỡ người bệnh.",
+    "image": "/images/vocabulary/jobs/doctor.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👨‍⚕️"
+    }
+  },
+  {
+    "id": "nurse-002",
+    "english": "Nurse",
+    "vietnamese": "Y tá",
+    "phonetic": "/nɝːs/",
+    "example": "The nurse works in a hospital.",
+    "exampleTranslation": "Cô y tá làm việc ở bệnh viện.",
+    "image": "/images/vocabulary/jobs/nurse.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👩‍⚕️"
+    }
+  },
+  {
+    "id": "farmer-003",
+    "english": "Farmer",
+    "vietnamese": "Nông dân",
+    "phonetic": "/ˈfɑːrmɚ/",
+    "example": "The farmer grows rice.",
+    "exampleTranslation": "Bác nông dân trồng lúa.",
+    "image": "/images/vocabulary/jobs/farmer.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🌾"
+    }
+  },
+  {
+    "id": "chef-004",
+    "english": "Chef",
+    "vietnamese": "Đầu bếp",
+    "phonetic": "/ʃef/",
+    "example": "The chef cooks delicious food.",
+    "exampleTranslation": "Đầu bếp nấu món ăn ngon.",
+    "image": "/images/vocabulary/jobs/chef.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🍳"
+    }
+  },
+  {
+    "id": "police-officer-005",
+    "english": "Police officer",
+    "vietnamese": "Cảnh sát",
+    "phonetic": "/pəˈliːs ˌɔːfɪsɚ/",
+    "example": "The police officer helps us cross the road.",
+    "exampleTranslation": "Chú cảnh sát giúp chúng tôi qua đường.",
+    "image": "/images/vocabulary/jobs/police-officer.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👮"
+    }
+  },
+  {
+    "id": "firefighter-006",
+    "english": "Firefighter",
+    "vietnamese": "Lính cứu hỏa",
+    "phonetic": "/ˈfaɪɚfaɪtɚ/",
+    "example": "The firefighter is very brave.",
+    "exampleTranslation": "Chú lính cứu hỏa rất dũng cảm.",
+    "image": "/images/vocabulary/jobs/firefighter.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🚒"
+    }
+  },
+  {
+    "id": "pilot-007",
+    "english": "Pilot",
+    "vietnamese": "Phi công",
+    "phonetic": "/ˈpaɪlət/",
+    "example": "The pilot flies the plane.",
+    "exampleTranslation": "Phi công lái máy bay.",
+    "image": "/images/vocabulary/jobs/pilot.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍✈️"
+    }
+  },
+  {
+    "id": "astronaut-008",
+    "english": "Astronaut",
+    "vietnamese": "Phi hành gia",
+    "phonetic": "/ˈæstrənɔːt/",
+    "example": "The astronaut goes to space.",
+    "exampleTranslation": "Phi hành gia bay vào vũ trụ.",
+    "image": "/images/vocabulary/jobs/astronaut.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🚀"
+    }
+  },
+  {
+    "id": "singer-009",
+    "english": "Singer",
+    "vietnamese": "Ca sĩ",
+    "phonetic": "/ˈsɪŋɚ/",
+    "example": "She is a famous singer.",
+    "exampleTranslation": "Cô ấy là một ca sĩ nổi tiếng.",
+    "image": "/images/vocabulary/jobs/singer.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🎤"
+    }
+  },
+  {
+    "id": "artist-010",
+    "english": "Artist",
+    "vietnamese": "Họa sĩ",
+    "phonetic": "/ˈɑːrtɪst/",
+    "example": "The artist paints a picture.",
+    "exampleTranslation": "Họa sĩ vẽ một bức tranh.",
+    "image": "/images/vocabulary/jobs/artist.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🎨"
+    }
+  },
+  {
+    "id": "scientist-011",
+    "english": "Scientist",
+    "vietnamese": "Nhà khoa học",
+    "phonetic": "/ˈsaɪəntɪst/",
+    "example": "The scientist works in a lab.",
+    "exampleTranslation": "Nhà khoa học làm việc trong phòng thí nghiệm.",
+    "image": "/images/vocabulary/jobs/scientist.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🔬"
+    }
+  },
+  {
+    "id": "mechanic-012",
+    "english": "Mechanic",
+    "vietnamese": "Thợ sửa xe",
+    "phonetic": "/məˈkænɪk/",
+    "example": "The mechanic fixes cars.",
+    "exampleTranslation": "Thợ sửa xe sửa ô tô.",
+    "image": "/images/vocabulary/jobs/mechanic.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🔧"
+    }
+  },
+  {
+    "id": "factory-worker-013",
+    "english": "Factory worker",
+    "vietnamese": "Công nhân",
+    "phonetic": "/ˈfæktri ˌwɝːkɚ/",
+    "example": "My uncle is a factory worker.",
+    "exampleTranslation": "Chú tôi là công nhân nhà máy.",
+    "image": "/images/vocabulary/jobs/factory-worker.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍🏭"
+    }
+  },
+  {
+    "id": "office-worker-014",
+    "english": "Office worker",
+    "vietnamese": "Nhân viên văn phòng",
+    "phonetic": "/ˈɔːfɪs ˌwɝːkɚ/",
+    "example": "My mom is an office worker.",
+    "exampleTranslation": "Mẹ tôi là nhân viên văn phòng.",
+    "image": "/images/vocabulary/jobs/office-worker.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍💼"
+    }
+  },
+  {
+    "id": "programmer-015",
+    "english": "Programmer",
+    "vietnamese": "Lập trình viên",
+    "phonetic": "/ˈproʊɡræmɚ/",
+    "example": "The programmer makes apps.",
+    "exampleTranslation": "Lập trình viên làm ra các ứng dụng.",
+    "image": "/images/vocabulary/jobs/programmer.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍💻"
+    }
+  },
+  {
+    "id": "judge-016",
+    "english": "Judge",
+    "vietnamese": "Thẩm phán",
+    "phonetic": "/dʒʌdʒ/",
+    "example": "The judge works in a court.",
+    "exampleTranslation": "Thẩm phán làm việc ở tòa án.",
+    "image": "/images/vocabulary/jobs/judge.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🧑‍⚖️"
+    }
+  },
+  {
+    "id": "builder-017",
+    "english": "Builder",
+    "vietnamese": "Thợ xây",
+    "phonetic": "/ˈbɪldɚ/",
+    "example": "The builder builds houses.",
+    "exampleTranslation": "Thợ xây xây nhà.",
+    "image": "/images/vocabulary/jobs/builder.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👷"
+    }
+  },
+  {
+    "id": "detective-018",
+    "english": "Detective",
+    "vietnamese": "Thám tử",
+    "phonetic": "/dɪˈtektɪv/",
+    "example": "The detective finds clues.",
+    "exampleTranslation": "Thám tử tìm ra manh mối.",
+    "image": "/images/vocabulary/jobs/detective.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🕵️"
+    }
+  },
+  {
+    "id": "guard-019",
+    "english": "Guard",
+    "vietnamese": "Người bảo vệ",
+    "phonetic": "/ɡɑːrd/",
+    "example": "The guard stands at the gate.",
+    "exampleTranslation": "Người bảo vệ đứng ở cổng.",
+    "image": "/images/vocabulary/jobs/guard.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "💂"
+    }
+  },
+  {
+    "id": "king-020",
+    "english": "King",
+    "vietnamese": "Nhà vua",
+    "phonetic": "/kɪŋ/",
+    "example": "The king lives in a castle.",
+    "exampleTranslation": "Nhà vua sống trong lâu đài.",
+    "image": "/images/vocabulary/jobs/king.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👑"
+    }
+  },
+  {
+    "id": "queen-021",
+    "english": "Queen",
+    "vietnamese": "Nữ hoàng",
+    "phonetic": "/kwiːn/",
+    "example": "The queen wears a beautiful dress.",
+    "exampleTranslation": "Nữ hoàng mặc một chiếc váy đẹp.",
+    "image": "/images/vocabulary/jobs/queen.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "👑👩"
+    }
+  },
+  {
+    "id": "dentist-022",
+    "english": "Dentist",
+    "vietnamese": "Nha sĩ",
+    "phonetic": "/ˈdentɪst/",
+    "example": "The dentist checks my teeth.",
+    "exampleTranslation": "Nha sĩ khám răng cho tôi.",
+    "image": "/images/vocabulary/jobs/dentist.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🦷🧑‍⚕️"
+    }
+  },
+  {
+    "id": "vet-023",
+    "english": "Vet",
+    "vietnamese": "Bác sĩ thú y",
+    "phonetic": "/vet/",
+    "example": "The vet helps sick animals.",
+    "exampleTranslation": "Bác sĩ thú y chữa bệnh cho các con vật.",
+    "image": "/images/vocabulary/jobs/vet.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🐶🩺"
+    }
+  },
+  {
+    "id": "postman-024",
+    "english": "Postman",
+    "vietnamese": "Người đưa thư",
+    "phonetic": "/ˈpoʊstmən/",
+    "example": "The postman brings letters.",
+    "exampleTranslation": "Người đưa thư mang thư đến.",
+    "image": "/images/vocabulary/jobs/postman.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "📮"
+    }
+  },
+  {
+    "id": "driver-025",
+    "english": "Driver",
+    "vietnamese": "Tài xế",
+    "phonetic": "/ˈdraɪvɚ/",
+    "example": "The bus driver is friendly.",
+    "exampleTranslation": "Bác tài xế xe buýt rất thân thiện.",
+    "image": "/images/vocabulary/jobs/driver.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🚘"
+    }
+  },
+  {
+    "id": "photographer-026",
+    "english": "Photographer",
+    "vietnamese": "Nhiếp ảnh gia",
+    "phonetic": "/fəˈtɑːɡrəfɚ/",
+    "example": "The photographer takes photos.",
+    "exampleTranslation": "Nhiếp ảnh gia chụp ảnh.",
+    "image": "/images/vocabulary/jobs/photographer.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "📸"
+    }
+  },
+  {
+    "id": "baker-027",
+    "english": "Baker",
+    "vietnamese": "Thợ làm bánh",
+    "phonetic": "/ˈbeɪkɚ/",
+    "example": "The baker makes bread.",
+    "exampleTranslation": "Thợ làm bánh làm bánh mì.",
+    "image": "/images/vocabulary/jobs/baker.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🥖"
+    }
+  },
+  {
+    "id": "fisherman-028",
+    "english": "Fisherman",
+    "vietnamese": "Ngư dân",
+    "phonetic": "/ˈfɪʃɚmən/",
+    "example": "The fisherman catches fish.",
+    "exampleTranslation": "Ngư dân bắt cá.",
+    "image": "/images/vocabulary/jobs/fisherman.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🎣"
+    }
+  },
+  {
+    "id": "shopkeeper-029",
+    "english": "Shopkeeper",
+    "vietnamese": "Người bán hàng",
+    "phonetic": "/ˈʃɑːpkiːpɚ/",
+    "example": "The shopkeeper is kind.",
+    "exampleTranslation": "Người bán hàng rất tốt bụng.",
+    "image": "/images/vocabulary/jobs/shopkeeper.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "💁"
+    }
+  },
+  {
+    "id": "barber-030",
+    "english": "Barber",
+    "vietnamese": "Thợ cắt tóc",
+    "phonetic": "/ˈbɑːrbɚ/",
+    "example": "The barber cuts my hair.",
+    "exampleTranslation": "Thợ cắt tóc cắt tóc cho tôi.",
+    "image": "/images/vocabulary/jobs/barber.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "💈"
+    }
+  },
+  {
+    "id": "magician-031",
+    "english": "Magician",
+    "vietnamese": "Ảo thuật gia",
+    "phonetic": "/məˈdʒɪʃn/",
+    "example": "The magician does magic tricks.",
+    "exampleTranslation": "Ảo thuật gia làm trò ảo thuật.",
+    "image": "/images/vocabulary/jobs/magician.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🎩"
+    }
+  },
+  {
+    "id": "clown-032",
+    "english": "Clown",
+    "vietnamese": "Chú hề",
+    "phonetic": "/klaʊn/",
+    "example": "The clown makes us laugh.",
+    "exampleTranslation": "Chú hề làm chúng tôi cười.",
+    "image": "/images/vocabulary/jobs/clown.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "🤡"
+    }
+  },
+  {
+    "id": "job-033",
+    "english": "Job",
+    "vietnamese": "Nghề nghiệp, công việc",
+    "phonetic": "/dʒɑːb/",
+    "example": "What is your dad's job?",
+    "exampleTranslation": "Bố bạn làm nghề gì?",
+    "image": "/images/vocabulary/jobs/job.svg",
+    "category": "jobs",
+    "art": {
+      "type": "emoji",
+      "value": "💼"
+    }
+  }
+]

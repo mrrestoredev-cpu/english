@@ -166,5 +166,271 @@
       "type": "emoji",
       "value": "🍃"
     }
+  },
+  {
+    "id": "grass-013",
+    "english": "Grass",
+    "vietnamese": "Cỏ",
+    "phonetic": "/ɡræs/",
+    "example": "The grass is green.",
+    "exampleTranslation": "Cỏ màu xanh.",
+    "image": "/images/vocabulary/nature/grass.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌿"
+    }
+  },
+  {
+    "id": "sky-014",
+    "english": "Sky",
+    "vietnamese": "Bầu trời",
+    "phonetic": "/skaɪ/",
+    "example": "Birds fly in the sky.",
+    "exampleTranslation": "Chim bay trên bầu trời.",
+    "image": "/images/vocabulary/nature/sky.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌤️"
+    }
+  },
+  {
+    "id": "forest-015",
+    "english": "Forest",
+    "vietnamese": "Khu rừng",
+    "phonetic": "/ˈfɔːrɪst/",
+    "example": "Many animals live in the forest.",
+    "exampleTranslation": "Nhiều loài vật sống trong rừng.",
+    "image": "/images/vocabulary/nature/forest.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌲"
+    }
+  },
+  {
+    "id": "beach-016",
+    "english": "Beach",
+    "vietnamese": "Bãi biển",
+    "phonetic": "/biːtʃ/",
+    "example": "We play on the beach.",
+    "exampleTranslation": "Chúng tôi chơi trên bãi biển.",
+    "image": "/images/vocabulary/nature/beach.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🏖️"
+    }
+  },
+  {
+    "id": "island-017",
+    "english": "Island",
+    "vietnamese": "Hòn đảo",
+    "phonetic": "/ˈaɪlənd/",
+    "example": "Phu Quoc is a big island.",
+    "exampleTranslation": "Phú Quốc là một hòn đảo lớn.",
+    "image": "/images/vocabulary/nature/island.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🏝️"
+    }
+  },
+  {
+    "id": "volcano-018",
+    "english": "Volcano",
+    "vietnamese": "Núi lửa",
+    "phonetic": "/vɑːlˈkeɪnoʊ/",
+    "example": "The volcano is very hot.",
+    "exampleTranslation": "Núi lửa rất nóng.",
+    "image": "/images/vocabulary/nature/volcano.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌋"
+    }
+  },
+  {
+    "id": "desert-019",
+    "english": "Desert",
+    "vietnamese": "Sa mạc",
+    "phonetic": "/ˈdezɚt/",
+    "example": "It is hot and dry in the desert.",
+    "exampleTranslation": "Trong sa mạc rất nóng và khô.",
+    "image": "/images/vocabulary/nature/desert.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🏜️"
+    }
+  },
+  {
+    "id": "rock-020",
+    "english": "Rock",
+    "vietnamese": "Hòn đá",
+    "phonetic": "/rɑːk/",
+    "example": "The frog sits on a rock.",
+    "exampleTranslation": "Con ếch ngồi trên một hòn đá.",
+    "image": "/images/vocabulary/nature/rock.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🪨"
+    }
+  },
+  {
+    "id": "field-021",
+    "english": "Field",
+    "vietnamese": "Cánh đồng",
+    "phonetic": "/fiːld/",
+    "example": "The rice field is green.",
+    "exampleTranslation": "Cánh đồng lúa xanh mướt.",
+    "image": "/images/vocabulary/nature/field.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌾"
+    }
+  },
+  {
+    "id": "rose-022",
+    "english": "Rose",
+    "vietnamese": "Hoa hồng",
+    "phonetic": "/roʊz/",
+    "example": "The rose smells sweet.",
+    "exampleTranslation": "Bông hoa hồng có mùi thơm ngọt ngào.",
+    "image": "/images/vocabulary/nature/rose.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌹"
+    }
+  },
+  {
+    "id": "sunflower-023",
+    "english": "Sunflower",
+    "vietnamese": "Hoa hướng dương",
+    "phonetic": "/ˈsʌnflaʊɚ/",
+    "example": "Sunflowers are tall and yellow.",
+    "exampleTranslation": "Hoa hướng dương cao và màu vàng.",
+    "image": "/images/vocabulary/nature/sunflower.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌻"
+    }
+  },
+  {
+    "id": "palm-tree-024",
+    "english": "Palm tree",
+    "vietnamese": "Cây dừa, cây cọ",
+    "phonetic": "/ˈpɑːm triː/",
+    "example": "There is a palm tree on the beach.",
+    "exampleTranslation": "Có một cây dừa trên bãi biển.",
+    "image": "/images/vocabulary/nature/palm-tree.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌴"
+    }
+  },
+  {
+    "id": "cactus-025",
+    "english": "Cactus",
+    "vietnamese": "Cây xương rồng",
+    "phonetic": "/ˈkæktəs/",
+    "example": "A cactus does not need much water.",
+    "exampleTranslation": "Cây xương rồng không cần nhiều nước.",
+    "image": "/images/vocabulary/nature/cactus.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌵"
+    }
+  },
+  {
+    "id": "mushroom-026",
+    "english": "Mushroom",
+    "vietnamese": "Cây nấm",
+    "phonetic": "/ˈmʌʃruːm/",
+    "example": "There is a mushroom under the tree.",
+    "exampleTranslation": "Có một cây nấm dưới gốc cây.",
+    "image": "/images/vocabulary/nature/mushroom.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🍄"
+    }
+  },
+  {
+    "id": "seed-027",
+    "english": "Seed",
+    "vietnamese": "Hạt giống",
+    "phonetic": "/siːd/",
+    "example": "I plant a seed.",
+    "exampleTranslation": "Tôi gieo một hạt giống.",
+    "image": "/images/vocabulary/nature/seed.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌱"
+    }
+  },
+  {
+    "id": "plant-028",
+    "english": "Plant",
+    "vietnamese": "Cây trồng",
+    "phonetic": "/plænt/",
+    "example": "Plants need water and sun.",
+    "exampleTranslation": "Cây cần nước và ánh nắng.",
+    "image": "/images/vocabulary/nature/plant.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🪴"
+    }
+  },
+  {
+    "id": "garden-029",
+    "english": "Garden",
+    "vietnamese": "Khu vườn",
+    "phonetic": "/ˈɡɑːrdn/",
+    "example": "Grandma has a beautiful garden.",
+    "exampleTranslation": "Bà có một khu vườn rất đẹp.",
+    "image": "/images/vocabulary/nature/garden.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌼"
+    }
+  },
+  {
+    "id": "tulip-030",
+    "english": "Tulip",
+    "vietnamese": "Hoa tulip",
+    "phonetic": "/ˈtuːlɪp/",
+    "example": "The tulip is red.",
+    "exampleTranslation": "Bông hoa tulip màu đỏ.",
+    "image": "/images/vocabulary/nature/tulip.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🌷"
+    }
+  },
+  {
+    "id": "nature-031",
+    "english": "Nature",
+    "vietnamese": "Thiên nhiên",
+    "phonetic": "/ˈneɪtʃɚ/",
+    "example": "We love nature.",
+    "exampleTranslation": "Chúng tôi yêu thiên nhiên.",
+    "image": "/images/vocabulary/nature/nature.svg",
+    "category": "nature",
+    "art": {
+      "type": "emoji",
+      "value": "🏕️"
+    }
   }
 ]

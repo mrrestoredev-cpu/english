@@ -138,5 +138,61 @@
       "type": "swatch",
       "value": "#92400E"
     }
+  },
+  {
+    "id": "grey-011",
+    "english": "Grey",
+    "vietnamese": "Màu xám",
+    "phonetic": "/ɡreɪ/",
+    "example": "The elephant is grey.",
+    "exampleTranslation": "Con voi màu xám.",
+    "image": "/images/vocabulary/colors/grey.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#9CA3AF"
+    }
+  },
+  {
+    "id": "gold-012",
+    "english": "Gold",
+    "vietnamese": "Màu vàng kim",
+    "phonetic": "/ɡoʊld/",
+    "example": "She has a gold medal.",
+    "exampleTranslation": "Cô ấy có một huy chương vàng.",
+    "image": "/images/vocabulary/colors/gold.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#EAB308"
+    }
+  },
+  {
+    "id": "silver-013",
+    "english": "Silver",
+    "vietnamese": "Màu bạc",
+    "phonetic": "/ˈsɪlvɚ/",
+    "example": "The spoon is silver.",
+    "exampleTranslation": "Cái thìa màu bạc.",
+    "image": "/images/vocabulary/colors/silver.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#CBD5E1"
+    }
+  },
+  {
+    "id": "turquoise-014",
+    "english": "Turquoise",
+    "vietnamese": "Màu xanh ngọc",
+    "phonetic": "/ˈtɝːkwɔɪz/",
+    "example": "The sea is turquoise.",
+    "exampleTranslation": "Biển có màu xanh ngọc.",
+    "image": "/images/vocabulary/colors/turquoise.svg",
+    "category": "colors",
+    "art": {
+      "type": "swatch",
+      "value": "#14B8A6"
+    }
   }
 ]

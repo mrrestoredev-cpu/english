@@ -1,0 +1,226 @@
+[
+  {
+    "id": "dolphin-001",
+    "english": "Dolphin",
+    "vietnamese": "Cá heo",
+    "phonetic": "/ˈdɑːlfɪn/",
+    "example": "Dolphins are very smart.",
+    "exampleTranslation": "Cá heo rất thông minh.",
+    "image": "/images/vocabulary/sea-animals/dolphin.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐬"
+    }
+  },
+  {
+    "id": "whale-002",
+    "english": "Whale",
+    "vietnamese": "Cá voi",
+    "phonetic": "/weɪl/",
+    "example": "The whale is very big.",
+    "exampleTranslation": "Con cá voi rất to.",
+    "image": "/images/vocabulary/sea-animals/whale.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐳"
+    }
+  },
+  {
+    "id": "shark-003",
+    "english": "Shark",
+    "vietnamese": "Cá mập",
+    "phonetic": "/ʃɑːrk/",
+    "example": "The shark has sharp teeth.",
+    "exampleTranslation": "Cá mập có hàm răng sắc nhọn.",
+    "image": "/images/vocabulary/sea-animals/shark.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦈"
+    }
+  },
+  {
+    "id": "octopus-004",
+    "english": "Octopus",
+    "vietnamese": "Bạch tuộc",
+    "phonetic": "/ˈɑːktəpəs/",
+    "example": "An octopus has eight arms.",
+    "exampleTranslation": "Con bạch tuộc có tám xúc tu.",
+    "image": "/images/vocabulary/sea-animals/octopus.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐙"
+    }
+  },
+  {
+    "id": "crab-005",
+    "english": "Crab",
+    "vietnamese": "Con cua",
+    "phonetic": "/kræb/",
+    "example": "The crab walks sideways.",
+    "exampleTranslation": "Con cua đi ngang.",
+    "image": "/images/vocabulary/sea-animals/crab.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦀"
+    }
+  },
+  {
+    "id": "seal-006",
+    "english": "Seal",
+    "vietnamese": "Hải cẩu",
+    "phonetic": "/siːl/",
+    "example": "The seal plays with a ball.",
+    "exampleTranslation": "Con hải cẩu chơi với quả bóng.",
+    "image": "/images/vocabulary/sea-animals/seal.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦭"
+    }
+  },
+  {
+    "id": "squid-007",
+    "english": "Squid",
+    "vietnamese": "Con mực",
+    "phonetic": "/skwɪd/",
+    "example": "The squid lives in the sea.",
+    "exampleTranslation": "Con mực sống ở biển.",
+    "image": "/images/vocabulary/sea-animals/squid.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦑"
+    }
+  },
+  {
+    "id": "lobster-008",
+    "english": "Lobster",
+    "vietnamese": "Tôm hùm",
+    "phonetic": "/ˈlɑːbstɚ/",
+    "example": "The lobster is red.",
+    "exampleTranslation": "Con tôm hùm màu đỏ.",
+    "image": "/images/vocabulary/sea-animals/lobster.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦞"
+    }
+  },
+  {
+    "id": "shell-009",
+    "english": "Shell",
+    "vietnamese": "Vỏ sò",
+    "phonetic": "/ʃel/",
+    "example": "I find a shell on the beach.",
+    "exampleTranslation": "Tôi tìm thấy một vỏ sò trên bãi biển.",
+    "image": "/images/vocabulary/sea-animals/shell.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐚"
+    }
+  },
+  {
+    "id": "tropical-fish-010",
+    "english": "Tropical fish",
+    "vietnamese": "Cá nhiệt đới",
+    "phonetic": "/ˈtrɑːpɪkl fɪʃ/",
+    "example": "Tropical fish are colorful.",
+    "exampleTranslation": "Cá nhiệt đới có nhiều màu sắc.",
+    "image": "/images/vocabulary/sea-animals/tropical-fish.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐠"
+    }
+  },
+  {
+    "id": "pufferfish-011",
+    "english": "Pufferfish",
+    "vietnamese": "Cá nóc",
+    "phonetic": "/ˈpʌfɚfɪʃ/",
+    "example": "The pufferfish can get very big.",
+    "exampleTranslation": "Cá nóc có thể phồng to lên.",
+    "image": "/images/vocabulary/sea-animals/pufferfish.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐡"
+    }
+  },
+  {
+    "id": "oyster-012",
+    "english": "Oyster",
+    "vietnamese": "Con hàu",
+    "phonetic": "/ˈɔɪstɚ/",
+    "example": "There is a pearl in the oyster.",
+    "exampleTranslation": "Có một viên ngọc trai trong con hàu.",
+    "image": "/images/vocabulary/sea-animals/oyster.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦪"
+    }
+  },
+  {
+    "id": "mermaid-013",
+    "english": "Mermaid",
+    "vietnamese": "Nàng tiên cá",
+    "phonetic": "/ˈmɝːmeɪd/",
+    "example": "The mermaid lives under the sea.",
+    "exampleTranslation": "Nàng tiên cá sống dưới biển.",
+    "image": "/images/vocabulary/sea-animals/mermaid.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🧜‍♀️"
+    }
+  },
+  {
+    "id": "sea-turtle-014",
+    "english": "Sea turtle",
+    "vietnamese": "Rùa biển",
+    "phonetic": "/ˈsiː ˌtɝːtl/",
+    "example": "The sea turtle swims far.",
+    "exampleTranslation": "Con rùa biển bơi rất xa.",
+    "image": "/images/vocabulary/sea-animals/sea-turtle.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐢🌊"
+    }
+  },
+  {
+    "id": "coral-015",
+    "english": "Coral",
+    "vietnamese": "San hô",
+    "phonetic": "/ˈkɔːrəl/",
+    "example": "Fish live near the coral.",
+    "exampleTranslation": "Cá sống gần rạn san hô.",
+    "image": "/images/vocabulary/sea-animals/coral.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🪸"
+    }
+  },
+  {
+    "id": "ocean-016",
+    "english": "Ocean",
+    "vietnamese": "Đại dương",
+    "phonetic": "/ˈoʊʃn/",
+    "example": "Whales live in the ocean.",
+    "exampleTranslation": "Cá voi sống ở đại dương.",
+    "image": "/images/vocabulary/sea-animals/ocean.svg",
+    "category": "sea-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🌊🐟"
+    }
+  }
+]

@@ -1,13 +1,13 @@
 /** Learning dashboard (/learning) – everything is computed from real LocalStorage data. */
 import type { CategorySlug, Localized, ProgressState } from '../types';
-import type { ClientWord } from '../data/vocabulary';
+import type { WordSummary as ClientWord } from '../data/vocabulary';
 import { bi, biLocalized, biText, escapeHtml, getLang, tr } from './i18n';
 import { getLastDays, getStreak, getTodayStats, loadProgress, PROGRESS_EVENT, resetProgress } from './progress';
 import { toast } from './toast';
+import { loadWords } from './words';
 
 interface DashData {
   categories: { slug: CategorySlug; name: Localized; icon: string; wordIds: string[] }[];
-  words: ClientWord[];
   grammar: { slug: string; pattern: string }[];
 }
 
@@ -28,7 +28,9 @@ export function initDashboard(): void {
   } catch {
     return;
   }
-  const wordById = new Map(data.words.map((w) => [w.id, w]));
+  // Word details (recent words, activity text) load lazily from /data/words.json.
+  const wordById = new Map<string, ClientWord>();
+  const validIds = new Set(data.categories.flatMap((c) => c.wordIds));
   const catBySlug = new Map(data.categories.map((c) => [c.slug, c]));
   const q = (sel: string) => document.querySelector<HTMLElement>(sel)!;
   const topicName = (slug: string) => {
@@ -37,9 +39,10 @@ export function initDashboard(): void {
   };
 
   function render(state: ProgressState) {
-    const learnedValid = state.learnedWords.filter((id) => wordById.has(id));
+    const learnedValid = state.learnedWords.filter((id) => validIds.has(id));
     const learnedSet = new Set(learnedValid);
-    const lessons = state.completedLessons.filter((s) => catBySlug.has(s));
+    // A lesson is complete when every word currently in it is learned (topics can grow over time).
+    const lessons = data.categories.filter((c) => c.wordIds.length > 0 && c.wordIds.every((id) => learnedSet.has(id)));
     const today = getTodayStats(state);
 
     q('[data-stat="words"]').textContent = String(learnedValid.length);
@@ -49,9 +52,9 @@ export function initDashboard(): void {
     q('[data-stat="today-detail"]').innerHTML = bi('learning.todayDetail', { words: today.words, quizzes: today.quizzes, grammar: today.grammar, spoken: today.spoken });
 
     // Continue learning: last studied topic if not finished, else first unfinished topic.
-    const lastWord = state.recentWords.map((id) => wordById.get(id)).find(Boolean);
+    const lastId = state.recentWords.find((id) => validIds.has(id));
     const unfinished = data.categories.find((c) => c.wordIds.some((id) => !learnedSet.has(id)));
-    const lastCat = lastWord ? catBySlug.get(lastWord.category) : undefined;
+    const lastCat = lastId ? data.categories.find((c) => c.wordIds.includes(lastId)) : undefined;
     let href = '/quiz';
     if (lastCat && lastCat.wordIds.some((id) => !learnedSet.has(id))) {
       const nextId = lastCat.wordIds.find((id) => !learnedSet.has(id))!;
@@ -162,6 +165,14 @@ export function initDashboard(): void {
   });
 
   render(loadProgress());
+  void loadWords()
+    .then((ws) => {
+      ws.forEach((w) => wordById.set(w.id, w));
+      render(loadProgress());
+    })
+    .catch(() => {
+      /* offline: stats still work, word details stay hidden */
+    });
   window.addEventListener(PROGRESS_EVENT, (e) => render((e as CustomEvent<ProgressState>).detail));
   window.addEventListener('ek:langchange', () => render(loadProgress()));
 }

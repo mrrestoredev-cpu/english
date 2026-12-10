@@ -1,0 +1,226 @@
+[
+  {
+    "id": "circle-001",
+    "english": "Circle",
+    "vietnamese": "Hình tròn",
+    "phonetic": "/ˈsɝːkl/",
+    "example": "The sun is a circle.",
+    "exampleTranslation": "Mặt trời có hình tròn.",
+    "image": "/images/vocabulary/shapes/circle.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "circle"
+    }
+  },
+  {
+    "id": "square-002",
+    "english": "Square",
+    "vietnamese": "Hình vuông",
+    "phonetic": "/skwer/",
+    "example": "The window is a square.",
+    "exampleTranslation": "Cái cửa sổ có hình vuông.",
+    "image": "/images/vocabulary/shapes/square.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "square"
+    }
+  },
+  {
+    "id": "triangle-003",
+    "english": "Triangle",
+    "vietnamese": "Hình tam giác",
+    "phonetic": "/ˈtraɪæŋɡl/",
+    "example": "A triangle has three sides.",
+    "exampleTranslation": "Hình tam giác có ba cạnh.",
+    "image": "/images/vocabulary/shapes/triangle.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "triangle"
+    }
+  },
+  {
+    "id": "rectangle-004",
+    "english": "Rectangle",
+    "vietnamese": "Hình chữ nhật",
+    "phonetic": "/ˈrektæŋɡl/",
+    "example": "The door is a rectangle.",
+    "exampleTranslation": "Cánh cửa có hình chữ nhật.",
+    "image": "/images/vocabulary/shapes/rectangle.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "rectangle"
+    }
+  },
+  {
+    "id": "oval-005",
+    "english": "Oval",
+    "vietnamese": "Hình bầu dục",
+    "phonetic": "/ˈoʊvl/",
+    "example": "An egg is an oval.",
+    "exampleTranslation": "Quả trứng có hình bầu dục.",
+    "image": "/images/vocabulary/shapes/oval.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "oval"
+    }
+  },
+  {
+    "id": "diamond-006",
+    "english": "Diamond",
+    "vietnamese": "Hình thoi",
+    "phonetic": "/ˈdaɪəmənd/",
+    "example": "The kite is a diamond.",
+    "exampleTranslation": "Con diều có hình thoi.",
+    "image": "/images/vocabulary/shapes/diamond.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "diamond"
+    }
+  },
+  {
+    "id": "pentagon-007",
+    "english": "Pentagon",
+    "vietnamese": "Hình ngũ giác",
+    "phonetic": "/ˈpentəɡɑːn/",
+    "example": "A pentagon has five sides.",
+    "exampleTranslation": "Hình ngũ giác có năm cạnh.",
+    "image": "/images/vocabulary/shapes/pentagon.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "pentagon"
+    }
+  },
+  {
+    "id": "hexagon-008",
+    "english": "Hexagon",
+    "vietnamese": "Hình lục giác",
+    "phonetic": "/ˈheksəɡɑːn/",
+    "example": "Bees make hexagons.",
+    "exampleTranslation": "Những chú ong tạo ra hình lục giác.",
+    "image": "/images/vocabulary/shapes/hexagon.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "hexagon"
+    }
+  },
+  {
+    "id": "line-009",
+    "english": "Line",
+    "vietnamese": "Đường thẳng",
+    "phonetic": "/laɪn/",
+    "example": "Draw a straight line.",
+    "exampleTranslation": "Hãy vẽ một đường thẳng.",
+    "image": "/images/vocabulary/shapes/line.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "line"
+    }
+  },
+  {
+    "id": "dot-010",
+    "english": "Dot",
+    "vietnamese": "Dấu chấm",
+    "phonetic": "/dɑːt/",
+    "example": "The ladybug has black dots.",
+    "exampleTranslation": "Con bọ rùa có những chấm đen.",
+    "image": "/images/vocabulary/shapes/dot.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "dot"
+    }
+  },
+  {
+    "id": "arrow-011",
+    "english": "Arrow",
+    "vietnamese": "Mũi tên",
+    "phonetic": "/ˈæroʊ/",
+    "example": "Follow the arrow.",
+    "exampleTranslation": "Hãy đi theo mũi tên.",
+    "image": "/images/vocabulary/shapes/arrow.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "arrow"
+    }
+  },
+  {
+    "id": "cross-012",
+    "english": "Cross",
+    "vietnamese": "Dấu nhân, chữ thập",
+    "phonetic": "/krɔːs/",
+    "example": "Put a cross next to the wrong answer.",
+    "exampleTranslation": "Hãy đánh dấu nhân cạnh câu trả lời sai.",
+    "image": "/images/vocabulary/shapes/cross.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "cross"
+    }
+  },
+  {
+    "id": "cube-013",
+    "english": "Cube",
+    "vietnamese": "Hình lập phương",
+    "phonetic": "/kjuːb/",
+    "example": "A dice is a cube.",
+    "exampleTranslation": "Con xúc xắc có hình lập phương.",
+    "image": "/images/vocabulary/shapes/cube.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "cube"
+    }
+  },
+  {
+    "id": "shape-014",
+    "english": "Shape",
+    "vietnamese": "Hình dạng",
+    "phonetic": "/ʃeɪp/",
+    "example": "What shape is it?",
+    "exampleTranslation": "Nó có hình gì?",
+    "image": "/images/vocabulary/shapes/shape.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "shapes"
+    }
+  },
+  {
+    "id": "crescent-015",
+    "english": "Crescent",
+    "vietnamese": "Hình lưỡi liềm",
+    "phonetic": "/ˈkresnt/",
+    "example": "The moon is a crescent tonight.",
+    "exampleTranslation": "Tối nay trăng có hình lưỡi liềm.",
+    "image": "/images/vocabulary/shapes/crescent.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "crescent"
+    }
+  },
+  {
+    "id": "semicircle-016",
+    "english": "Semicircle",
+    "vietnamese": "Hình bán nguyệt",
+    "phonetic": "/ˈsemisɝːkl/",
+    "example": "Cut the circle into two semicircles.",
+    "exampleTranslation": "Hãy cắt hình tròn thành hai hình bán nguyệt.",
+    "image": "/images/vocabulary/shapes/semicircle.svg",
+    "category": "shapes",
+    "art": {
+      "type": "shape",
+      "value": "semicircle"
+    }
+  }
+]

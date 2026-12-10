@@ -1,0 +1,366 @@
+[
+  {
+    "id": "computer-001",
+    "english": "Computer",
+    "vietnamese": "Máy tính",
+    "phonetic": "/kəmˈpjuːtɚ/",
+    "example": "I use the computer for homework.",
+    "exampleTranslation": "Tôi dùng máy tính để làm bài tập.",
+    "image": "/images/vocabulary/technology/computer.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🖥️"
+    }
+  },
+  {
+    "id": "laptop-002",
+    "english": "Laptop",
+    "vietnamese": "Máy tính xách tay",
+    "phonetic": "/ˈlæptɑːp/",
+    "example": "Dad works on his laptop.",
+    "exampleTranslation": "Bố làm việc trên máy tính xách tay.",
+    "image": "/images/vocabulary/technology/laptop.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "💻"
+    }
+  },
+  {
+    "id": "mobile-phone-003",
+    "english": "Mobile phone",
+    "vietnamese": "Điện thoại di động",
+    "phonetic": "/ˌmoʊbl ˈfoʊn/",
+    "example": "Mom's mobile phone is ringing.",
+    "exampleTranslation": "Điện thoại của mẹ đang đổ chuông.",
+    "image": "/images/vocabulary/technology/mobile-phone.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📱"
+    }
+  },
+  {
+    "id": "telephone-004",
+    "english": "Telephone",
+    "vietnamese": "Điện thoại bàn",
+    "phonetic": "/ˈtelɪfoʊn/",
+    "example": "The telephone is on the table.",
+    "exampleTranslation": "Chiếc điện thoại bàn ở trên bàn.",
+    "image": "/images/vocabulary/technology/telephone.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "☎️"
+    }
+  },
+  {
+    "id": "television-005",
+    "english": "Television",
+    "vietnamese": "Ti vi",
+    "phonetic": "/ˈtelɪvɪʒn/",
+    "example": "The television is big.",
+    "exampleTranslation": "Chiếc ti vi rất to.",
+    "image": "/images/vocabulary/technology/television.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📺"
+    }
+  },
+  {
+    "id": "keyboard-006",
+    "english": "Keyboard",
+    "vietnamese": "Bàn phím",
+    "phonetic": "/ˈkiːbɔːrd/",
+    "example": "Type on the keyboard.",
+    "exampleTranslation": "Hãy gõ trên bàn phím.",
+    "image": "/images/vocabulary/technology/keyboard.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "⌨️"
+    }
+  },
+  {
+    "id": "computer-mouse-007",
+    "english": "Computer mouse",
+    "vietnamese": "Chuột máy tính",
+    "phonetic": "/kəmˈpjuːtɚ maʊs/",
+    "example": "Click the computer mouse.",
+    "exampleTranslation": "Hãy bấm chuột máy tính.",
+    "image": "/images/vocabulary/technology/computer-mouse.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🖱️"
+    }
+  },
+  {
+    "id": "printer-008",
+    "english": "Printer",
+    "vietnamese": "Máy in",
+    "phonetic": "/ˈprɪntɚ/",
+    "example": "The printer prints my picture.",
+    "exampleTranslation": "Máy in in bức tranh của tôi.",
+    "image": "/images/vocabulary/technology/printer.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🖨️"
+    }
+  },
+  {
+    "id": "camera-009",
+    "english": "Camera",
+    "vietnamese": "Máy ảnh",
+    "phonetic": "/ˈkæmərə/",
+    "example": "Take a photo with the camera.",
+    "exampleTranslation": "Hãy chụp ảnh bằng máy ảnh.",
+    "image": "/images/vocabulary/technology/camera.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📷"
+    }
+  },
+  {
+    "id": "video-camera-010",
+    "english": "Video camera",
+    "vietnamese": "Máy quay phim",
+    "phonetic": "/ˈvɪdioʊ ˌkæmərə/",
+    "example": "Dad films us with a video camera.",
+    "exampleTranslation": "Bố quay phim chúng tôi bằng máy quay.",
+    "image": "/images/vocabulary/technology/video-camera.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📹"
+    }
+  },
+  {
+    "id": "battery-011",
+    "english": "Battery",
+    "vietnamese": "Pin",
+    "phonetic": "/ˈbætəri/",
+    "example": "My toy needs a new battery.",
+    "exampleTranslation": "Đồ chơi của tôi cần pin mới.",
+    "image": "/images/vocabulary/technology/battery.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🔋"
+    }
+  },
+  {
+    "id": "plug-012",
+    "english": "Plug",
+    "vietnamese": "Phích cắm",
+    "phonetic": "/plʌɡ/",
+    "example": "Don't touch the plug with wet hands.",
+    "exampleTranslation": "Đừng chạm vào phích cắm khi tay ướt.",
+    "image": "/images/vocabulary/technology/plug.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🔌"
+    }
+  },
+  {
+    "id": "internet-013",
+    "english": "Internet",
+    "vietnamese": "Mạng Internet",
+    "phonetic": "/ˈɪntɚnet/",
+    "example": "We find information on the internet.",
+    "exampleTranslation": "Chúng tôi tìm thông tin trên Internet.",
+    "image": "/images/vocabulary/technology/internet.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🌐"
+    }
+  },
+  {
+    "id": "email-014",
+    "english": "Email",
+    "vietnamese": "Thư điện tử",
+    "phonetic": "/ˈiːmeɪl/",
+    "example": "I send an email to my teacher.",
+    "exampleTranslation": "Tôi gửi thư điện tử cho cô giáo.",
+    "image": "/images/vocabulary/technology/email.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📧"
+    }
+  },
+  {
+    "id": "message-015",
+    "english": "Message",
+    "vietnamese": "Tin nhắn",
+    "phonetic": "/ˈmesɪdʒ/",
+    "example": "I have a new message.",
+    "exampleTranslation": "Tôi có một tin nhắn mới.",
+    "image": "/images/vocabulary/technology/message.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📩"
+    }
+  },
+  {
+    "id": "headphones-016",
+    "english": "Headphones",
+    "vietnamese": "Tai nghe",
+    "phonetic": "/ˈhedfoʊnz/",
+    "example": "Put on your headphones.",
+    "exampleTranslation": "Hãy đeo tai nghe vào.",
+    "image": "/images/vocabulary/technology/headphones.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🎧"
+    }
+  },
+  {
+    "id": "click-017",
+    "english": "Click",
+    "vietnamese": "Nhấp chuột",
+    "phonetic": "/klɪk/",
+    "example": "Click on the picture.",
+    "exampleTranslation": "Hãy nhấp vào bức tranh.",
+    "image": "/images/vocabulary/technology/click.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "👆🖱️"
+    }
+  },
+  {
+    "id": "download-018",
+    "english": "Download",
+    "vietnamese": "Tải xuống",
+    "phonetic": "/ˈdaʊnloʊd/",
+    "example": "Download the game.",
+    "exampleTranslation": "Hãy tải trò chơi xuống.",
+    "image": "/images/vocabulary/technology/download.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "⬇️"
+    }
+  },
+  {
+    "id": "app-019",
+    "english": "App",
+    "vietnamese": "Ứng dụng",
+    "phonetic": "/æp/",
+    "example": "This app helps me learn English.",
+    "exampleTranslation": "Ứng dụng này giúp tôi học tiếng Anh.",
+    "image": "/images/vocabulary/technology/app.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📲"
+    }
+  },
+  {
+    "id": "cd-020",
+    "english": "CD",
+    "vietnamese": "Đĩa CD",
+    "phonetic": "/ˌsiː ˈdiː/",
+    "example": "Put the CD in the player.",
+    "exampleTranslation": "Hãy cho đĩa CD vào máy.",
+    "image": "/images/vocabulary/technology/cd.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "💿"
+    }
+  },
+  {
+    "id": "speaker-021",
+    "english": "Speaker",
+    "vietnamese": "Cái loa",
+    "phonetic": "/ˈspiːkɚ/",
+    "example": "The speaker is too loud.",
+    "exampleTranslation": "Cái loa to quá.",
+    "image": "/images/vocabulary/technology/speaker.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🔊"
+    }
+  },
+  {
+    "id": "electricity-022",
+    "english": "Electricity",
+    "vietnamese": "Điện",
+    "phonetic": "/ɪˌlekˈtrɪsəti/",
+    "example": "Save electricity at home.",
+    "exampleTranslation": "Hãy tiết kiệm điện ở nhà.",
+    "image": "/images/vocabulary/technology/electricity.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "⚡🏠"
+    }
+  },
+  {
+    "id": "technology-023",
+    "english": "Technology",
+    "vietnamese": "Công nghệ",
+    "phonetic": "/tekˈnɑːlədʒi/",
+    "example": "Technology changes our life.",
+    "exampleTranslation": "Công nghệ thay đổi cuộc sống của chúng ta.",
+    "image": "/images/vocabulary/technology/technology.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🤖💻"
+    }
+  },
+  {
+    "id": "wi-fi-024",
+    "english": "Wi-Fi",
+    "vietnamese": "Mạng Wi-Fi",
+    "phonetic": "/ˈwaɪ faɪ/",
+    "example": "Is there Wi-Fi here?",
+    "exampleTranslation": "Ở đây có Wi-Fi không?",
+    "image": "/images/vocabulary/technology/wi-fi.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "📶"
+    }
+  },
+  {
+    "id": "password-025",
+    "english": "Password",
+    "vietnamese": "Mật khẩu",
+    "phonetic": "/ˈpæswɝːd/",
+    "example": "Don't tell anyone your password.",
+    "exampleTranslation": "Đừng nói mật khẩu của bạn cho ai biết.",
+    "image": "/images/vocabulary/technology/password.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🔐"
+    }
+  },
+  {
+    "id": "game-console-026",
+    "english": "Game console",
+    "vietnamese": "Máy chơi game",
+    "phonetic": "/ˈɡeɪm ˌkɑːnsoʊl/",
+    "example": "My cousin has a game console.",
+    "exampleTranslation": "Anh họ tôi có một máy chơi game.",
+    "image": "/images/vocabulary/technology/game-console.svg",
+    "category": "technology",
+    "art": {
+      "type": "emoji",
+      "value": "🎮"
+    }
+  }
+]

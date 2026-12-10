@@ -152,5 +152,187 @@
       "type": "emoji",
       "value": "👪"
     }
+  },
+  {
+    "id": "parents-012",
+    "english": "Parents",
+    "vietnamese": "Bố mẹ",
+    "phonetic": "/ˈperənts/",
+    "example": "My parents love me.",
+    "exampleTranslation": "Bố mẹ yêu thương tôi.",
+    "image": "/images/vocabulary/family/parents.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👫"
+    }
+  },
+  {
+    "id": "grandparents-013",
+    "english": "Grandparents",
+    "vietnamese": "Ông bà",
+    "phonetic": "/ˈɡrænperənts/",
+    "example": "I visit my grandparents on Sunday.",
+    "exampleTranslation": "Tôi thăm ông bà vào Chủ nhật.",
+    "image": "/images/vocabulary/family/grandparents.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👴👵"
+    }
+  },
+  {
+    "id": "son-014",
+    "english": "Son",
+    "vietnamese": "Con trai",
+    "phonetic": "/sʌn/",
+    "example": "They have one son.",
+    "exampleTranslation": "Họ có một con trai.",
+    "image": "/images/vocabulary/family/son.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👨‍👦"
+    }
+  },
+  {
+    "id": "daughter-015",
+    "english": "Daughter",
+    "vietnamese": "Con gái",
+    "phonetic": "/ˈdɔːtɚ/",
+    "example": "She is their daughter.",
+    "exampleTranslation": "Cô bé là con gái của họ.",
+    "image": "/images/vocabulary/family/daughter.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👩‍👧"
+    }
+  },
+  {
+    "id": "husband-016",
+    "english": "Husband",
+    "vietnamese": "Người chồng",
+    "phonetic": "/ˈhʌzbənd/",
+    "example": "Her husband is a doctor.",
+    "exampleTranslation": "Chồng của cô ấy là bác sĩ.",
+    "image": "/images/vocabulary/family/husband.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🤵"
+    }
+  },
+  {
+    "id": "wife-017",
+    "english": "Wife",
+    "vietnamese": "Người vợ",
+    "phonetic": "/waɪf/",
+    "example": "His wife is a teacher.",
+    "exampleTranslation": "Vợ của anh ấy là giáo viên.",
+    "image": "/images/vocabulary/family/wife.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👰"
+    }
+  },
+  {
+    "id": "twins-018",
+    "english": "Twins",
+    "vietnamese": "Cặp sinh đôi",
+    "phonetic": "/twɪnz/",
+    "example": "The twins look the same.",
+    "exampleTranslation": "Hai bạn sinh đôi trông giống hệt nhau.",
+    "image": "/images/vocabulary/family/twins.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👯"
+    }
+  },
+  {
+    "id": "mom-019",
+    "english": "Mom",
+    "vietnamese": "Mẹ (cách gọi thân mật)",
+    "phonetic": "/mɑːm/",
+    "example": "I love you, Mom!",
+    "exampleTranslation": "Con yêu mẹ!",
+    "image": "/images/vocabulary/family/mom.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🤱"
+    }
+  },
+  {
+    "id": "dad-020",
+    "english": "Dad",
+    "vietnamese": "Bố (cách gọi thân mật)",
+    "phonetic": "/dæd/",
+    "example": "Dad reads me a story.",
+    "exampleTranslation": "Bố đọc truyện cho tôi nghe.",
+    "image": "/images/vocabulary/family/dad.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "👨‍🍼"
+    }
+  },
+  {
+    "id": "friend-021",
+    "english": "Friend",
+    "vietnamese": "Người bạn",
+    "phonetic": "/frend/",
+    "example": "She is my best friend.",
+    "exampleTranslation": "Cô ấy là bạn thân nhất của tôi.",
+    "image": "/images/vocabulary/family/friend.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🤝"
+    }
+  },
+  {
+    "id": "neighbor-022",
+    "english": "Neighbor",
+    "vietnamese": "Hàng xóm",
+    "phonetic": "/ˈneɪbɚ/",
+    "example": "Our neighbor has a big dog.",
+    "exampleTranslation": "Hàng xóm của chúng tôi có một con chó to.",
+    "image": "/images/vocabulary/family/neighbor.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🏘️"
+    }
+  },
+  {
+    "id": "boy-023",
+    "english": "Boy",
+    "vietnamese": "Cậu bé",
+    "phonetic": "/bɔɪ/",
+    "example": "The boy is playing football.",
+    "exampleTranslation": "Cậu bé đang chơi bóng đá.",
+    "image": "/images/vocabulary/family/boy.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🙋‍♂️"
+    }
+  },
+  {
+    "id": "girl-024",
+    "english": "Girl",
+    "vietnamese": "Cô bé",
+    "phonetic": "/ɡɝːl/",
+    "example": "The girl has a red hat.",
+    "exampleTranslation": "Cô bé có một cái mũ màu đỏ.",
+    "image": "/images/vocabulary/family/girl.svg",
+    "category": "family",
+    "art": {
+      "type": "emoji",
+      "value": "🙋‍♀️"
+    }
   }
 ]

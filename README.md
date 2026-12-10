@@ -4,9 +4,9 @@
 
 A free, ad-free English vocabulary website for Vietnamese children aged 6–12, with picture flashcards, pronunciation, quizzes and progress tracking. Built with Astro, TypeScript and Tailwind CSS as a fully static site for Cloudflare Pages.
 
-- 113 words across 10 topics, each with a Vietnamese translation, IPA, a picture, and an example sentence with its translation
+- **1000 words across 36 topics at 3 levels** (Beginner/Starters, Elementary/Movers, Intermediate/Flyers). Each word has a Vietnamese translation, IPA, a picture, and an example sentence with its translation
 - Flashcards: flip, previous/next, swipe, keyboard shortcuts, "mark as learned"
-- Warm, natural pronunciation: 226 pre-recorded MP3s (every word and example sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
+- Warm, natural pronunciation: about 2,100 pre-recorded MP3s (every word, example sentence and grammar sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
@@ -80,8 +80,9 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 │       ├── logo.svg, og-image.png, apple-touch-icon.png
 │       ├── illustrations/    # hero.svg + category-<slug>.svg
 │       ├── grammar/          # generated scene SVGs (count, in/on/under, near/far, can ✓/✗…)
-│       └── vocabulary/<category>/<word>.svg   # 113 generated illustrations
-│   └── audio/<category>/<word>[-example].mp3  # 226 natural-voice recordings + manifest.json
+│       └── vocabulary/<category>/<word>.svg   # 1000 generated illustrations (emoji, drawn shapes, calendar pages, numbers)
+│   └── audio/<category>/<word>[-example].mp3  # natural-voice recordings + manifest.json
+│   │   └── sentences/…mp3            # grammar sentences
 ├── tools/tts/                # offline voice generator (own package.json, not installed by the site build)
 ├── scripts/
 │   ├── generate-vocab-images.mjs   # builds the SVG/PNG assets from the data
@@ -124,6 +125,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 ### Key decisions
 
 - **Static first.** Every page is pre-rendered HTML, and each page only gets the JavaScript it needs. No server, database or adapter is involved.
+- **Lazy word data.** Lesson pages embed only their own topic. The quiz and dashboard fetch `/data/words.json` (all 1000 words, without the example fields: about 200 KB, or 35 KB gzipped), which is built by `src/pages/data/words.json.ts` and cached by the browser.
 - **Bilingual without a flash.** Every interface string is rendered in both languages (`<T k="..."/>`) and CSS hides the inactive one, based on `html[data-lang]`. A small inline script in `<head>` applies the saved language before the first paint. Text created at runtime uses `bi()`, which produces the same two-span markup, so switching language never needs a re-render. English learning content is never translated away.
 - **Design system.** `src/styles/global.css` defines the tokens: colours (`brand` blue, `leaf` green, `sun` yellow, `tangerine` orange, `ink` neutrals), a fluid type scale (`text-display`, `text-h1`…), radii and shadows. It also defines the reusable classes `.btn-*`, `.card`, `.section`, `.eyebrow` and so on. Nunito (variable) is self-hosted through `@fontsource-variable/nunito` and includes the Vietnamese subset, so the site makes no requests to Google Fonts.
 - **Progress storage.** `src/scripts/progress.ts` is the only module that touches LocalStorage (key `ek:progress:v1`). Every read goes through `sanitize()`, which drops invalid entries, de-duplicates and clamps numbers. If storage is unavailable, progress is kept in memory. Other tabs stay in sync through the `storage` event.
@@ -153,7 +155,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
    ```
 
    - `id` must be unique and must **never change** once published, because learners' progress is stored by id. The convention is `<word-slug>-<3-digit number>`.
-   - `art` controls the generated picture: `emoji` (any emoji), `swatch` (a hex colour, for colour words) or `number` (draws the numeral plus that many dots). If you'd rather use your own artwork, leave `art` out and put a licensed SVG/PNG at the `image` path. The generator never overwrites an existing file for an item without `art`; it only draws a placeholder (the category icon) when the file is missing.
+   - `art` controls the generated picture: `emoji` (one emoji, or up to 4 side by side), `swatch` (a hex colour, for colour words), `number` (the numeral, plus dots up to 10), `shape` (`circle`, `square`, `triangle`, `rectangle`, `oval`, `diamond`, `pentagon`, `hexagon`, `line`, `dot`, `arrow`, `cross`, `cube`, `crescent`, `semicircle`, `shapes`) or `calendar` (a calendar page with a Vietnamese label such as "Thứ Hai", which avoids giving away the English answer). If you'd rather use your own artwork, leave `art` out and put a licensed SVG/PNG at the `image` path. The generator never overwrites an existing file for an item without `art`; it only draws a placeholder (the category icon) when the file is missing.
 2. Run `npm run images` to create the illustration.
 3. Run `cd tools/tts && npm run generate` to record the word and its example sentence. Only new or changed text is generated.
 4. Run `npm run validate`, which reports duplicates, missing fields and missing images, and warns about missing audio.
@@ -164,17 +166,16 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 1. Add an entry to `src/data/categories.json`:
 
    ```json
-   { "slug": "transport", "order": 11, "icon": "🚌", "accent": "#0891B2", "tint": "#CFFAFE", "level": "elementary",
-     "name": { "en": "Transport", "vi": "Phương tiện giao thông" },
-     "description": { "en": "Cars, buses, trains and planes.", "vi": "Ô tô, xe buýt, tàu hỏa và máy bay." } }
+   { "slug": "musical-instruments", "order": 37, "icon": "🎻", "accent": "#C026D3", "tint": "#FAE8FF", "level": "elementary",
+     "name": { "en": "Instruments", "vi": "Nhạc cụ" },
+     "description": { "en": "Things that make music.", "vi": "Những thứ tạo ra âm nhạc." } }
    ```
 
-2. Add the slug to the `CategorySlug` union in `src/types/index.ts`.
-3. Create `src/data/vocabulary/transport.json` with at least 10 words.
-4. Import it and register it in `vocabularyByCategory` in `src/data/vocabulary.ts`.
-5. Run `npm run images`, then `cd tools/tts && npm run generate`, then `npm run validate && npm run check`.
+   `level` is `beginner`, `elementary` or `intermediate`.
+2. Create `src/data/vocabulary/musical-instruments.json` with at least 10 words. It is picked up automatically through `import.meta.glob`, so no code changes are needed.
+3. Run `npm run images`, then `cd tools/tts && npm run generate`, then `npm run validate && npm run check`.
 
-The new page `/vocabulary/transport` is generated automatically, and the category appears in the homepage, vocabulary page, dashboard and quiz.
+The new page `/vocabulary/musical-instruments` is generated automatically, and the category appears on the vocabulary page, the dashboard and the quiz. The homepage shows the first 10 topics.
 
 ## 6a. How to add a grammar lesson
 
@@ -191,7 +192,7 @@ The page `/grammar/<slug>` is generated automatically. A lesson counts as **comp
 
 ## 6b. Pronunciation audio
 
-The recordings cover every word and example sentence, plus every grammar sentence. They are made offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, so the audio can be published freely) through `kokoro-js`. Nothing is called at runtime, and the MP3s (about 2 MB in total, 48 kbps mono) are committed to the repo.
+The recordings cover every word and example sentence, plus every grammar sentence. They are made offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, so the audio can be published freely) through `kokoro-js`. Nothing is called at runtime, and the MP3s (about 20 MB in total, 48 kbps mono) are committed to the repo. Generating all of them takes about 25 minutes on an Apple-silicon Mac, and later runs only record new or changed text.
 
 ```bash
 cd tools/tts
@@ -252,7 +253,7 @@ These checks were run against the MVP:
 
 - `npm run build`: all 16 pages build with no errors
 - `npm run check`: 0 errors, 0 warnings
-- `npm run validate`: 113 words, 10 categories, every image present
+- `npm run validate`: 1000 words, 36 categories, every image and recording present
 - Link check: all internal `href` and `src` references in `dist/` resolve
 - In the browser: flashcard flip, next/previous, keyboard shortcuts, mark learned, lesson completion, the speech call, language switch and its persistence, a full quiz round (all 4 question types, scoring, results, retry, saved history), dashboard stats, speaking practice (with a mock recogniser covering correct, almost, wrong, no speech and blocked microphone, plus sentence scoring), corrupted LocalStorage recovery, the mobile menu, and a 375 px layout with no horizontal scroll
 

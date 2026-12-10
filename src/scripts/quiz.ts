@@ -7,10 +7,12 @@
  *  - listen  : hear the word → choose the English word (only if speech works)
  */
 import type { CategorySlug, Localized, QuizResult } from '../types';
-import type { ClientWord } from '../data/vocabulary';
+import type { WordSummary as ClientWord } from '../data/vocabulary';
 import { bi, biText, escapeHtml, tr } from './i18n';
+import { toast } from './toast';
 import { addQuizResult, loadProgress } from './progress';
 import { preloadClip, say } from './speech';
+import { loadWords } from './words';
 
 export const QUESTIONS_PER_QUIZ = 10;
 const OPTIONS = 4;
@@ -25,7 +27,6 @@ export interface Question {
 
 interface QuizData {
   categories: { slug: CategorySlug; name: Localized; icon: string }[];
-  words: ClientWord[];
 }
 
 /* ---------------------------- pure helpers ---------------------------- */
@@ -150,9 +151,20 @@ export function initQuiz(): void {
     q('[data-quiz-best]').innerHTML = best ? `${bi('quiz.best')}: ${best.score}/${best.total}` : '';
   }
 
-  function start(cat: CategorySlug | 'all') {
+  async function start(cat: CategorySlug | 'all') {
     category = cat;
-    questions = buildQuiz(data.words, cat, { withListening: typeof Audio !== 'undefined' });
+    const submit = form.querySelector<HTMLButtonElement>('button[type=submit]');
+    if (submit) submit.disabled = true;
+    let words: ClientWord[];
+    try {
+      words = await loadWords();
+    } catch {
+      if (submit) submit.disabled = false;
+      toast(bi('quiz.loadError'), 'warning', 4000);
+      return;
+    }
+    if (submit) submit.disabled = false;
+    questions = buildQuiz(words, cat, { withListening: typeof Audio !== 'undefined' });
     questions.forEach((qq) => preloadClip(qq.answer.audio));
     current = 0;
     score = 0;
@@ -272,7 +284,7 @@ export function initQuiz(): void {
     e.preventDefault();
     const value = new FormData(form).get('category');
     const cat = typeof value === 'string' && data.categories.some((c) => c.slug === value) ? (value as CategorySlug) : 'all';
-    start(cat);
+    void start(cat);
   });
   optionBtns.forEach((b) => b.addEventListener('click', () => answer(b)));
   nextBtn.addEventListener('click', () => {
@@ -281,7 +293,7 @@ export function initQuiz(): void {
       renderQuestion();
     } else finish();
   });
-  q('[data-quiz-retry]').addEventListener('click', () => start(category));
+  q('[data-quiz-retry]').addEventListener('click', () => void start(category));
   q('[data-quiz-change]').addEventListener('click', () => {
     show('setup');
     renderHistory();

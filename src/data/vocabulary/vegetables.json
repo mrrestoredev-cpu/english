@@ -1,0 +1,268 @@
+[
+  {
+    "id": "carrot-001",
+    "english": "Carrot",
+    "vietnamese": "Củ cà rốt",
+    "phonetic": "/ˈkærət/",
+    "example": "Rabbits love carrots.",
+    "exampleTranslation": "Thỏ rất thích cà rốt.",
+    "image": "/images/vocabulary/vegetables/carrot.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥕"
+    }
+  },
+  {
+    "id": "potato-002",
+    "english": "Potato",
+    "vietnamese": "Củ khoai tây",
+    "phonetic": "/pəˈteɪtoʊ/",
+    "example": "We cook potatoes for dinner.",
+    "exampleTranslation": "Chúng tôi nấu khoai tây cho bữa tối.",
+    "image": "/images/vocabulary/vegetables/potato.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥔"
+    }
+  },
+  {
+    "id": "tomato-003",
+    "english": "Tomato",
+    "vietnamese": "Quả cà chua",
+    "phonetic": "/təˈmeɪtoʊ/",
+    "example": "The tomato is red and round.",
+    "exampleTranslation": "Quả cà chua màu đỏ và tròn.",
+    "image": "/images/vocabulary/vegetables/tomato.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🍅"
+    }
+  },
+  {
+    "id": "corn-004",
+    "english": "Corn",
+    "vietnamese": "Bắp ngô",
+    "phonetic": "/kɔːrn/",
+    "example": "I like sweet corn.",
+    "exampleTranslation": "Tôi thích ngô ngọt.",
+    "image": "/images/vocabulary/vegetables/corn.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🌽"
+    }
+  },
+  {
+    "id": "cucumber-005",
+    "english": "Cucumber",
+    "vietnamese": "Quả dưa chuột",
+    "phonetic": "/ˈkjuːkʌmbɚ/",
+    "example": "The cucumber is long and green.",
+    "exampleTranslation": "Quả dưa chuột dài và màu xanh.",
+    "image": "/images/vocabulary/vegetables/cucumber.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥒"
+    }
+  },
+  {
+    "id": "broccoli-006",
+    "english": "Broccoli",
+    "vietnamese": "Bông cải xanh",
+    "phonetic": "/ˈbrɑːkəli/",
+    "example": "Broccoli looks like a small tree.",
+    "exampleTranslation": "Bông cải xanh trông giống một cái cây nhỏ.",
+    "image": "/images/vocabulary/vegetables/broccoli.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥦"
+    }
+  },
+  {
+    "id": "onion-007",
+    "english": "Onion",
+    "vietnamese": "Củ hành tây",
+    "phonetic": "/ˈʌnjən/",
+    "example": "Onions make me cry.",
+    "exampleTranslation": "Hành tây làm tôi chảy nước mắt.",
+    "image": "/images/vocabulary/vegetables/onion.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🧅"
+    }
+  },
+  {
+    "id": "garlic-008",
+    "english": "Garlic",
+    "vietnamese": "Củ tỏi",
+    "phonetic": "/ˈɡɑːrlɪk/",
+    "example": "Garlic has a strong smell.",
+    "exampleTranslation": "Tỏi có mùi rất mạnh.",
+    "image": "/images/vocabulary/vegetables/garlic.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🧄"
+    }
+  },
+  {
+    "id": "bell-pepper-009",
+    "english": "Bell pepper",
+    "vietnamese": "Quả ớt chuông",
+    "phonetic": "/ˈbel ˌpepɚ/",
+    "example": "The bell pepper is green.",
+    "exampleTranslation": "Quả ớt chuông màu xanh.",
+    "image": "/images/vocabulary/vegetables/bell-pepper.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🫑"
+    }
+  },
+  {
+    "id": "chili-010",
+    "english": "Chili",
+    "vietnamese": "Quả ớt",
+    "phonetic": "/ˈtʃɪli/",
+    "example": "The chili is very hot!",
+    "exampleTranslation": "Quả ớt rất cay!",
+    "image": "/images/vocabulary/vegetables/chili.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🌶️"
+    }
+  },
+  {
+    "id": "cabbage-011",
+    "english": "Cabbage",
+    "vietnamese": "Bắp cải",
+    "phonetic": "/ˈkæbɪdʒ/",
+    "example": "We make soup with cabbage.",
+    "exampleTranslation": "Chúng tôi nấu canh với bắp cải.",
+    "image": "/images/vocabulary/vegetables/cabbage.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥬"
+    }
+  },
+  {
+    "id": "eggplant-012",
+    "english": "Eggplant",
+    "vietnamese": "Quả cà tím",
+    "phonetic": "/ˈeɡplænt/",
+    "example": "The eggplant is purple.",
+    "exampleTranslation": "Quả cà tím có màu tím.",
+    "image": "/images/vocabulary/vegetables/eggplant.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🍆"
+    }
+  },
+  {
+    "id": "pumpkin-013",
+    "english": "Pumpkin",
+    "vietnamese": "Quả bí ngô",
+    "phonetic": "/ˈpʌmpkɪn/",
+    "example": "The pumpkin is big and orange.",
+    "exampleTranslation": "Quả bí ngô to và màu cam.",
+    "image": "/images/vocabulary/vegetables/pumpkin.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🎃"
+    }
+  },
+  {
+    "id": "sweet-potato-014",
+    "english": "Sweet potato",
+    "vietnamese": "Củ khoai lang",
+    "phonetic": "/ˈswiːt pəˌteɪtoʊ/",
+    "example": "Grandma bakes sweet potatoes.",
+    "exampleTranslation": "Bà nướng khoai lang.",
+    "image": "/images/vocabulary/vegetables/sweet-potato.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🍠"
+    }
+  },
+  {
+    "id": "beans-015",
+    "english": "Beans",
+    "vietnamese": "Hạt đậu",
+    "phonetic": "/biːnz/",
+    "example": "Beans are good for you.",
+    "exampleTranslation": "Các loại đậu rất tốt cho sức khỏe.",
+    "image": "/images/vocabulary/vegetables/beans.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🫘"
+    }
+  },
+  {
+    "id": "peanut-016",
+    "english": "Peanut",
+    "vietnamese": "Củ lạc, đậu phộng",
+    "phonetic": "/ˈpiːnʌt/",
+    "example": "Elephants like peanuts.",
+    "exampleTranslation": "Voi thích ăn lạc.",
+    "image": "/images/vocabulary/vegetables/peanut.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥜"
+    }
+  },
+  {
+    "id": "vegetable-017",
+    "english": "Vegetable",
+    "vietnamese": "Rau củ",
+    "phonetic": "/ˈvedʒtəbl/",
+    "example": "Eat your vegetables!",
+    "exampleTranslation": "Hãy ăn rau củ của con đi!",
+    "image": "/images/vocabulary/vegetables/vegetable.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥕🥦🍅"
+    }
+  },
+  {
+    "id": "lettuce-018",
+    "english": "Lettuce",
+    "vietnamese": "Rau xà lách",
+    "phonetic": "/ˈletɪs/",
+    "example": "Put some lettuce in the sandwich.",
+    "exampleTranslation": "Hãy cho một ít xà lách vào bánh mì kẹp.",
+    "image": "/images/vocabulary/vegetables/lettuce.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🥗"
+    }
+  },
+  {
+    "id": "herbs-019",
+    "english": "Herbs",
+    "vietnamese": "Rau thơm",
+    "phonetic": "/ɝːbz/",
+    "example": "Vietnamese food has many herbs.",
+    "exampleTranslation": "Món ăn Việt Nam có nhiều rau thơm.",
+    "image": "/images/vocabulary/vegetables/herbs.svg",
+    "category": "vegetables",
+    "art": {
+      "type": "emoji",
+      "value": "🌿"
+    }
+  }
+]

@@ -3,19 +3,10 @@ export type Lang = 'vi' | 'en';
 
 export type Localized = Record<Lang, string>;
 
-export type CategorySlug =
-  | 'animals'
-  | 'colors'
-  | 'numbers'
-  | 'fruits'
-  | 'food-drinks'
-  | 'family'
-  | 'school'
-  | 'body-parts'
-  | 'nature'
-  | 'daily-activities';
+/** Category slug = file name in src/data/vocabulary (e.g. "animals"). */
+export type CategorySlug = string;
 
-export type Level = 'beginner' | 'elementary';
+export type Level = 'beginner' | 'elementary' | 'intermediate';
 
 export interface Category {
   slug: CategorySlug;
@@ -35,7 +26,11 @@ export interface Category {
 export type VocabularyArt =
   | { type: 'emoji'; value: string }
   | { type: 'swatch'; value: string }
-  | { type: 'number'; value: number };
+  | { type: 'number'; value: number }
+  /** drawn shape: circle, square, triangle, … */
+  | { type: 'shape'; value: string }
+  /** calendar page with a (Vietnamese) label, e.g. "Thứ Hai" */
+  | { type: 'calendar'; value: string };
 
 export interface VocabularyItem {
   id: string;

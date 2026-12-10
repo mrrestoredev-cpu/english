@@ -138,5 +138,285 @@
       "type": "number",
       "value": 10
     }
+  },
+  {
+    "id": "zero-011",
+    "english": "Zero",
+    "vietnamese": "Số không",
+    "phonetic": "/ˈzɪroʊ/",
+    "example": "Zero comes before one.",
+    "exampleTranslation": "Số không đứng trước số một.",
+    "image": "/images/vocabulary/numbers/zero.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 0
+    }
+  },
+  {
+    "id": "eleven-012",
+    "english": "Eleven",
+    "vietnamese": "Số mười một",
+    "phonetic": "/ɪˈlevn/",
+    "example": "There are eleven players in a football team.",
+    "exampleTranslation": "Một đội bóng đá có mười một cầu thủ.",
+    "image": "/images/vocabulary/numbers/eleven.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 11
+    }
+  },
+  {
+    "id": "twelve-013",
+    "english": "Twelve",
+    "vietnamese": "Số mười hai",
+    "phonetic": "/twelv/",
+    "example": "There are twelve months in a year.",
+    "exampleTranslation": "Một năm có mười hai tháng.",
+    "image": "/images/vocabulary/numbers/twelve.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 12
+    }
+  },
+  {
+    "id": "thirteen-014",
+    "english": "Thirteen",
+    "vietnamese": "Số mười ba",
+    "phonetic": "/ˌθɝːˈtiːn/",
+    "example": "My brother is thirteen.",
+    "exampleTranslation": "Anh trai tôi mười ba tuổi.",
+    "image": "/images/vocabulary/numbers/thirteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 13
+    }
+  },
+  {
+    "id": "fourteen-015",
+    "english": "Fourteen",
+    "vietnamese": "Số mười bốn",
+    "phonetic": "/ˌfɔːrˈtiːn/",
+    "example": "I have fourteen stickers.",
+    "exampleTranslation": "Tôi có mười bốn hình dán.",
+    "image": "/images/vocabulary/numbers/fourteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 14
+    }
+  },
+  {
+    "id": "fifteen-016",
+    "english": "Fifteen",
+    "vietnamese": "Số mười lăm",
+    "phonetic": "/ˌfɪfˈtiːn/",
+    "example": "The class starts in fifteen minutes.",
+    "exampleTranslation": "Lớp học bắt đầu sau mười lăm phút.",
+    "image": "/images/vocabulary/numbers/fifteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 15
+    }
+  },
+  {
+    "id": "sixteen-017",
+    "english": "Sixteen",
+    "vietnamese": "Số mười sáu",
+    "phonetic": "/ˌsɪkˈstiːn/",
+    "example": "There are sixteen eggs in the box.",
+    "exampleTranslation": "Có mười sáu quả trứng trong hộp.",
+    "image": "/images/vocabulary/numbers/sixteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 16
+    }
+  },
+  {
+    "id": "seventeen-018",
+    "english": "Seventeen",
+    "vietnamese": "Số mười bảy",
+    "phonetic": "/ˌsevnˈtiːn/",
+    "example": "My cousin is seventeen years old.",
+    "exampleTranslation": "Anh họ tôi mười bảy tuổi.",
+    "image": "/images/vocabulary/numbers/seventeen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 17
+    }
+  },
+  {
+    "id": "eighteen-019",
+    "english": "Eighteen",
+    "vietnamese": "Số mười tám",
+    "phonetic": "/ˌeɪˈtiːn/",
+    "example": "I can count to eighteen.",
+    "exampleTranslation": "Tôi có thể đếm đến mười tám.",
+    "image": "/images/vocabulary/numbers/eighteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 18
+    }
+  },
+  {
+    "id": "nineteen-020",
+    "english": "Nineteen",
+    "vietnamese": "Số mười chín",
+    "phonetic": "/ˌnaɪnˈtiːn/",
+    "example": "There are nineteen books on the shelf.",
+    "exampleTranslation": "Có mười chín quyển sách trên giá.",
+    "image": "/images/vocabulary/numbers/nineteen.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 19
+    }
+  },
+  {
+    "id": "twenty-021",
+    "english": "Twenty",
+    "vietnamese": "Số hai mươi",
+    "phonetic": "/ˈtwenti/",
+    "example": "I have twenty fingers and toes.",
+    "exampleTranslation": "Tôi có hai mươi ngón tay và ngón chân.",
+    "image": "/images/vocabulary/numbers/twenty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 20
+    }
+  },
+  {
+    "id": "thirty-022",
+    "english": "Thirty",
+    "vietnamese": "Số ba mươi",
+    "phonetic": "/ˈθɝːti/",
+    "example": "There are thirty students in my class.",
+    "exampleTranslation": "Lớp tôi có ba mươi học sinh.",
+    "image": "/images/vocabulary/numbers/thirty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 30
+    }
+  },
+  {
+    "id": "forty-023",
+    "english": "Forty",
+    "vietnamese": "Số bốn mươi",
+    "phonetic": "/ˈfɔːrti/",
+    "example": "My dad is forty years old.",
+    "exampleTranslation": "Bố tôi bốn mươi tuổi.",
+    "image": "/images/vocabulary/numbers/forty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 40
+    }
+  },
+  {
+    "id": "fifty-024",
+    "english": "Fifty",
+    "vietnamese": "Số năm mươi",
+    "phonetic": "/ˈfɪfti/",
+    "example": "This book has fifty pages.",
+    "exampleTranslation": "Quyển sách này có năm mươi trang.",
+    "image": "/images/vocabulary/numbers/fifty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 50
+    }
+  },
+  {
+    "id": "sixty-025",
+    "english": "Sixty",
+    "vietnamese": "Số sáu mươi",
+    "phonetic": "/ˈsɪksti/",
+    "example": "There are sixty minutes in an hour.",
+    "exampleTranslation": "Một giờ có sáu mươi phút.",
+    "image": "/images/vocabulary/numbers/sixty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 60
+    }
+  },
+  {
+    "id": "seventy-026",
+    "english": "Seventy",
+    "vietnamese": "Số bảy mươi",
+    "phonetic": "/ˈsevnti/",
+    "example": "My grandma is seventy.",
+    "exampleTranslation": "Bà tôi bảy mươi tuổi.",
+    "image": "/images/vocabulary/numbers/seventy.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 70
+    }
+  },
+  {
+    "id": "eighty-027",
+    "english": "Eighty",
+    "vietnamese": "Số tám mươi",
+    "phonetic": "/ˈeɪti/",
+    "example": "The old tree is eighty years old.",
+    "exampleTranslation": "Cái cây già đã tám mươi năm tuổi.",
+    "image": "/images/vocabulary/numbers/eighty.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 80
+    }
+  },
+  {
+    "id": "ninety-028",
+    "english": "Ninety",
+    "vietnamese": "Số chín mươi",
+    "phonetic": "/ˈnaɪnti/",
+    "example": "We walk ninety steps to school.",
+    "exampleTranslation": "Chúng tôi đi chín mươi bước đến trường.",
+    "image": "/images/vocabulary/numbers/ninety.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 90
+    }
+  },
+  {
+    "id": "one-hundred-029",
+    "english": "One hundred",
+    "vietnamese": "Số một trăm",
+    "phonetic": "/wʌn ˈhʌndrəd/",
+    "example": "I got one hundred points!",
+    "exampleTranslation": "Tôi được một trăm điểm!",
+    "image": "/images/vocabulary/numbers/one-hundred.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 100
+    }
+  },
+  {
+    "id": "one-thousand-030",
+    "english": "One thousand",
+    "vietnamese": "Số một nghìn",
+    "phonetic": "/wʌn ˈθaʊznd/",
+    "example": "There are one thousand stars in the picture.",
+    "exampleTranslation": "Có một nghìn ngôi sao trong bức tranh.",
+    "image": "/images/vocabulary/numbers/one-thousand.svg",
+    "category": "numbers",
+    "art": {
+      "type": "number",
+      "value": 1000
+    }
   }
 ]

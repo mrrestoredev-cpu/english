@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="India">
+<rect width="240" height="240" rx="36" fill="#D1FAE5"/>
+<circle cx="204" cy="40" r="26" fill="#059669" fill-opacity=".14"/>
+<circle cx="34" cy="206" r="18" fill="#059669" fill-opacity=".12"/>
+<circle cx="214" cy="196" r="8" fill="#059669" fill-opacity=".22"/>
+<circle cx="120" cy="124" r="78" fill="#fff" fill-opacity=".7"/>
+<text x="120" y="128" font-size="104" text-anchor="middle" dominant-baseline="central" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji','Twemoji Mozilla',sans-serif">🇮🇳</text>
+</svg>

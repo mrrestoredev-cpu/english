@@ -4,11 +4,14 @@ import Button from '../components/Button.astro';
 import QuizQuestion from '../components/QuizQuestion.astro';
 import T from '../components/T.astro';
 import { categories } from '../data/categories';
-import { vocabulary, toClientWord } from '../data/vocabulary';
 
+const levels = [
+  { key: 'common.beginner' as const, list: categories.filter((c) => c.level === 'beginner') },
+  { key: 'common.elementary' as const, list: categories.filter((c) => c.level === 'elementary') },
+  { key: 'common.intermediate' as const, list: categories.filter((c) => c.level === 'intermediate') },
+];
 const quizData = {
   categories: categories.map((c) => ({ slug: c.slug, name: c.name, icon: c.icon })),
-  words: vocabulary.map(toClientWord),
 };
 ---
 <MainLayout
@@ -30,30 +33,37 @@ const quizData = {
         <form class="card p-5 sm:p-8" data-quiz-setup>
           <fieldset>
             <legend id="setup-title" class="text-h3 font-black"><T k="quiz.chooseTopic" /></legend>
-            <div class="mt-5 grid gap-3 sm:grid-cols-2">
-              <label class="topic-option">
-                <input type="radio" name="category" value="all" checked class="peer sr-only" />
-                <span class="topic-chip"><span aria-hidden="true" class="text-2xl">🌈</span> <T k="quiz.allTopics" /></span>
-              </label>
-              {
-                categories.map((c) => (
-                  <label class="topic-option">
-                    <input type="radio" name="category" value={c.slug} class="peer sr-only" />
-                    <span class="topic-chip">
-                      <span aria-hidden="true" class="text-2xl">
-                        {c.icon}
-                      </span>
-                      <span class="i18n-vi" lang="vi">
-                        {c.name.vi}
-                      </span>
-                      <span class="i18n-en" lang="en">
-                        {c.name.en}
-                      </span>
-                    </span>
-                  </label>
-                ))
-              }
-            </div>
+            <label class="topic-option mt-5 block">
+              <input type="radio" name="category" value="all" checked class="peer sr-only" />
+              <span class="topic-chip"><span aria-hidden="true" class="text-2xl">🌈</span> <T k="quiz.allTopics" /></span>
+            </label>
+            {
+              levels.map((lv) => (
+                <div class="mt-6">
+                  <p class="text-sm font-black uppercase tracking-wider text-ink-500">
+                    <T k={lv.key} />
+                  </p>
+                  <div class="mt-2 grid gap-2 sm:grid-cols-2">
+                    {lv.list.map((c) => (
+                      <label class="topic-option">
+                        <input type="radio" name="category" value={c.slug} class="peer sr-only" />
+                        <span class="topic-chip">
+                          <span aria-hidden="true" class="text-xl">
+                            {c.icon}
+                          </span>
+                          <span class="i18n-vi" lang="vi">
+                            {c.name.vi}
+                          </span>
+                          <span class="i18n-en" lang="en">
+                            {c.name.en}
+                          </span>
+                        </span>
+                      </label>
+                    ))}
+                  </div>
+                </div>
+              ))
+            }
           </fieldset>
           <Button type="submit" size="lg" class="mt-6 w-full sm:w-auto"><T k="quiz.start" /> <span aria-hidden="true">🚀</span></Button>
           <noscript><p class="mt-4 font-bold text-danger-600">JavaScript is required for the quiz.</p></noscript>
@@ -107,8 +117,8 @@ const quizData = {
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    min-height: 3.5rem;
-    padding: 0.6rem 1rem;
+    min-height: 3rem;
+    padding: 0.5rem 0.9rem;
     border-radius: 1rem;
     border: 2px solid var(--color-ink-200);
     background: #fff;

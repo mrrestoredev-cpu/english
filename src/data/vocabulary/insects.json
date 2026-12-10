@@ -1,0 +1,212 @@
+[
+  {
+    "id": "bee-001",
+    "english": "Bee",
+    "vietnamese": "Con ong",
+    "phonetic": "/biː/",
+    "example": "The bee makes honey.",
+    "exampleTranslation": "Con ong làm ra mật.",
+    "image": "/images/vocabulary/insects/bee.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐝"
+    }
+  },
+  {
+    "id": "butterfly-002",
+    "english": "Butterfly",
+    "vietnamese": "Con bướm",
+    "phonetic": "/ˈbʌtɚflaɪ/",
+    "example": "The butterfly is beautiful.",
+    "exampleTranslation": "Con bướm rất đẹp.",
+    "image": "/images/vocabulary/insects/butterfly.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🦋"
+    }
+  },
+  {
+    "id": "ant-003",
+    "english": "Ant",
+    "vietnamese": "Con kiến",
+    "phonetic": "/ænt/",
+    "example": "Ants are very small.",
+    "exampleTranslation": "Những con kiến rất nhỏ.",
+    "image": "/images/vocabulary/insects/ant.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐜"
+    }
+  },
+  {
+    "id": "ladybug-004",
+    "english": "Ladybug",
+    "vietnamese": "Con bọ rùa",
+    "phonetic": "/ˈleɪdibʌɡ/",
+    "example": "The ladybug is red with black dots.",
+    "exampleTranslation": "Con bọ rùa màu đỏ có chấm đen.",
+    "image": "/images/vocabulary/insects/ladybug.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐞"
+    }
+  },
+  {
+    "id": "spider-005",
+    "english": "Spider",
+    "vietnamese": "Con nhện",
+    "phonetic": "/ˈspaɪdɚ/",
+    "example": "The spider makes a web.",
+    "exampleTranslation": "Con nhện giăng tơ.",
+    "image": "/images/vocabulary/insects/spider.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🕷️"
+    }
+  },
+  {
+    "id": "mosquito-006",
+    "english": "Mosquito",
+    "vietnamese": "Con muỗi",
+    "phonetic": "/məˈskiːtoʊ/",
+    "example": "A mosquito bites me.",
+    "exampleTranslation": "Một con muỗi đốt tôi.",
+    "image": "/images/vocabulary/insects/mosquito.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🦟"
+    }
+  },
+  {
+    "id": "beetle-007",
+    "english": "Beetle",
+    "vietnamese": "Con bọ cánh cứng",
+    "phonetic": "/ˈbiːtl/",
+    "example": "The beetle is black and shiny.",
+    "exampleTranslation": "Con bọ cánh cứng màu đen và bóng.",
+    "image": "/images/vocabulary/insects/beetle.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🪲"
+    }
+  },
+  {
+    "id": "cricket-008",
+    "english": "Cricket",
+    "vietnamese": "Con dế",
+    "phonetic": "/ˈkrɪkɪt/",
+    "example": "I hear a cricket at night.",
+    "exampleTranslation": "Tôi nghe tiếng dế vào ban đêm.",
+    "image": "/images/vocabulary/insects/cricket.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🦗"
+    }
+  },
+  {
+    "id": "snail-009",
+    "english": "Snail",
+    "vietnamese": "Con ốc sên",
+    "phonetic": "/sneɪl/",
+    "example": "The snail is very slow.",
+    "exampleTranslation": "Con ốc sên rất chậm.",
+    "image": "/images/vocabulary/insects/snail.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐌"
+    }
+  },
+  {
+    "id": "worm-010",
+    "english": "Worm",
+    "vietnamese": "Con giun",
+    "phonetic": "/wɝːm/",
+    "example": "The bird eats a worm.",
+    "exampleTranslation": "Con chim ăn một con giun.",
+    "image": "/images/vocabulary/insects/worm.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🪱"
+    }
+  },
+  {
+    "id": "caterpillar-011",
+    "english": "Caterpillar",
+    "vietnamese": "Con sâu bướm",
+    "phonetic": "/ˈkætɚpɪlɚ/",
+    "example": "The caterpillar eats leaves.",
+    "exampleTranslation": "Con sâu bướm ăn lá cây.",
+    "image": "/images/vocabulary/insects/caterpillar.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐛"
+    }
+  },
+  {
+    "id": "cockroach-012",
+    "english": "Cockroach",
+    "vietnamese": "Con gián",
+    "phonetic": "/ˈkɑːkroʊtʃ/",
+    "example": "I don't like cockroaches.",
+    "exampleTranslation": "Tôi không thích gián.",
+    "image": "/images/vocabulary/insects/cockroach.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🪳"
+    }
+  },
+  {
+    "id": "scorpion-013",
+    "english": "Scorpion",
+    "vietnamese": "Con bọ cạp",
+    "phonetic": "/ˈskɔːrpiən/",
+    "example": "The scorpion lives in the desert.",
+    "exampleTranslation": "Con bọ cạp sống ở sa mạc.",
+    "image": "/images/vocabulary/insects/scorpion.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🦂"
+    }
+  },
+  {
+    "id": "spider-web-014",
+    "english": "Spider web",
+    "vietnamese": "Mạng nhện",
+    "phonetic": "/ˈspaɪdɚ web/",
+    "example": "There is a spider web in the corner.",
+    "exampleTranslation": "Có một mạng nhện ở trong góc.",
+    "image": "/images/vocabulary/insects/spider-web.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🕸️"
+    }
+  },
+  {
+    "id": "insect-015",
+    "english": "Insect",
+    "vietnamese": "Côn trùng",
+    "phonetic": "/ˈɪnsekt/",
+    "example": "An insect has six legs.",
+    "exampleTranslation": "Côn trùng có sáu chân.",
+    "image": "/images/vocabulary/insects/insect.svg",
+    "category": "insects",
+    "art": {
+      "type": "emoji",
+      "value": "🐞🐜"
+    }
+  }
+]

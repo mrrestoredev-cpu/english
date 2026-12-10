@@ -1,0 +1,366 @@
+[
+  {
+    "id": "giraffe-001",
+    "english": "Giraffe",
+    "vietnamese": "Con hươu cao cổ",
+    "phonetic": "/dʒəˈræf/",
+    "example": "The giraffe has a long neck.",
+    "exampleTranslation": "Con hươu cao cổ có cái cổ dài.",
+    "image": "/images/vocabulary/wild-animals/giraffe.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦒"
+    }
+  },
+  {
+    "id": "zebra-002",
+    "english": "Zebra",
+    "vietnamese": "Con ngựa vằn",
+    "phonetic": "/ˈziːbrə/",
+    "example": "The zebra has black and white stripes.",
+    "exampleTranslation": "Con ngựa vằn có sọc đen và trắng.",
+    "image": "/images/vocabulary/wild-animals/zebra.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦓"
+    }
+  },
+  {
+    "id": "bear-003",
+    "english": "Bear",
+    "vietnamese": "Con gấu",
+    "phonetic": "/ber/",
+    "example": "The bear likes honey.",
+    "exampleTranslation": "Con gấu thích mật ong.",
+    "image": "/images/vocabulary/wild-animals/bear.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐻"
+    }
+  },
+  {
+    "id": "panda-004",
+    "english": "Panda",
+    "vietnamese": "Con gấu trúc",
+    "phonetic": "/ˈpændə/",
+    "example": "The panda eats bamboo.",
+    "exampleTranslation": "Con gấu trúc ăn tre.",
+    "image": "/images/vocabulary/wild-animals/panda.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐼"
+    }
+  },
+  {
+    "id": "koala-005",
+    "english": "Koala",
+    "vietnamese": "Con gấu túi koala",
+    "phonetic": "/koʊˈɑːlə/",
+    "example": "The koala sleeps in a tree.",
+    "exampleTranslation": "Con koala ngủ trên cây.",
+    "image": "/images/vocabulary/wild-animals/koala.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐨"
+    }
+  },
+  {
+    "id": "kangaroo-006",
+    "english": "Kangaroo",
+    "vietnamese": "Con chuột túi",
+    "phonetic": "/ˌkæŋɡəˈruː/",
+    "example": "The kangaroo can jump far.",
+    "exampleTranslation": "Con chuột túi có thể nhảy xa.",
+    "image": "/images/vocabulary/wild-animals/kangaroo.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦘"
+    }
+  },
+  {
+    "id": "fox-007",
+    "english": "Fox",
+    "vietnamese": "Con cáo",
+    "phonetic": "/fɑːks/",
+    "example": "The fox is clever.",
+    "exampleTranslation": "Con cáo rất tinh ranh.",
+    "image": "/images/vocabulary/wild-animals/fox.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦊"
+    }
+  },
+  {
+    "id": "wolf-008",
+    "english": "Wolf",
+    "vietnamese": "Con chó sói",
+    "phonetic": "/wʊlf/",
+    "example": "The wolf lives in the forest.",
+    "exampleTranslation": "Con chó sói sống trong rừng.",
+    "image": "/images/vocabulary/wild-animals/wolf.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐺"
+    }
+  },
+  {
+    "id": "deer-009",
+    "english": "Deer",
+    "vietnamese": "Con hươu, con nai",
+    "phonetic": "/dɪr/",
+    "example": "The deer runs very fast.",
+    "exampleTranslation": "Con nai chạy rất nhanh.",
+    "image": "/images/vocabulary/wild-animals/deer.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦌"
+    }
+  },
+  {
+    "id": "hippo-010",
+    "english": "Hippo",
+    "vietnamese": "Con hà mã",
+    "phonetic": "/ˈhɪpoʊ/",
+    "example": "The hippo likes water.",
+    "exampleTranslation": "Con hà mã thích nước.",
+    "image": "/images/vocabulary/wild-animals/hippo.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦛"
+    }
+  },
+  {
+    "id": "rhino-011",
+    "english": "Rhino",
+    "vietnamese": "Con tê giác",
+    "phonetic": "/ˈraɪnoʊ/",
+    "example": "The rhino has a big horn.",
+    "exampleTranslation": "Con tê giác có một cái sừng to.",
+    "image": "/images/vocabulary/wild-animals/rhino.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦏"
+    }
+  },
+  {
+    "id": "crocodile-012",
+    "english": "Crocodile",
+    "vietnamese": "Con cá sấu",
+    "phonetic": "/ˈkrɑːkədaɪl/",
+    "example": "The crocodile has sharp teeth.",
+    "exampleTranslation": "Con cá sấu có hàm răng sắc nhọn.",
+    "image": "/images/vocabulary/wild-animals/crocodile.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐊"
+    }
+  },
+  {
+    "id": "snake-013",
+    "english": "Snake",
+    "vietnamese": "Con rắn",
+    "phonetic": "/sneɪk/",
+    "example": "The snake is long.",
+    "exampleTranslation": "Con rắn rất dài.",
+    "image": "/images/vocabulary/wild-animals/snake.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐍"
+    }
+  },
+  {
+    "id": "owl-014",
+    "english": "Owl",
+    "vietnamese": "Con cú",
+    "phonetic": "/aʊl/",
+    "example": "The owl can see at night.",
+    "exampleTranslation": "Con cú có thể nhìn vào ban đêm.",
+    "image": "/images/vocabulary/wild-animals/owl.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦉"
+    }
+  },
+  {
+    "id": "eagle-015",
+    "english": "Eagle",
+    "vietnamese": "Con đại bàng",
+    "phonetic": "/ˈiːɡl/",
+    "example": "The eagle flies very high.",
+    "exampleTranslation": "Con đại bàng bay rất cao.",
+    "image": "/images/vocabulary/wild-animals/eagle.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦅"
+    }
+  },
+  {
+    "id": "penguin-016",
+    "english": "Penguin",
+    "vietnamese": "Con chim cánh cụt",
+    "phonetic": "/ˈpeŋɡwɪn/",
+    "example": "Penguins live in cold places.",
+    "exampleTranslation": "Chim cánh cụt sống ở những nơi lạnh giá.",
+    "image": "/images/vocabulary/wild-animals/penguin.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐧"
+    }
+  },
+  {
+    "id": "camel-017",
+    "english": "Camel",
+    "vietnamese": "Con lạc đà",
+    "phonetic": "/ˈkæml/",
+    "example": "The camel lives in the desert.",
+    "exampleTranslation": "Con lạc đà sống ở sa mạc.",
+    "image": "/images/vocabulary/wild-animals/camel.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐫"
+    }
+  },
+  {
+    "id": "gorilla-018",
+    "english": "Gorilla",
+    "vietnamese": "Con khỉ đột",
+    "phonetic": "/ɡəˈrɪlə/",
+    "example": "The gorilla is very strong.",
+    "exampleTranslation": "Con khỉ đột rất khỏe.",
+    "image": "/images/vocabulary/wild-animals/gorilla.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦍"
+    }
+  },
+  {
+    "id": "leopard-019",
+    "english": "Leopard",
+    "vietnamese": "Con báo",
+    "phonetic": "/ˈlepɚd/",
+    "example": "The leopard has spots.",
+    "exampleTranslation": "Con báo có những đốm.",
+    "image": "/images/vocabulary/wild-animals/leopard.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐆"
+    }
+  },
+  {
+    "id": "squirrel-020",
+    "english": "Squirrel",
+    "vietnamese": "Con sóc",
+    "phonetic": "/ˈskwɝːəl/",
+    "example": "The squirrel eats nuts.",
+    "exampleTranslation": "Con sóc ăn các loại hạt.",
+    "image": "/images/vocabulary/wild-animals/squirrel.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐿️"
+    }
+  },
+  {
+    "id": "bat-021",
+    "english": "Bat",
+    "vietnamese": "Con dơi",
+    "phonetic": "/bæt/",
+    "example": "Bats sleep in the day.",
+    "exampleTranslation": "Dơi ngủ vào ban ngày.",
+    "image": "/images/vocabulary/wild-animals/bat.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦇"
+    }
+  },
+  {
+    "id": "peacock-022",
+    "english": "Peacock",
+    "vietnamese": "Con công",
+    "phonetic": "/ˈpiːkɑːk/",
+    "example": "The peacock has beautiful feathers.",
+    "exampleTranslation": "Con công có bộ lông rất đẹp.",
+    "image": "/images/vocabulary/wild-animals/peacock.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦚"
+    }
+  },
+  {
+    "id": "flamingo-023",
+    "english": "Flamingo",
+    "vietnamese": "Con hồng hạc",
+    "phonetic": "/fləˈmɪŋɡoʊ/",
+    "example": "The flamingo stands on one leg.",
+    "exampleTranslation": "Con hồng hạc đứng bằng một chân.",
+    "image": "/images/vocabulary/wild-animals/flamingo.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦩"
+    }
+  },
+  {
+    "id": "hedgehog-024",
+    "english": "Hedgehog",
+    "vietnamese": "Con nhím",
+    "phonetic": "/ˈhedʒhɑːɡ/",
+    "example": "The hedgehog is small and spiky.",
+    "exampleTranslation": "Con nhím nhỏ và có nhiều gai.",
+    "image": "/images/vocabulary/wild-animals/hedgehog.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦔"
+    }
+  },
+  {
+    "id": "swan-025",
+    "english": "Swan",
+    "vietnamese": "Con thiên nga",
+    "phonetic": "/swɑːn/",
+    "example": "The swan swims on the lake.",
+    "exampleTranslation": "Con thiên nga bơi trên hồ.",
+    "image": "/images/vocabulary/wild-animals/swan.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🦢"
+    }
+  },
+  {
+    "id": "polar-bear-026",
+    "english": "Polar bear",
+    "vietnamese": "Con gấu Bắc Cực",
+    "phonetic": "/ˈpoʊlɚ ber/",
+    "example": "The polar bear lives on the ice.",
+    "exampleTranslation": "Gấu Bắc Cực sống trên băng.",
+    "image": "/images/vocabulary/wild-animals/polar-bear.svg",
+    "category": "wild-animals",
+    "art": {
+      "type": "emoji",
+      "value": "🐻‍❄️"
+    }
+  }
+]

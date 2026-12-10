@@ -1,0 +1,282 @@
+[
+  {
+    "id": "environment-001",
+    "english": "Environment",
+    "vietnamese": "Môi trường",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "example": "We must protect the environment.",
+    "exampleTranslation": "Chúng ta phải bảo vệ môi trường.",
+    "image": "/images/vocabulary/environment/environment.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🌳🌍"
+    }
+  },
+  {
+    "id": "recycle-002",
+    "english": "Recycle",
+    "vietnamese": "Tái chế",
+    "phonetic": "/ˌriːˈsaɪkl/",
+    "example": "Recycle plastic bottles.",
+    "exampleTranslation": "Hãy tái chế chai nhựa.",
+    "image": "/images/vocabulary/environment/recycle.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "♻️"
+    }
+  },
+  {
+    "id": "rubbish-003",
+    "english": "Rubbish",
+    "vietnamese": "Rác",
+    "phonetic": "/ˈrʌbɪʃ/",
+    "example": "Put your rubbish in the bin.",
+    "exampleTranslation": "Hãy bỏ rác vào thùng.",
+    "image": "/images/vocabulary/environment/rubbish.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🚮"
+    }
+  },
+  {
+    "id": "bin-004",
+    "english": "Bin",
+    "vietnamese": "Thùng rác",
+    "phonetic": "/bɪn/",
+    "example": "The bin is full.",
+    "exampleTranslation": "Thùng rác đầy rồi.",
+    "image": "/images/vocabulary/environment/bin.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🗑️"
+    }
+  },
+  {
+    "id": "plastic-bag-005",
+    "english": "Plastic bag",
+    "vietnamese": "Túi ni lông",
+    "phonetic": "/ˌplæstɪk ˈbæɡ/",
+    "example": "Use fewer plastic bags.",
+    "exampleTranslation": "Hãy dùng ít túi ni lông hơn.",
+    "image": "/images/vocabulary/environment/plastic-bag.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🛍️"
+    }
+  },
+  {
+    "id": "pollution-006",
+    "english": "Pollution",
+    "vietnamese": "Ô nhiễm",
+    "phonetic": "/pəˈluːʃn/",
+    "example": "Cars cause air pollution.",
+    "exampleTranslation": "Ô tô gây ô nhiễm không khí.",
+    "image": "/images/vocabulary/environment/pollution.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🏭💨"
+    }
+  },
+  {
+    "id": "save-water-007",
+    "english": "Save water",
+    "vietnamese": "Tiết kiệm nước",
+    "phonetic": "/seɪv ˈwɔːtɚ/",
+    "example": "Turn off the tap to save water.",
+    "exampleTranslation": "Hãy khóa vòi nước để tiết kiệm nước.",
+    "image": "/images/vocabulary/environment/save-water.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🚰"
+    }
+  },
+  {
+    "id": "plant-trees-008",
+    "english": "Plant trees",
+    "vietnamese": "Trồng cây",
+    "phonetic": "/plænt triːz/",
+    "example": "We plant trees at school.",
+    "exampleTranslation": "Chúng tôi trồng cây ở trường.",
+    "image": "/images/vocabulary/environment/plant-trees.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🌳🧑‍🌾"
+    }
+  },
+  {
+    "id": "clean-up-009",
+    "english": "Clean up",
+    "vietnamese": "Dọn dẹp sạch sẽ",
+    "phonetic": "/kliːn ˈʌp/",
+    "example": "Let's clean up the beach.",
+    "exampleTranslation": "Cùng dọn sạch bãi biển nào.",
+    "image": "/images/vocabulary/environment/clean-up.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🧤🗑️"
+    }
+  },
+  {
+    "id": "protect-010",
+    "english": "Protect",
+    "vietnamese": "Bảo vệ",
+    "phonetic": "/prəˈtekt/",
+    "example": "Protect wild animals.",
+    "exampleTranslation": "Hãy bảo vệ động vật hoang dã.",
+    "image": "/images/vocabulary/environment/protect.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🛡️"
+    }
+  },
+  {
+    "id": "air-011",
+    "english": "Air",
+    "vietnamese": "Không khí",
+    "phonetic": "/er/",
+    "example": "The air in the forest is fresh.",
+    "exampleTranslation": "Không khí trong rừng rất trong lành.",
+    "image": "/images/vocabulary/environment/air.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🍃💨"
+    }
+  },
+  {
+    "id": "reuse-012",
+    "english": "Reuse",
+    "vietnamese": "Tái sử dụng",
+    "phonetic": "/ˌriːˈjuːz/",
+    "example": "Reuse your shopping bag.",
+    "exampleTranslation": "Hãy tái sử dụng túi mua sắm.",
+    "image": "/images/vocabulary/environment/reuse.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🔁"
+    }
+  },
+  {
+    "id": "reduce-013",
+    "english": "Reduce",
+    "vietnamese": "Giảm bớt",
+    "phonetic": "/rɪˈduːs/",
+    "example": "Reduce the rubbish you make.",
+    "exampleTranslation": "Hãy giảm bớt lượng rác bạn thải ra.",
+    "image": "/images/vocabulary/environment/reduce.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "📉"
+    }
+  },
+  {
+    "id": "litter-014",
+    "english": "Litter",
+    "vietnamese": "Xả rác",
+    "phonetic": "/ˈlɪtɚ/",
+    "example": "Don't litter in the park.",
+    "exampleTranslation": "Đừng xả rác trong công viên.",
+    "image": "/images/vocabulary/environment/litter.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🚯"
+    }
+  },
+  {
+    "id": "electric-car-015",
+    "english": "Electric car",
+    "vietnamese": "Ô tô điện",
+    "phonetic": "/ɪˌlektrɪk ˈkɑːr/",
+    "example": "Electric cars are quiet and clean.",
+    "exampleTranslation": "Ô tô điện chạy êm và sạch.",
+    "image": "/images/vocabulary/environment/electric-car.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🚗⚡"
+    }
+  },
+  {
+    "id": "solar-energy-016",
+    "english": "Solar energy",
+    "vietnamese": "Năng lượng mặt trời",
+    "phonetic": "/ˌsoʊlɚ ˈenɚdʒi/",
+    "example": "Solar energy comes from the sun.",
+    "exampleTranslation": "Năng lượng mặt trời đến từ mặt trời.",
+    "image": "/images/vocabulary/environment/solar-energy.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "☀️⚡"
+    }
+  },
+  {
+    "id": "energy-017",
+    "english": "Energy",
+    "vietnamese": "Năng lượng",
+    "phonetic": "/ˈenɚdʒi/",
+    "example": "We need energy to live.",
+    "exampleTranslation": "Chúng ta cần năng lượng để sống.",
+    "image": "/images/vocabulary/environment/energy.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "💡⚡"
+    }
+  },
+  {
+    "id": "rainforest-018",
+    "english": "Rainforest",
+    "vietnamese": "Rừng mưa nhiệt đới",
+    "phonetic": "/ˈreɪnfɔːrɪst/",
+    "example": "Many animals live in the rainforest.",
+    "exampleTranslation": "Nhiều loài vật sống trong rừng mưa nhiệt đới.",
+    "image": "/images/vocabulary/environment/rainforest.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🌴🌧️"
+    }
+  },
+  {
+    "id": "endangered-019",
+    "english": "Endangered",
+    "vietnamese": "Có nguy cơ tuyệt chủng",
+    "phonetic": "/ɪnˈdeɪndʒɚd/",
+    "example": "Some tigers are endangered.",
+    "exampleTranslation": "Một số loài hổ có nguy cơ tuyệt chủng.",
+    "image": "/images/vocabulary/environment/endangered.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🐼⚠️"
+    }
+  },
+  {
+    "id": "compost-020",
+    "english": "Compost",
+    "vietnamese": "Phân hữu cơ",
+    "phonetic": "/ˈkɑːmpoʊst/",
+    "example": "We make compost from old leaves.",
+    "exampleTranslation": "Chúng tôi làm phân hữu cơ từ lá khô.",
+    "image": "/images/vocabulary/environment/compost.svg",
+    "category": "environment",
+    "art": {
+      "type": "emoji",
+      "value": "🍂🪱"
+    }
+  }
+]
