@@ -5,8 +5,11 @@
  *  - [data-speak] pronunciation buttons
  *  - hydrating progress UI ([data-learned-badge], [data-cat-progress])
  */
-import { applyI18nAttrs, bi, getLang, setLang } from './i18n';
+import { applyI18nAttrs, bi, getLang, setLang, tr } from './i18n';
 import { isSpeechSupported, say } from './speech';
+import { getSettings, saveSettings } from './settings';
+import { SAMPLE_CLIP, SAMPLE_TEXT, voices } from '../data/voices';
+import { toast } from './toast';
 import { loadProgress, PROGRESS_EVENT } from './progress';
 import type { ProgressState } from '../types';
 
@@ -55,6 +58,55 @@ document.addEventListener('click', (e) => {
   });
   if (!ok) btn.classList.remove('is-speaking');
 });
+
+/* ---------- Voice settings dialog ---------- */
+const dialog = document.getElementById('voice-settings') as HTMLDialogElement | null;
+if (dialog) {
+  // A voice not offered in this build (recordings incomplete) falls back to the default.
+  const chosen = dialog.querySelector<HTMLInputElement>(`input[name="voice"][value="${getSettings().voice}"]`);
+  if (chosen?.disabled) saveSettings({ voice: 'af_heart' });
+  const syncForm = () => {
+    const s = getSettings();
+    dialog.querySelectorAll<HTMLInputElement>('input[name="voice"]').forEach((r) => (r.checked = r.value === s.voice));
+    dialog.querySelectorAll<HTMLInputElement>('input[name="speed"]').forEach((r) => (r.checked = r.value === s.speed));
+  };
+  if (!isSpeechSupported()) {
+    const row = dialog.querySelector<HTMLElement>('[data-voice-row="device"]');
+    row?.classList.add('is-disabled');
+    row?.querySelectorAll<HTMLInputElement | HTMLButtonElement>('input, button').forEach((el) => (el.disabled = true));
+    row?.setAttribute('title', tr('voice.unsupported'));
+  }
+  document.addEventListener('click', (e) => {
+    if (!(e.target as HTMLElement).closest('[data-open-settings]')) return;
+    syncForm();
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+  });
+  // Click on the backdrop closes the dialog.
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('change', (e) => {
+    const input = e.target as HTMLInputElement;
+    if (input.name === 'voice') {
+      const next = saveSettings({ voice: input.value as never });
+      const v = voices.find((x) => x.id === next.voice)!;
+      say(SAMPLE_TEXT, SAMPLE_CLIP, {}, v);
+      toast(bi('voice.saved', { name: getLang() === 'en' ? v.name.en : v.name.vi }), 'success', 1800);
+    }
+    if (input.name === 'speed') {
+      saveSettings({ speed: input.value as never });
+      say(SAMPLE_TEXT, SAMPLE_CLIP);
+    }
+  });
+  dialog.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-voice-preview]');
+    if (!btn) return;
+    e.preventDefault();
+    const v = voices.find((x) => x.id === btn.dataset.voicePreview);
+    if (v) say(SAMPLE_TEXT, SAMPLE_CLIP, {}, v);
+  });
+}
 
 /* ---------- Progress hydration ---------- */
 function hydrate(state: ProgressState) {

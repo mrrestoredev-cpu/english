@@ -1,0 +1,112 @@
+---
+/**
+ * Voice settings dialog (native <dialog>). Opened by any [data-open-settings]
+ * button; behaviour lives in src/scripts/global.ts.
+ */
+import T from './T.astro';
+import { speeds, voices } from '../data/voices';
+import { voiceReady } from '../data/voice-availability';
+---
+<dialog
+  id="voice-settings"
+  aria-labelledby="vs-title"
+  class="m-auto w-[min(32rem,calc(100vw-2rem))] rounded-card border-0 bg-white p-0 text-ink-900 shadow-2xl backdrop:bg-ink-900/40"
+>
+  <form method="dialog" class="p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <h2 id="vs-title" class="flex items-center gap-2 text-h3 font-black"><span aria-hidden="true">🔊</span> <T k="voice.title" /></h2>
+      <button type="submit" class="btn btn-ghost btn-icon size-10 min-h-10 min-w-10 text-xl" aria-label="Close" data-i18n-attrs="aria-label=nav.close">✕</button>
+    </div>
+
+    <fieldset class="mt-4">
+      <legend class="text-sm font-black uppercase tracking-wider text-ink-500"><T k="voice.voice" /></legend>
+      <div class="mt-2 space-y-2">
+        {
+          voices.map((v) => (
+            <div
+              class:list={['vs-option flex items-center gap-2 rounded-2xl border-2 border-ink-200 p-2.5 transition sm:gap-3 sm:p-3', !voiceReady[v.id] && 'is-disabled']}
+              data-voice-row={v.id}
+              data-voice-ready={voiceReady[v.id] ? '1' : '0'}
+            >
+              <label class="flex min-w-0 flex-1 cursor-pointer items-center gap-2 sm:gap-3">
+                <input type="radio" name="voice" value={v.id} class="size-5 accent-brand-600" disabled={!voiceReady[v.id]} />
+                <span class="text-2xl sm:text-3xl" aria-hidden="true">
+                  {v.emoji}
+                </span>
+                <span class="min-w-0">
+                  <span class="block font-black">
+                    <span class="i18n-vi" lang="vi">
+                      {v.name.vi}
+                    </span>
+                    <span class="i18n-en" lang="en">
+                      {v.name.en}
+                    </span>
+                    {!voiceReady[v.id] && (
+                      <span class="badge ml-1 bg-sun-100 align-middle text-sun-700">
+                        <T k="voice.soon" />
+                      </span>
+                    )}
+                  </span>
+                  <span class="block text-sm text-ink-500">
+                    <span class="i18n-vi" lang="vi">
+                      {v.description.vi}
+                    </span>
+                    <span class="i18n-en" lang="en">
+                      {v.description.en}
+                    </span>
+                  </span>
+                </span>
+              </label>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm size-10 min-w-10 shrink-0 px-0 sm:w-auto sm:px-3"
+                data-voice-preview={v.id}
+                disabled={!voiceReady[v.id]}
+                aria-label={`Nghe thử / Try: ${v.name.en}`}
+              >
+                ▶<span class="hidden sm:inline"> <T k="voice.try" /></span>
+              </button>
+            </div>
+          ))
+        }
+      </div>
+    </fieldset>
+
+    <fieldset class="mt-5">
+      <legend class="text-sm font-black uppercase tracking-wider text-ink-500"><T k="voice.speed" /></legend>
+      <div class="mt-2 grid grid-cols-3 gap-2">
+        {
+          speeds.map((s) => (
+            <label class="vs-speed cursor-pointer">
+              <input type="radio" name="speed" value={s.id} class="peer sr-only" />
+              <span class="flex min-h-12 items-center justify-center gap-1.5 rounded-2xl border-2 border-ink-200 font-extrabold text-ink-700 transition peer-checked:border-brand-500 peer-checked:bg-brand-50 peer-checked:text-brand-700 peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-brand-500">
+                <span aria-hidden="true">{s.emoji}</span>
+                <span class="i18n-vi" lang="vi">
+                  {s.label.vi}
+                </span>
+                <span class="i18n-en" lang="en">
+                  {s.label.en}
+                </span>
+              </span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+
+    <p class="mt-4 text-sm text-ink-500"><T k="voice.note" /></p>
+    <div class="mt-5 flex justify-end">
+      <button type="submit" class="btn btn-primary"><T k="voice.done" /></button>
+    </div>
+  </form>
+</dialog>
+
+<style>
+  .vs-option:has(input:checked) {
+    border-color: var(--color-brand-500);
+    background: var(--color-brand-50);
+  }
+  .vs-option.is-disabled {
+    opacity: 0.5;
+  }
+</style>

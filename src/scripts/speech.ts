@@ -4,6 +4,8 @@
  */
 import { bi } from './i18n';
 import { toast } from './toast';
+import { currentRate, currentVoice, voiceUrl } from './settings';
+import type { VoiceOption } from '../data/voices';
 
 let cachedVoice: SpeechSynthesisVoice | null | undefined;
 let warnedNoVoice = false;
@@ -78,7 +80,8 @@ function getClip(url: string): HTMLAudioElement {
 
 /** Warm the cache so the next tap plays instantly. */
 export function preloadClip(url?: string): void {
-  if (url) getClip(url);
+  const u = voiceUrl(url);
+  if (u) getClip(u);
 }
 
 export function stopAll(): void {
@@ -93,35 +96,46 @@ export function stopAll(): void {
  * Play the natural-voice recording at `url`; if it is missing or cannot play,
  * fall back to the browser's speech synthesis for `text`.
  */
-export function say(text: string, url?: string, opts: SpeakOptions = {}): boolean {
-  if (!url || typeof Audio === 'undefined') return speak(text, opts);
-  stopAll();
+function playClip(url: string, rate: number, onEnd: () => void, onFail: () => void): void {
   const a = getClip(url);
   currentClip = a;
   let settled = false;
-  const finish = () => {
+  const done = (ok: boolean) => {
     if (settled) return;
     settled = true;
     a.onended = null;
     a.onerror = null;
-    opts.onEnd?.();
+    if (!ok && currentClip === a) currentClip = null;
+    (ok ? onEnd : onFail)();
   };
-  const fallback = () => {
-    if (settled) return;
-    settled = true;
-    a.onended = null;
-    a.onerror = null;
-    if (currentClip === a) currentClip = null;
-    speak(text, opts);
-  };
-  a.onended = finish;
-  a.onerror = fallback;
+  a.onended = () => done(true);
+  a.onerror = () => done(false);
+  a.playbackRate = rate;
+  (a as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true;
   try {
     a.currentTime = 0;
   } catch {
     /* not yet seekable */
   }
   const p = a.play();
-  if (p) p.catch((err: unknown) => (err instanceof DOMException && err.name === 'AbortError' ? finish() : fallback()));
+  if (p) p.catch((err: unknown) => done(err instanceof DOMException && err.name === 'AbortError'));
+}
+
+/**
+ * Play the natural-voice recording for `text`. `url` is the default-voice
+ * path (/audio/…); it is mapped to the voice chosen in the settings.
+ * Fallback chain: chosen voice → default voice → device speech synthesis.
+ */
+export function say(text: string, url?: string, opts: SpeakOptions = {}, voice: VoiceOption = currentVoice()): boolean {
+  const rate = currentRate();
+  const deviceSpeak = () => speak(text, { ...opts, rate: (opts.rate ?? 0.85) * rate });
+  const primary = voiceUrl(url, voice);
+  if (!primary || typeof Audio === 'undefined') return deviceSpeak();
+  stopAll();
+  const end = () => opts.onEnd?.();
+  playClip(primary, rate, end, () => {
+    if (url && primary !== url) playClip(url, rate, end, deviceSpeak);
+    else deviceSpeak();
+  });
   return true;
 }

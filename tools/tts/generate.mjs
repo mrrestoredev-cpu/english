@@ -23,10 +23,15 @@ import { KokoroTTS } from 'kokoro-js';
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..', '..');
 const vocabDir = join(root, 'src/data/vocabulary');
-const audioDir = join(root, 'public/audio');
+/**
+ * The default voice lives in public/audio/…; extra voices (chosen in the
+ * site's voice settings) live in public/audio/v/<voice>/… with the same paths.
+ * Keep the list in sync with src/data/voices.ts.
+ */
+const DEFAULT_VOICE = 'af_heart';
+const VOICE = process.env.VOICE || DEFAULT_VOICE;
+const audioDir = VOICE === DEFAULT_VOICE ? join(root, 'public/audio') : join(root, 'public/audio/v', VOICE);
 const manifestPath = join(audioDir, 'manifest.json');
-
-const VOICE = process.env.VOICE || 'af_heart';
 const WORD_SPEED = 0.8; // slower and clearer for children
 const SENTENCE_SPEED = 0.8;
 const args = new Set(process.argv.slice(2));

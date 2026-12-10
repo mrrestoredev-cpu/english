@@ -1,5 +1,6 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
+import VoiceSettings from './VoiceSettings.astro';
 import T from './T.astro';
 import type { UIKey } from '../i18n/ui';
 
@@ -44,7 +45,17 @@ const isActive = (href: string) =>
       </ul>
     </nav>
 
-    <div class="flex items-center gap-2">
+    <div class="flex items-center gap-1.5 sm:gap-2">
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon size-10 min-h-10 min-w-10 text-xl"
+        data-open-settings
+        aria-label="Cài đặt giọng đọc"
+        data-i18n-attrs="aria-label=voice.open|title=voice.open"
+        title="Cài đặt giọng đọc"
+      >
+        <span aria-hidden="true">🔊</span>
+      </button>
       <LanguageSwitcher />
       <button
         type="button"
@@ -83,3 +94,4 @@ const isActive = (href: string) =>
     </ul>
   </nav>
 </header>
+<VoiceSettings />

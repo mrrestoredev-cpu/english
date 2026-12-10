@@ -161,6 +161,21 @@ export const ui = {
   'lesson.goToCard': { vi: 'Mở thẻ {word}', en: 'Open card {word}' },
   'lesson.otherTopics': { vi: 'Chủ đề khác', en: 'Other topics' },
 
+  // Voice settings
+  'voice.title': { vi: 'Cài đặt giọng đọc', en: 'Voice settings' },
+  'voice.open': { vi: 'Cài đặt giọng đọc', en: 'Voice settings' },
+  'voice.voice': { vi: 'Chọn giọng', en: 'Voice' },
+  'voice.speed': { vi: 'Tốc độ đọc', en: 'Speed' },
+  'voice.try': { vi: 'Nghe thử', en: 'Try' },
+  'voice.done': { vi: 'Xong', en: 'Done' },
+  'voice.soon': { vi: 'Sắp có', en: 'Coming soon' },
+  'voice.note': {
+    vi: 'Cài đặt được lưu trên thiết bị này và áp dụng cho mọi nút nghe trên trang.',
+    en: 'Saved on this device and used by every listen button on the site.',
+  },
+  'voice.saved': { vi: 'Đã lưu: giọng {name}', en: 'Saved: {name} voice' },
+  'voice.unsupported': { vi: 'Thiết bị này không có giọng đọc sẵn.', en: 'This device has no built-in voice.' },
+
   // Alphabet & IPA
   'sounds.tabAlphabet': { vi: 'Bảng chữ cái', en: 'Alphabet' },
   'sounds.tabIpa': { vi: 'Phiên âm IPA', en: 'IPA sounds' },

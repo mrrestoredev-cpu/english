@@ -71,6 +71,20 @@ for (const l of grammar.grammarLessons) {
 }
 console.log(`✔ ${grammar.grammarLessons.length} grammar lessons, ${exCount} exercises checked.`);
 
+/* ---------- Extra voices (public/audio/v/<voice>) ---------- */
+{
+  const { readdirSync: rd, existsSync: ex } = await import('node:fs');
+  const walk = (d, out = []) => { for (const n of rd(d, { withFileTypes: true })) n.isDirectory() ? walk(join(d, n.name), out) : n.name.endsWith('.mp3') && out.push(join(d, n.name)); return out; };
+  const base = join(root, 'public/audio');
+  const defaultFiles = walk(base).filter((f) => !f.includes(`${join(base, 'v')}/`)).map((f) => f.slice(base.length + 1));
+  const vDir = join(base, 'v');
+  for (const voice of ex(vDir) ? rd(vDir) : []) {
+    const missing = defaultFiles.filter((f) => !ex(join(vDir, voice, f))).length;
+    if (missing) warnings.push(`voice ${voice}: ${missing} of ${defaultFiles.length} recordings missing (VOICE=${voice} npm run generate) – default voice is used instead`);
+    else console.log(`✔ voice ${voice}: all ${defaultFiles.length} recordings present`);
+  }
+}
+
 if (warnings.length) console.warn(`⚠ ${warnings.length} audio file(s) missing:\n` + warnings.slice(0, 10).join('\n'));
 if (errors.length) {
   console.error(errors.join('\n'));

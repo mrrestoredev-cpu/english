@@ -9,6 +9,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 - Warm, natural pronunciation: about 2,100 pre-recorded MP3s (every word, example sentence and grammar sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Speaking practice: the child taps the microphone and reads the word or sentence aloud. The app grades it (well done / almost / try again, with a score out of 100) and underlines the words it didn't catch
 - Grammar: 8 Cambridge Starters lessons (am/is/are, a/an, plurals, this/that/these/those, there is/are, have/has, can/can't, in/on/under). Each has a picture rule table, spoken examples, and scored practice with 4 exercise types: fill the gap, build the sentence, match the picture, and say the sentence
+- **Voice settings** (🔊 in the header): choose between 3 natural AI voices (Heart, the warm default female voice; Bella, a bright female voice; Michael, a calm male voice) or the device’s own voice, plus a reading speed (slow, normal, fast). Saved per device and applied to every listen button
 - **Alphabet** (`/alphabet`): 26 letters with letter-name IPA, a recorded letter name, an example word with picture and audio, and a 10-round game (listen and pick the letter, match small to capital, pick the first letter of a word)
 - **IPA sounds** (`/ipa`): 45 American-English sounds grouped into short vowels, long vowels, diphthongs, r-vowels and consonants. Each card has an example word with the letters that make the sound highlighted, audio, and a Vietnamese pronunciation tip. A “read the IPA, pick the word” game draws on all 1000 words
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
@@ -212,7 +213,10 @@ npm run generate       # new or changed words only (tracked in public/audio/mani
 VOICE=af_bella npm run generate -- --force   # re-record everything with another voice
 ```
 
-- The default voice is `af_heart`, a warm US-English female voice. Others to try: `af_bella`, `af_nicole`, `af_sarah`, `am_michael`, `am_fenrir`.
+- The default voice is `af_heart`, a warm US-English female voice. Its recordings live in `public/audio/…`.
+- Extra voices offered in the voice settings (`src/data/voices.ts`) live in `public/audio/v/<voice>/…` with the same file names. To record one, run `VOICE=af_bella npm run generate` (or `am_michael`). Playback falls back from the chosen voice to the default voice, then to the device voice, so a voice that is only partly recorded still works.
+- To offer another voice, add it to `src/data/voices.ts`, record it, and check the size first: each voice is about 2,100 files and 22 MB, which uses about 10% of Cloudflare Free’s 20,000-file limit (`npm run build` checks this).
+- Other Kokoro voices to try: `af_nicole`, `af_sarah`, `am_fenrir` (`npm run samples`).
 - Words and sentences are spoken at 0.8× speed for children, with silence trimmed and loudness normalised.
 - The first run downloads the model (~90 MB, q8) from Hugging Face. `ffmpeg` is required (`brew install ffmpeg`).
 
