@@ -57,7 +57,7 @@ export const ui = {
   'home.heroSecondary': { vi: 'Dành cho phụ huynh', en: 'For parents' },
   'home.statWords': { vi: 'từ vựng', en: 'words' },
   'home.statTopics': { vi: 'chủ đề', en: 'topics' },
-  'home.statFree': { vi: 'miễn phí, không quảng cáo', en: 'free, no ads' },
+  'home.statFree': { vi: 'miễn phí', en: 'free' },
   'home.categoriesTitle': { vi: 'Chọn chủ đề em thích', en: 'Pick a topic you like' },
   'home.categoriesLead': {
     vi: 'Mỗi chủ đề có từ 10 từ trở lên, kèm hình minh họa và câu ví dụ đơn giản.',
