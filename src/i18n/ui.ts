@@ -76,7 +76,7 @@ export const ui = {
   'home.benefit1Title': { vi: 'Nhớ từ qua hình ảnh', en: 'Learn with pictures' },
   'home.benefit1Text': { vi: 'Hình minh họa giúp bé liên kết từ mới với sự vật thật.', en: 'Pictures connect new words with real things.' },
   'home.benefit2Title': { vi: 'Phát âm chuẩn', en: 'Clear pronunciation' },
-  'home.benefit2Text': { vi: 'Nghe giọng đọc tiếng Anh và phiên âm IPA cho từng từ.', en: 'Hear English voices and see IPA for every word.' },
+  'home.benefit2Text': { vi: 'Nghe giọng đọc tự nhiên, ấm áp và xem phiên âm IPA cho từng từ.', en: 'Hear a warm, natural voice and see IPA for every word.' },
   'home.benefit3Title': { vi: 'Học ít mà đều', en: 'Little and often' },
   'home.benefit3Text': { vi: 'Mỗi ngày 10–15 phút, có chuỗi ngày học để tạo động lực.', en: '10–15 minutes a day, with a streak to stay motivated.' },
   'home.benefit4Title': { vi: 'An toàn cho trẻ', en: 'Safe for kids' },
@@ -244,7 +244,10 @@ export const ui = {
   'parents.privacy1': { vi: 'Không cần đăng ký tài khoản, không thu thập tên, email hay thông tin cá nhân của trẻ.', en: 'No sign-up. We never collect a child’s name, email or personal data.' },
   'parents.privacy2': { vi: 'Tiến độ học chỉ lưu trong trình duyệt (LocalStorage) trên thiết bị này.', en: 'Progress is stored only in this browser (LocalStorage) on this device.' },
   'parents.privacy3': { vi: 'Không quảng cáo, không trò chuyện công khai, không mạng xã hội, không mã theo dõi bên thứ ba.', en: 'No ads, no public chat, no social features, no third-party trackers.' },
-  'parents.privacy4': { vi: 'Phát âm dùng giọng đọc có sẵn của trình duyệt (Web Speech API).', en: 'Pronunciation uses the browser’s built-in voices (Web Speech API).' },
+  'parents.privacy4': {
+    vi: 'Giọng đọc tự nhiên được tạo sẵn bằng AI mã nguồn mở (Kokoro) và lưu ngay trên website – không gửi dữ liệu ra ngoài.',
+    en: 'Natural voice recordings are pre-generated with open-source AI (Kokoro) and hosted on this site – nothing is sent elsewhere.',
+  },
   'parents.ctaTitle': { vi: 'Cùng con bắt đầu ngay hôm nay', en: 'Start together today' },
 
   // Footer

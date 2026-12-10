@@ -6,7 +6,7 @@ import type { CategorySlug } from '../types';
 import type { ClientWord } from '../data/vocabulary';
 import { bi } from './i18n';
 import { loadProgress, PROGRESS_EVENT, recordStudy, toggleLearned } from './progress';
-import { speak } from './speech';
+import { preloadClip, say } from './speech';
 import { toast } from './toast';
 
 interface LessonData {
@@ -123,7 +123,10 @@ export function initFlashcards(): void {
     el.example.textContent = w.example;
     el.exampleVi.textContent = w.exampleTranslation;
     el.speakWord.dataset.speak = w.english;
+    el.speakWord.dataset.audio = w.audio;
     el.speakExample.dataset.speak = w.example;
+    el.speakExample.dataset.audio = w.exampleAudio;
+    preloadClip(w.audio);
     el.prev.disabled = index === 0;
     el.next.disabled = index === words.length - 1;
     renderProgress();
@@ -184,7 +187,8 @@ export function initFlashcards(): void {
         break;
       case 's':
       case 'S':
-        speak(flipped ? words[index]!.example : words[index]!.english);
+        if (flipped) say(words[index]!.example, words[index]!.exampleAudio);
+        else say(words[index]!.english, words[index]!.audio);
         break;
       case 'l':
       case 'L':

@@ -1,0 +1,13 @@
+{
+  "name": "english-kids-tts",
+  "private": true,
+  "type": "module",
+  "description": "Offline generator for English Kids pronunciation audio (Kokoro-82M, Apache-2.0). Not part of the site build.",
+  "scripts": {
+    "samples": "node generate.mjs --samples",
+    "generate": "node generate.mjs"
+  },
+  "dependencies": {
+    "kokoro-js": "1.2.1"
+  }
+}

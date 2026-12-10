@@ -23,5 +23,8 @@ pnpm-debug.log*
 !.vscode/extensions.json
 .idea/
 
+# TTS voice samples (local listening only)
+tools/tts/samples/
+
 # local Claude Code config
 .claude/

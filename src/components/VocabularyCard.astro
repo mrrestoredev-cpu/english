@@ -1,5 +1,6 @@
 ---
 import type { VocabularyItem } from '../types';
+import { audioFor } from '../data/vocabulary';
 import T from './T.astro';
 
 interface Props {
@@ -40,6 +41,7 @@ const tagProps =
     type="button"
     class="btn btn-secondary btn-sm mt-3"
     data-speak={w.english}
+    data-audio={audioFor(w).word}
     aria-label={`Nghe phát âm / Listen: ${w.english}`}
   >
     <span aria-hidden="true">🔊</span> <T k="common.listen" />

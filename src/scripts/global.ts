@@ -6,7 +6,7 @@
  *  - hydrating progress UI ([data-learned-badge], [data-cat-progress])
  */
 import { applyI18nAttrs, getLang, setLang } from './i18n';
-import { isSpeechSupported, speak } from './speech';
+import { isSpeechSupported, say } from './speech';
 import { loadProgress, PROGRESS_EVENT } from './progress';
 import type { ProgressState } from '../types';
 
@@ -49,7 +49,10 @@ document.addEventListener('click', (e) => {
   const text = btn.dataset.speak;
   if (!text) return;
   btn.classList.add('is-speaking');
-  const ok = speak(text, { rate: btn.dataset.speakRate ? Number(btn.dataset.speakRate) : undefined, onEnd: () => btn.classList.remove('is-speaking') });
+  const ok = say(text, btn.dataset.audio, {
+    rate: btn.dataset.speakRate ? Number(btn.dataset.speakRate) : undefined,
+    onEnd: () => btn.classList.remove('is-speaking'),
+  });
   if (!ok) btn.classList.remove('is-speaking');
 });
 

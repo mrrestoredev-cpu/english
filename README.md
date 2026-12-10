@@ -6,7 +6,7 @@ A free, ad-free English vocabulary website for Vietnamese children aged 6–12, 
 
 - 113 words across 10 topics, each with a Vietnamese translation, IPA, a picture, and an example sentence with its translation
 - Flashcards: flip, previous/next, swipe, keyboard shortcuts, "mark as learned"
-- Pronunciation through the Web Speech API (en-US voice), with a fallback message where it isn't supported
+- Warm, natural pronunciation: 226 pre-recorded MP3s (every word and example sentence) made with the open-source Kokoro voice model. The browser's own voice (Web Speech API) is the fallback
 - Multiple-choice quiz with 4 question types (picture, meaning, English word, listening)
 - A learning dashboard (words learned, lessons done, streak, last 7 days, recent activity, quiz history)
 - Vietnamese/English interface (Vietnamese by default)
@@ -59,6 +59,7 @@ npm install
 | `npm run check` | TypeScript and Astro diagnostics (`astro check`) |
 | `npm run validate` | Validate vocabulary data (fields, duplicates, images, minimum counts) |
 | `npm run images` | Regenerate the SVG illustrations, the OG image and the touch icon from the data |
+| `cd tools/tts && npm install && npm run generate` | Generate pronunciation MP3s for new or changed words (see “Pronunciation audio”) |
 
 Before you push, run `npm run validate && npm run check && npm run build`.
 
@@ -77,6 +78,8 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 │       ├── logo.svg, og-image.png, apple-touch-icon.png
 │       ├── illustrations/    # hero.svg + category-<slug>.svg
 │       └── vocabulary/<category>/<word>.svg   # 113 generated illustrations
+│   └── audio/<category>/<word>[-example].mp3  # 226 natural-voice recordings + manifest.json
+├── tools/tts/                # offline voice generator (own package.json, not installed by the site build)
 ├── scripts/
 │   ├── generate-vocab-images.mjs   # builds the SVG/PNG assets from the data
 │   └── validate-data.mjs           # data integrity checks
@@ -117,6 +120,7 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 - **Progress storage.** `src/scripts/progress.ts` is the only module that touches LocalStorage (key `ek:progress:v1`). Every read goes through `sanitize()`, which drops invalid entries, de-duplicates and clamps numbers. If storage is unavailable, progress is kept in memory. Other tabs stay in sync through the `storage` event.
   - A **lesson** counts as completed when every word in its category is marked as learned.
   - The **streak** is the number of consecutive days with any activity (viewing cards, learning words or finishing a quiz). It ends today, or yesterday if you haven't studied yet today.
+- **Pronunciation audio.** Each speaker button carries `data-audio` (the MP3) and `data-speak` (the text). `say()` in `src/scripts/speech.ts` plays the recording. If the file is missing or can't play, it falls back to `speechSynthesis` with an en-US voice, and shows a message if neither works.
 - **Ready for D1/R2 later.** To sync progress to an account, replace the bodies of `loadProgress` and `saveProgress` with calls to an API route in a Worker script (`main` in `wrangler.toml`) backed by D1. Commented binding stubs are already in `wrangler.toml`. Images could move to R2 by changing the `image` paths in the data.
 
 ## 5. How to add vocabulary
@@ -140,8 +144,9 @@ Before you push, run `npm run validate && npm run check && npm run build`.
    - `id` must be unique and must **never change** once published, because learners' progress is stored by id. The convention is `<word-slug>-<3-digit number>`.
    - `art` controls the generated picture: `emoji` (any emoji), `swatch` (a hex colour, for colour words) or `number` (draws the numeral plus that many dots). If you'd rather use your own artwork, leave `art` out and put a licensed SVG/PNG at the `image` path. The generator never overwrites an existing file for an item without `art`; it only draws a placeholder (the category icon) when the file is missing.
 2. Run `npm run images` to create the illustration.
-3. Run `npm run validate`, which reports duplicates, missing fields and missing images.
-4. The word now shows up in the lesson, the quiz and the dashboard automatically.
+3. Run `cd tools/tts && npm run generate` to record the word and its example sentence. Only new or changed text is generated.
+4. Run `npm run validate`, which reports duplicates, missing fields and missing images, and warns about missing audio.
+5. The word now shows up in the lesson, the quiz and the dashboard automatically.
 
 ## 6. How to add a category
 
@@ -156,9 +161,25 @@ Before you push, run `npm run validate && npm run check && npm run build`.
 2. Add the slug to the `CategorySlug` union in `src/types/index.ts`.
 3. Create `src/data/vocabulary/transport.json` with at least 10 words.
 4. Import it and register it in `vocabularyByCategory` in `src/data/vocabulary.ts`.
-5. Run `npm run images && npm run validate && npm run check`.
+5. Run `npm run images`, then `cd tools/tts && npm run generate`, then `npm run validate && npm run check`.
 
 The new page `/vocabulary/transport` is generated automatically, and the category appears in the homepage, vocabulary page, dashboard and quiz.
+
+## 6b. Pronunciation audio
+
+The recordings are made offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0, so the audio can be published freely) through `kokoro-js`. Nothing is called at runtime, and the MP3s (about 2 MB in total, 48 kbps mono) are committed to the repo.
+
+```bash
+cd tools/tts
+npm install            # ~400 MB of tooling, used only on your machine
+npm run samples        # compare voices in tools/tts/samples/*.mp3
+npm run generate       # new or changed words only (tracked in public/audio/manifest.json)
+VOICE=af_bella npm run generate -- --force   # re-record everything with another voice
+```
+
+- The default voice is `af_heart`, a warm US-English female voice. Others to try: `af_bella`, `af_nicole`, `af_sarah`, `am_michael`, `am_fenrir`.
+- Words and sentences are spoken at 0.8× speed for children, with silence trimmed and loudness normalised.
+- The first run downloads the model (~90 MB, q8) from Hugging Face. `ffmpeg` is required (`brew install ffmpeg`).
 
 ## 7. Deploy to Cloudflare (Workers static assets)
 
@@ -214,7 +235,7 @@ These checks were run against the MVP:
 ## 9. Known limitations
 
 - **Illustrations are emoji-based SVGs.** They need no network, but each operating system draws emoji in its own style, and very old systems may lack some newer emoji (🪥 🪑). You can swap in hand-drawn art later through the `image` field.
-- **Voice quality depends on the device.** Speech uses the browser's installed voices. Some Linux and Firefox setups have no en-US voice (a default voice or a message is used instead), and some in-app browsers block speech altogether.
+- **Recordings are AI-generated.** Kokoro sounds natural, but it isn't a native-speaker recording, and a rare word may come out with an odd stress. Listen to new words before publishing them. The browser voice is used only when a recording is missing.
 - **Progress is per browser and per device.** It isn't synced and is lost if site data is cleared. The dashboard has a reset button.
 - **The quiz always has 10 questions,** drawn randomly from the chosen topic, and there is no spaced repetition yet.
 - **No audio recordings or speech recognition,** so children's pronunciation isn't assessed.
@@ -223,7 +244,7 @@ These checks were run against the MVP:
 
 1. **Optional parent accounts.** Cloudflare D1 plus Pages Functions for cross-device sync and several child profiles per parent, with no child PII.
 2. **Spaced repetition.** Schedule reviews from quiz mistakes, with a "words to review today" list.
-3. **Native-speaker audio** stored in R2 as MP3s, with Web Speech kept as a fallback.
+3. **Native-speaker recordings** for key words (same `/audio/...` paths, optionally served from R2).
 4. **Hand-drawn illustration set** in one consistent style to replace the emoji.
 5. **More content.** Phrases and sentences, phonics, and topics such as clothes, weather, transport and feelings.
 6. **More games.** Matching pairs, spelling with letter tiles, listen-and-type.

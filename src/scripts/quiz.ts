@@ -10,7 +10,7 @@ import type { CategorySlug, Localized, QuizResult } from '../types';
 import type { ClientWord } from '../data/vocabulary';
 import { bi, biText, escapeHtml, tr } from './i18n';
 import { addQuizResult, loadProgress } from './progress';
-import { isSpeechSupported, speak } from './speech';
+import { preloadClip, say } from './speech';
 
 export const QUESTIONS_PER_QUIZ = 10;
 const OPTIONS = 4;
@@ -152,7 +152,8 @@ export function initQuiz(): void {
 
   function start(cat: CategorySlug | 'all') {
     category = cat;
-    questions = buildQuiz(data.words, cat, { withListening: isSpeechSupported() });
+    questions = buildQuiz(data.words, cat, { withListening: typeof Audio !== 'undefined' });
+    questions.forEach((qq) => preloadClip(qq.answer.audio));
     current = 0;
     score = 0;
     mistakes = [];
@@ -183,7 +184,7 @@ export function initQuiz(): void {
       case 'meaning':
         promptText.innerHTML = bi('quiz.qMeaning');
         prompt.innerHTML = `<div class="flex flex-col items-center gap-3"><p class="text-5xl font-black text-ink-900" lang="en">${escapeHtml(w.english)}</p>
-          <button type="button" class="btn btn-secondary btn-sm" data-speak="${escapeHtml(w.english)}">🔊 ${bi('common.listen')}</button></div>`;
+          <button type="button" class="btn btn-secondary btn-sm" data-speak="${escapeHtml(w.english)}" data-audio="${escapeHtml(w.audio)}">🔊 ${bi('common.listen')}</button></div>`;
         break;
       case 'english':
         promptText.innerHTML = bi('quiz.qEnglish');
@@ -191,8 +192,8 @@ export function initQuiz(): void {
         break;
       case 'listen':
         promptText.innerHTML = bi('quiz.qListen');
-        prompt.innerHTML = `<button type="button" class="btn btn-primary btn-lg size-28 rounded-full text-5xl" data-speak="${escapeHtml(w.english)}" aria-label="${escapeHtml(tr('quiz.playAgain'))}">🔊</button>`;
-        window.setTimeout(() => speak(w.english), 350);
+        prompt.innerHTML = `<button type="button" class="btn btn-primary btn-lg size-28 rounded-full text-5xl" data-speak="${escapeHtml(w.english)}" data-audio="${escapeHtml(w.audio)}" aria-label="${escapeHtml(tr('quiz.playAgain'))}">🔊</button>`;
+        window.setTimeout(() => say(w.english, w.audio), 350);
         break;
     }
 
@@ -233,7 +234,7 @@ export function initQuiz(): void {
     feedback.hidden = false;
     scoreEl.innerHTML = bi('quiz.score', { n: score });
     nextBtn.focus({ preventScroll: true });
-    if (correct) speak(item.answer.english);
+    if (correct) say(item.answer.english, item.answer.audio);
   }
 
   function finish() {
@@ -255,7 +256,7 @@ export function initQuiz(): void {
           <img src="${escapeHtml(w.image)}" alt="" width="64" height="64" loading="lazy" class="size-16 shrink-0" />
           <div class="min-w-0 flex-1"><p class="text-lg font-black" lang="en">${escapeHtml(w.english)} <span class="whitespace-nowrap text-sm font-semibold text-ink-400">${escapeHtml(w.phonetic)}</span></p>
           <p class="font-bold text-brand-700" lang="vi">${escapeHtml(w.vietnamese)}</p></div>
-          <button type="button" class="btn btn-secondary btn-icon size-11 shrink-0" data-speak="${escapeHtml(w.english)}" aria-label="${escapeHtml(tr('common.listen'))}: ${escapeHtml(w.english)}">🔊</button>
+          <button type="button" class="btn btn-secondary btn-icon size-11 shrink-0" data-speak="${escapeHtml(w.english)}" data-audio="${escapeHtml(w.audio)}" aria-label="${escapeHtml(tr('common.listen'))}: ${escapeHtml(w.english)}">🔊</button>
         </li>`,
       )
       .join('');
