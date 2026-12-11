@@ -235,6 +235,20 @@ export const ui = {
   // Voice settings
   'voice.title': { vi: 'Cài đặt giọng đọc', en: 'Voice settings' },
   'voice.open': { vi: 'Cài đặt giọng đọc', en: 'Voice settings' },
+
+  // Word search
+  'search.open': { vi: 'Tìm từ vựng', en: 'Search words' },
+  'search.title': { vi: 'Tìm từ vựng', en: 'Find a word' },
+  'search.label': { vi: 'Gõ từ tiếng Anh hoặc tiếng Việt', en: 'Type an English or Vietnamese word' },
+  'search.placeholder': { vi: 'Ví dụ: cat, con mèo…', en: 'e.g. cat, con mèo…' },
+  'search.hint': { vi: 'Gõ không dấu cũng được, ví dụ “con meo”.', en: 'Accents are optional, e.g. “con meo”.' },
+  'search.count': { vi: 'Tìm thấy {n} từ', en: '{n} words found' },
+  'search.more': { vi: 'Hiện {shown}/{n} từ. Gõ thêm để tìm chính xác hơn.', en: 'Showing {shown} of {n}. Keep typing to narrow it down.' },
+  'search.none': { vi: 'Không tìm thấy “{q}”. Thử từ khác nhé!', en: 'No words found for “{q}”. Try another word!' },
+  'search.loading': { vi: 'Đang tải danh sách từ…', en: 'Loading words…' },
+  'search.error': { vi: 'Không tải được danh sách từ. Hãy thử lại.', en: 'Couldn’t load the word list. Please try again.' },
+  'search.clear': { vi: 'Xoá chữ đã gõ', en: 'Clear search' },
+  'search.listen': { vi: 'Nghe “{word}”', en: 'Listen to “{word}”' },
   'voice.voice': { vi: 'Chọn giọng', en: 'Voice' },
   'voice.speed': { vi: 'Tốc độ đọc', en: 'Speed' },
   'voice.try': { vi: 'Nghe thử', en: 'Try' },

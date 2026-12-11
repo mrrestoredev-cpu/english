@@ -1,0 +1,63 @@
+---
+/**
+ * Word search box (English or Vietnamese). Behaviour: src/scripts/search.ts.
+ * Results are rendered client-side from /data/words.json.
+ */
+import T from './T.astro';
+
+interface Props {
+  id: string;
+  /** Results list max height (scrolls inside), e.g. inside the header dialog. */
+  scroll?: boolean;
+}
+const { id, scroll = false } = Astro.props;
+---
+<div data-word-search role="search" class="ws">
+  <label for={id} class="block font-black text-ink-700"><T k="search.label" /></label>
+  <div class="relative mt-2">
+    <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-xl" aria-hidden="true">🔍</span>
+    <input
+      id={id}
+      type="search"
+      inputmode="search"
+      autocomplete="off"
+      autocapitalize="off"
+      spellcheck="false"
+      enterkeyhint="search"
+      maxlength="40"
+      placeholder="Ví dụ: cat, con mèo…"
+      data-i18n-attrs="placeholder=search.placeholder"
+      aria-describedby={`${id}-status`}
+      aria-controls={`${id}-results`}
+      class="h-14 w-full rounded-2xl border-2 border-ink-200 bg-white pl-12 pr-12 text-lg font-bold text-ink-900 placeholder:font-semibold placeholder:text-ink-400 focus:border-brand-500 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-200"
+      data-ws-input
+    />
+    <button
+      type="button"
+      hidden
+      class="btn btn-ghost btn-icon absolute right-1.5 top-1/2 size-11 min-h-11 min-w-11 -translate-y-1/2 text-lg"
+      aria-label="Xoá chữ đã gõ"
+      data-i18n-attrs="aria-label=search.clear"
+      data-ws-clear
+    >
+      <span aria-hidden="true">✕</span>
+    </button>
+  </div>
+  <p id={`${id}-status`} class="mt-2 min-h-6 text-sm font-semibold text-ink-500" role="status" aria-live="polite" data-ws-status></p>
+  <ul
+    id={`${id}-results`}
+    class:list={['mt-2 grid gap-2', scroll ? 'max-h-[min(60vh,32rem)] overflow-y-auto overscroll-contain p-0.5' : 'sm:grid-cols-2 lg:grid-cols-3']}
+    data-ws-results
+  >
+  </ul>
+</div>
+
+<script>
+  import '../scripts/search';
+</script>
+
+<style>
+  .ws input[type='search']::-webkit-search-cancel-button {
+    display: none;
+  }
+</style>

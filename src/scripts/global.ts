@@ -40,6 +40,10 @@ if (menuBtn && menu) {
     }
   });
   window.matchMedia('(min-width: 1280px)').addEventListener('change', (mq) => mq.matches && setOpen(false));
+  // Opening a dialog (voice settings) from inside the menu closes the menu behind it.
+  menu.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('[data-open-settings], [data-open-search]')) setOpen(false);
+  });
 }
 
 /* ---------- Desktop dropdown menus ---------- */

@@ -143,6 +143,15 @@ export function initFlashcards(): void {
     render();
   }
 
+  // A link to another word of this topic (e.g. from word search) only changes the hash.
+  window.addEventListener('hashchange', () => {
+    const i = ids.indexOf(decodeURIComponent(location.hash.slice(1)));
+    if (i >= 0) {
+      go(i);
+      document.getElementById('main')?.scrollIntoView({ block: 'start' });
+    }
+  });
+
   function toggleLearn() {
     const w = words[index]!;
     const { learned, lessonCompleted } = toggleLearned(w.id, category, ids);

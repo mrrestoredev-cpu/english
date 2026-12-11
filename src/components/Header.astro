@@ -1,6 +1,7 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import VoiceSettings from './VoiceSettings.astro';
+import WordSearch from './WordSearch.astro';
 import T from './T.astro';
 import type { UIKey } from '../i18n/ui';
 
@@ -45,7 +46,7 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
   <div class="container-page flex h-16 items-center justify-between gap-2 sm:h-18 sm:gap-4">
     <a href="/" class="flex shrink-0 items-center gap-2.5 rounded-xl" aria-label="English Kids – Trang chủ / Home">
       <img src="/images/logo.svg" alt="" width="40" height="40" class="size-9 sm:size-10" />
-      <span class="text-lg font-black tracking-tight text-ink-900 sm:text-xl">English <span class="text-brand-600">Kids</span></span>
+      <span class="text-base font-black tracking-tight text-ink-900 min-[360px]:text-lg sm:text-xl">English <span class="text-brand-600">Kids</span></span>
     </a>
 
     <nav aria-label="Main" class="hidden xl:block">
@@ -111,10 +112,21 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
       </ul>
     </nav>
 
-    <div class="flex items-center gap-1.5 sm:gap-2">
+    <div class="flex items-center gap-1 sm:gap-2">
       <button
         type="button"
         class="btn btn-ghost btn-icon size-10 min-h-10 min-w-10 text-xl"
+        data-open-search
+        aria-label="Tìm từ vựng"
+        aria-keyshortcuts="Control+K Meta+K"
+        data-i18n-attrs="aria-label=search.open|title=search.open"
+        title="Tìm từ vựng"
+      >
+        <span aria-hidden="true">🔍</span>
+      </button>
+      <button
+        type="button"
+        class="btn btn-ghost btn-icon hidden size-10 min-h-10 min-w-10 text-xl sm:inline-flex"
         data-open-settings
         aria-label="Cài đặt giọng đọc"
         data-i18n-attrs="aria-label=voice.open|title=voice.open"
@@ -125,7 +137,7 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
       <LanguageSwitcher />
       <button
         type="button"
-        class="btn btn-ghost btn-icon xl:hidden"
+        class="btn btn-ghost btn-icon size-10 min-h-10 min-w-10 sm:size-12 sm:min-h-12 sm:min-w-12 xl:hidden"
         data-menu-toggle
         aria-expanded="false"
         aria-controls="mobile-menu"
@@ -184,10 +196,31 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
           ),
         )
       }
+      <li class="mt-1 border-t border-ink-100 pt-2 sm:hidden">
+        <button type="button" data-open-settings class="flex w-full items-center gap-3 rounded-2xl px-4 py-3 text-left text-lg font-bold text-ink-700 hover:bg-ink-50">
+          <span aria-hidden="true">🔊</span>
+          <T k="voice.open" />
+        </button>
+      </li>
     </ul>
   </nav>
 </header>
 <VoiceSettings />
+<dialog
+  id="word-search"
+  aria-labelledby="ws-title"
+  class="mx-auto mt-[8vh] w-[min(40rem,calc(100vw-1.5rem))] rounded-card border-0 bg-white p-0 text-ink-900 shadow-2xl backdrop:bg-ink-900/40"
+>
+  <div class="p-4 sm:p-6">
+    <div class="mb-3 flex items-center justify-between gap-3">
+      <h2 id="ws-title" class="flex items-center gap-2 text-h3 font-black"><span aria-hidden="true">🔍</span> <T k="search.title" /></h2>
+      <form method="dialog">
+        <button type="submit" class="btn btn-ghost btn-icon size-10 min-h-10 min-w-10 text-xl" aria-label="Close" data-i18n-attrs="aria-label=nav.close">✕</button>
+      </form>
+    </div>
+    <WordSearch id="ws-dialog-input" scroll />
+  </div>
+</dialog>
 
 <style>
   /* Dropdown: open on hover, keyboard focus, or click ([data-open]). */
