@@ -3,7 +3,7 @@ import LanguageSwitcher from './LanguageSwitcher.astro';
 import VoiceSettings from './VoiceSettings.astro';
 import WordSearch from './WordSearch.astro';
 import T from './T.astro';
-import type { UIKey } from '../i18n/ui';
+import { t, type UIKey } from '../i18n/ui';
 
 interface NavLink {
   href: string;
@@ -11,10 +11,12 @@ interface NavLink {
   icon: string;
   /** Sub-pages shown in a dropdown (desktop) / indented list (mobile). */
   children?: { href: string; key: UIKey; icon: string }[];
+  /** Desktop: show only the icon, grouped at the end of the menu. */
+  iconOnly?: boolean;
 }
 
 const links: NavLink[] = [
-  { href: '/', key: 'nav.home', icon: '🏠' },
+  { href: '/', key: 'nav.home', icon: '🏠', iconOnly: true },
   { href: '/learning', key: 'nav.learning', icon: '⭐' },
   {
     href: '/vocabulary',
@@ -44,8 +46,11 @@ const links: NavLink[] = [
       { href: '/spelling', key: 'quiz.tabSpelling', icon: '✏️' },
     ],
   },
-  { href: '/parents', key: 'nav.parents', icon: '👨‍👩‍👧' },
+  { href: '/parents', key: 'nav.parents', icon: '👨‍👩‍👧', iconOnly: true },
 ];
+// Desktop: text items first, then the icon-only items side by side (🏠 👨‍👩‍👧).
+const desktopLinks = [...links.filter((l) => !l.iconOnly), ...links.filter((l) => l.iconOnly)];
+const firstIcon = desktopLinks.findIndex((l) => l.iconOnly);
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isPage = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`));
 const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.href)) : isPage(l.href));
@@ -60,7 +65,7 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
     <nav aria-label="Main" class="hidden xl:block">
       <ul class="flex items-center gap-0.5 2xl:gap-1">
         {
-          links.map((l, i) =>
+          desktopLinks.map((l, i) =>
             l.children ? (
               <li class="nav-dropdown relative" data-dropdown>
                 <button
@@ -99,6 +104,22 @@ const isActive = (l: NavLink) => (l.children ? l.children.some((c) => isPage(c.h
                     ))}
                   </ul>
                 </div>
+              </li>
+            ) : l.iconOnly ? (
+              <li class:list={[i === firstIcon && 'ml-1 border-l border-ink-100 pl-1.5']}>
+                <a
+                  href={l.href}
+                  aria-current={isActive(l) ? 'page' : undefined}
+                  aria-label={t(l.key)}
+                  title={t(l.key)}
+                  data-i18n-attrs={`aria-label=${l.key}|title=${l.key}`}
+                  class:list={[
+                    'grid size-10 place-items-center rounded-xl text-xl transition-colors',
+                    isActive(l) ? 'bg-brand-50 ring-2 ring-brand-200' : 'hover:bg-ink-50',
+                  ]}
+                >
+                  <span aria-hidden="true">{l.icon}</span>
+                </a>
               </li>
             ) : (
               <li>
