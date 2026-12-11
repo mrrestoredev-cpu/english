@@ -76,6 +76,20 @@ export interface ListenResult {
 let active: Recognizer | null = null;
 
 /** Listen once (stops automatically after the child finishes speaking). */
+/** Tuning for children: short pauses are allowed, long silences end the turn. */
+const SILENCE_AFTER_SPEECH_MS = 1400; // stop this long after the last recognised word
+const MAX_WAIT_FOR_SPEECH_MS = 6000; // nothing heard at all → give up
+const MAX_TOTAL_MS = 10000; // absolute cap for one turn
+const END_WATCHDOG_MS = 1500; // some browsers never fire "end" after stop()
+
+let abortedByUser = false;
+
+/**
+ * Listen once. Ends automatically when the child stops talking – we don't rely
+ * only on the browser's own end-of-speech detection, which often keeps
+ * listening in noisy rooms. Interim results are kept, so a turn that is cut
+ * short still returns what was heard.
+ */
 export async function listenOnce(onInterim?: (text: string) => void): Promise<ListenResult> {
   const Ctor = getCtor();
   if (!Ctor) return { alternatives: [], error: 'other' };
@@ -86,17 +100,75 @@ export async function listenOnce(onInterim?: (text: string) => void): Promise<Li
   rec.interimResults = true;
   rec.maxAlternatives = 5;
   if (await canProcessLocally()) rec.processLocally = true;
+  abortedByUser = false;
 
   return new Promise((resolve) => {
-    let alternatives: string[] = [];
+    let finalAlts: string[] = [];
+    let interimAlts: string[] = [];
     let error: ListenResult['error'];
-    const timer = window.setTimeout(() => rec.stop(), 8000);
+    let settled = false;
+    let silenceTimer = 0;
+    let watchdog = 0;
+
+    const clearTimers = () => {
+      window.clearTimeout(silenceTimer);
+      window.clearTimeout(noSpeechTimer);
+      window.clearTimeout(totalTimer);
+      window.clearTimeout(watchdog);
+    };
+    const settle = () => {
+      if (settled) return;
+      settled = true;
+      clearTimers();
+      if (active === rec) active = null;
+      if (abortedByUser) return resolve({ alternatives: [], error: 'aborted' });
+      const alternatives = finalAlts.length ? finalAlts : interimAlts;
+      if (alternatives.length) return resolve({ alternatives });
+      resolve({ alternatives: [], error: error && error !== 'aborted' ? error : 'no-speech' });
+    };
+    /** Ask the recogniser to finish; force it if it doesn't. */
+    const finishNow = () => {
+      if (settled) return;
+      try {
+        rec.stop();
+      } catch {
+        /* already stopped */
+      }
+      window.clearTimeout(watchdog);
+      watchdog = window.setTimeout(() => {
+        try {
+          rec.abort();
+        } catch {
+          /* ignore */
+        }
+        settle();
+      }, END_WATCHDOG_MS);
+    };
+
+    const noSpeechTimer = window.setTimeout(() => {
+      if (!interimAlts.length && !finalAlts.length) finishNow();
+    }, MAX_WAIT_FOR_SPEECH_MS);
+    const totalTimer = window.setTimeout(finishNow, MAX_TOTAL_MS);
+
     rec.onresult = (e) => {
       const last = e.results[e.results.length - 1]!;
       const alts = Array.from({ length: last.length }, (_, i) => last[i]!.transcript.trim()).filter(Boolean);
-      if (last.isFinal) alternatives = alts;
-      else onInterim?.(alts[0] ?? '');
+      if (!alts.length) return;
+      if (last.isFinal) {
+        finalAlts = alts;
+        finishNow(); // we have a final answer – no need to keep listening
+      } else {
+        interimAlts = alts;
+        onInterim?.(alts[0] ?? '');
+        // Child paused: end the turn shortly after the last word.
+        window.clearTimeout(silenceTimer);
+        silenceTimer = window.setTimeout(finishNow, SILENCE_AFTER_SPEECH_MS);
+      }
     };
+    rec.addEventListener('speechend', () => {
+      window.clearTimeout(silenceTimer);
+      silenceTimer = window.setTimeout(finishNow, 300);
+    });
     rec.onerror = (e) => {
       const map: Record<string, ListenResult['error']> = {
         'no-speech': 'no-speech',
@@ -107,31 +179,47 @@ export async function listenOnce(onInterim?: (text: string) => void): Promise<Li
         aborted: 'aborted',
       };
       error = map[e.error] ?? 'other';
+      // Permission / device errors: report right away.
+      if (error === 'not-allowed' || error === 'audio-capture' || error === 'network') settle();
     };
-    rec.onend = () => {
-      window.clearTimeout(timer);
-      if (active === rec) active = null;
-      if (!alternatives.length && !error) error = 'no-speech';
-      resolve({ alternatives, error: alternatives.length ? undefined : error });
-    };
+    rec.onend = settle;
     active = rec;
     try {
       rec.start();
     } catch {
-      window.clearTimeout(timer);
-      active = null;
-      resolve({ alternatives: [], error: 'other' });
+      error = 'other';
+      settle();
     }
   });
 }
 
+/** The child tapped the mic again: finish now and use what was heard. */
 export function stopListening(): void {
-  active?.stop();
+  const rec = active;
+  if (!rec) return;
+  try {
+    rec.stop();
+  } catch {
+    /* ignore */
+  }
+  // The child is waiting: if the browser doesn't end promptly, abort
+  // (interim text is still used).
+  window.setTimeout(() => {
+    if (active === rec) {
+      try {
+        rec.abort();
+      } catch {
+        /* ignore */
+      }
+    }
+  }, 600);
 }
 
 /** Cancel without producing a result (e.g. the card changed). */
 export function abortListening(): void {
-  active?.abort();
+  if (!active) return;
+  abortedByUser = true;
+  active.abort();
 }
 
 export function hasConsent(): boolean {

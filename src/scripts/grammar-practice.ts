@@ -6,7 +6,7 @@
  */
 import { bi, escapeHtml, tr } from './i18n';
 import { addGrammarResult } from './progress';
-import { isRecognitionSupported, grantConsent, hasConsent, listenOnce } from './speaking';
+import { isRecognitionSupported, grantConsent, hasConsent, listenOnce, stopListening } from './speaking';
 import { scoreSentence } from './pronunciation';
 import { preloadClip, say } from './speech';
 import { shuffle } from './quiz';
@@ -290,7 +290,11 @@ export function initGrammarPractice(): void {
     });
 
     const listen = async () => {
-      if (answered || mic.classList.contains('is-listening')) return;
+      if (answered) return;
+      if (mic.classList.contains('is-listening')) {
+        stopListening(); // tap again = I'm done
+        return;
+      }
       mic.classList.add('is-listening');
       mic.setAttribute('aria-pressed', 'true');
       micLabel.innerHTML = bi('speak.listening');

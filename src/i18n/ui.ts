@@ -334,7 +334,7 @@ export const ui = {
   'speak.instruction': { vi: 'Bấm micro rồi đọc to:', en: 'Tap the microphone and read aloud:' },
   'speak.listenModel': { vi: 'Nghe mẫu', en: 'Listen first' },
   'speak.tapToSpeak': { vi: 'Bấm để nói', en: 'Tap to speak' },
-  'speak.listening': { vi: 'Đang nghe… nói đi bé!', en: 'Listening… speak now!' },
+  'speak.listening': { vi: 'Đang nghe… Nói xong bấm micro để dừng', en: 'Listening… tap the mic when you’re done' },
   'speak.stop': { vi: 'Dừng', en: 'Stop' },
   'speak.youSaid': { vi: 'Bé đã nói:', en: 'You said:' },
   'speak.perfect': { vi: 'Tuyệt vời! Phát âm rất chuẩn! 🌟', en: 'Excellent! Great pronunciation! 🌟' },
