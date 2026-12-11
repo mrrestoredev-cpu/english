@@ -1,0 +1,29 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import PhraseCard from '../../components/PhraseCard.astro';
+import T from '../../components/T.astro';
+import { situations } from '../../data/phrases';
+
+const phraseCount = situations.reduce((n, s) => n + s.phrases.length, 0);
+---
+<MainLayout
+  title="Mẫu câu giao tiếp tiếng Anh cho trẻ · Everyday phrases"
+  description={`${phraseCount} mẫu câu tiếng Anh giao tiếp hằng ngày cho trẻ em trong ${situations.length} tình huống: chào hỏi, lớp học, ăn uống, mua sắm… Có giọng đọc, luyện nói và đóng vai hội thoại.`}
+>
+  <section class="bg-gradient-to-b from-leaf-50 to-white">
+    <div class="container-page py-12 sm:py-16">
+      <span class="eyebrow bg-leaf-100 text-leaf-700"><span aria-hidden="true">💬</span> <T k="phrases.eyebrow" vars={{ n: phraseCount, c: situations.length }} /></span>
+      <h1 class="mt-4 text-h1 font-black"><T k="phrases.title" /></h1>
+      <p class="section-lead"><T k="phrases.lead" /></p>
+    </div>
+  </section>
+  <section class="container-page pb-16" aria-label="Situations">
+    <ol class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      {situations.map((s) => (
+        <li>
+          <PhraseCard situation={s} headingLevel="h2" />
+        </li>
+      ))}
+    </ol>
+  </section>
+</MainLayout>

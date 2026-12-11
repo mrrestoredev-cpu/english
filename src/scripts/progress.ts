@@ -8,7 +8,7 @@
  * Future: this module is the single place to swap for a Cloudflare D1-backed
  * API (e.g. POST /api/progress) once accounts exist.
  */
-import type { ActivityEntry, CategorySlug, DailyStat, GrammarResult, ProgressState, QuizResult, SrsCard } from '../types';
+import type { ActivityEntry, CategorySlug, DailyStat, GrammarResult, PhraseResult, ProgressState, QuizResult, SrsCard } from '../types';
 
 export const PROGRESS_KEY = 'ek:progress:v1';
 export const PROGRESS_EVENT = 'ek:progress';
@@ -26,7 +26,7 @@ export const SRS_SESSION_SIZE = 15;
 let memoryState: ProgressState | null = null;
 
 export function defaultState(): ProgressState {
-  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {}, grammar: {}, srs: {} };
+  return { version: 1, learnedWords: [], completedLessons: [], recentWords: [], quizHistory: [], activity: [], daily: {}, grammar: {}, srs: {}, phrases: {} };
 }
 
 /** Local calendar date as YYYY-MM-DD. */
@@ -64,7 +64,7 @@ export function sanitize(raw: unknown): ProgressState {
     s.activity = raw.activity
       .filter(
         (a): a is ActivityEntry =>
-          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar' || a.type === 'review' || a.type === 'spelling') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
+          isObj(a) && (a.type === 'word' || a.type === 'lesson' || a.type === 'quiz' || a.type === 'grammar' || a.type === 'review' || a.type === 'spelling' || a.type === 'phrases') && isStr(a.ref) && isDate(a.at) && (a.detail === undefined || isStr(a.detail)),
       )
       .slice(0, MAX_ACTIVITY);
   }
@@ -98,6 +98,13 @@ export function sanitize(raw: unknown): ProgressState {
           lapses: isNum(c.lapses) ? Math.floor(c.lapses) : 0,
         };
       }
+    }
+  }
+  if (isObj(raw.phrases)) {
+    for (const [slug, r] of Object.entries(raw.phrases)) {
+      if (!/^[a-z0-9-]{1,40}$/.test(slug) || !isObj(r) || !isDate(r.at) || !Array.isArray(r.roles)) continue;
+      const roles = [...new Set(r.roles.filter((x): x is 'a' | 'b' => x === 'a' || x === 'b'))];
+      if (roles.length) s.phrases[slug] = { roles, at: r.at };
     }
   }
   return s;
@@ -351,6 +358,18 @@ export function logReviewSession(score: number, total: number): void {
 }
 
 /** Count a speaking attempt that was graded correct (only real successes). */
+/** The child finished role-playing one side of a situation's dialogue. */
+export function addPhraseResult(slug: string, role: 'a' | 'b'): PhraseResult {
+  let result!: PhraseResult;
+  update((s) => {
+    const prev = s.phrases[slug];
+    result = { roles: [...new Set([...(prev?.roles ?? []), role])].sort() as ('a' | 'b')[], at: new Date().toISOString() };
+    s.phrases[slug] = result;
+    log(s, { type: 'phrases', ref: slug });
+  });
+  return result;
+}
+
 export function recordSpoken(): void {
   update((s) => {
     today(s).spoken += 1;

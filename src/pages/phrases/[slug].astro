@@ -1,0 +1,228 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import T from '../../components/T.astro';
+import { t } from '../../i18n/ui';
+import { situations } from '../../data/phrases';
+import { sentenceAudio } from '../../data/grammar';
+import type { PhrasePageData } from '../../scripts/phrases';
+
+export function getStaticPaths() {
+  return situations.map((s) => ({ params: { slug: s.slug } }));
+}
+
+const s = situations.find((x) => x.slug === Astro.params.slug)!;
+const idx = situations.indexOf(s);
+const prev = situations[idx - 1];
+const next = situations[idx + 1];
+
+const data: PhrasePageData = {
+  slug: s.slug,
+  roles: s.roles,
+  dialogue: s.dialogue.map((d) => ({ ...d, audio: sentenceAudio(d.en) })),
+};
+const mic = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"></path></svg>`;
+---
+<MainLayout
+  title={`${s.title.vi} · ${s.title.en} – Mẫu câu giao tiếp`}
+  description={`Mẫu câu tiếng Anh cho trẻ khi ${s.title.vi.toLowerCase()}: ${s.phrases
+    .slice(0, 3)
+    .map((p) => p.en)
+    .join(' ')} Có giọng đọc, luyện nói và đóng vai hội thoại.`}
+>
+  <section style={`background:linear-gradient(180deg, ${s.tint} 0%, #fff 100%)`}>
+    <div class="container-page pb-8 pt-8 sm:pt-10">
+      <a href="/phrases" class="inline-flex items-center gap-1 rounded-lg font-bold text-ink-600 hover:text-brand-700">
+        <span aria-hidden="true">←</span> <T k="phrases.all" />
+      </a>
+      <div class="mt-4 flex items-center gap-4">
+        <span class="grid size-16 shrink-0 place-items-center rounded-2xl bg-white text-4xl shadow-soft sm:size-18" aria-hidden="true">{s.icon}</span>
+        <div>
+          <p class="text-sm font-black uppercase tracking-wider" style={`color:${s.accent}`}><T k="phrases.situationN" vars={{ n: s.order }} /></p>
+          <h1 class="text-h1 font-black"><span class="i18n-vi" lang="vi">{s.title.vi}</span><span class="i18n-en" lang="en">{s.title.en}</span></h1>
+          <p class="font-bold text-ink-600"><span class="i18n-vi" lang="vi">{s.summary.vi}</span><span class="i18n-en" lang="en">{s.summary.en}</span></p>
+        </div>
+      </div>
+      <p data-phrase-status={s.slug} class="badge mt-4 bg-white text-ink-500"><T k="phrases.notStarted" /></p>
+    </div>
+  </section>
+
+  <div class="container-page space-y-12 pb-16" data-phrase-page>
+    <!-- 1. Phrases -->
+    <section aria-labelledby="ph-title">
+      <h2 id="ph-title" class="flex items-center gap-3 text-h2 font-black">
+        <span class="grid size-9 place-items-center rounded-full bg-brand-600 text-lg text-white" aria-hidden="true">1</span>
+        <T k="phrases.step1" />
+      </h2>
+      <p class="mt-1 text-ink-500"><T k="phrases.step1Lead" /></p>
+      <ul class="mt-5 grid gap-3 md:grid-cols-2">
+        {s.phrases.map((p) => (
+          <li class="card p-3 sm:p-4" data-phrase-row>
+            <div class="flex items-center gap-2 sm:gap-3">
+              <button
+                type="button"
+                class="btn btn-secondary btn-icon size-12 shrink-0 text-xl"
+                data-speak={p.en}
+                data-audio={sentenceAudio(p.en)}
+                aria-label={`Nghe / Listen: ${p.en}`}
+              >
+                <span aria-hidden="true">🔊</span>
+              </button>
+              <div class="min-w-0 flex-1">
+                <p class="text-lg font-black leading-snug text-ink-900 sm:text-xl" lang="en">{p.en}</p>
+                <p class="text-ink-500" lang="vi">{p.vi}</p>
+              </div>
+              <button
+                type="button"
+                class="ph-mic"
+                data-phrase-mic={p.en}
+                aria-pressed="false"
+                aria-label={`Nói / Say: ${p.en}`}
+                hidden
+                set:html={mic}
+              />
+            </div>
+            <div data-phrase-result aria-live="polite"></div>
+          </li>
+        ))}
+      </ul>
+      <p data-phrases-unsupported hidden class="mt-4 rounded-2xl bg-ink-50 p-4 text-center font-bold text-ink-600"><T k="speak.unsupported" /></p>
+    </section>
+
+    <!-- 2. Dialogue -->
+    <section aria-labelledby="dl-title">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 id="dl-title" class="flex items-center gap-3 text-h2 font-black">
+            <span class="grid size-9 place-items-center rounded-full bg-leaf-500 text-lg text-white" aria-hidden="true">2</span>
+            <T k="phrases.step2" />
+          </h2>
+          <p class="mt-1 text-ink-500"><T k="phrases.step2Lead" /></p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" data-play-all aria-pressed="false">
+          <span aria-hidden="true" data-play-icon>▶</span> <span data-play-label><T k="phrases.playAll" /></span>
+        </button>
+      </div>
+      <ol class="card mt-5 space-y-3 p-4 sm:p-6" data-dialogue>
+        {s.dialogue.map((d, i) => {
+          const r = s.roles[d.who];
+          return (
+            <li class:list={['ph-line flex items-end gap-2', d.who === 'b' && 'flex-row-reverse']} data-line={i}>
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-ink-50 text-2xl" aria-hidden="true">{r.emoji}</span>
+              <div class:list={['ph-bubble max-w-[85%] rounded-2xl px-4 py-2.5', d.who === 'a' ? 'rounded-bl-md bg-brand-50' : 'rounded-br-md bg-leaf-50']}>
+                <p class="text-xs font-black text-ink-500">{r.name}</p>
+                <p class="flex items-start gap-2">
+                  <span class="text-lg font-bold leading-snug text-ink-900" lang="en">{d.en}</span>
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-icon -my-1 size-9 min-h-9 min-w-9 shrink-0 text-base"
+                    data-speak={d.en}
+                    data-audio={sentenceAudio(d.en)}
+                    aria-label={`Nghe / Listen: ${d.en}`}
+                  >
+                    <span aria-hidden="true">🔊</span>
+                  </button>
+                </p>
+                <p class="text-sm text-ink-500" lang="vi">{d.vi}</p>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+
+    <!-- 3. Role-play -->
+    <section aria-labelledby="rp-title">
+      <h2 id="rp-title" class="flex items-center gap-3 text-h2 font-black">
+        <span class="grid size-9 place-items-center rounded-full bg-tangerine-500 text-lg text-white" aria-hidden="true">3</span>
+        <T k="phrases.step3" />
+      </h2>
+      <p class="mt-1 text-ink-500"><T k="phrases.step3Lead" /></p>
+      <div class="mx-auto mt-5 max-w-2xl" data-roleplay>
+        <div class="grid gap-3 sm:grid-cols-2" data-role-pick>
+          {(['a', 'b'] as const).map((k) => (
+            <button type="button" class="card card-hover flex items-center gap-3 p-4 text-left" data-role={k}>
+              <span class="grid size-14 shrink-0 place-items-center rounded-2xl bg-ink-50 text-3xl" aria-hidden="true">{s.roles[k].emoji}</span>
+              <span>
+                <span class="block text-lg font-black text-ink-900">
+                  <span class="i18n-vi" lang="vi">{t('phrases.playAs', 'vi', { name: s.roles[k].nameVi ?? s.roles[k].name })}</span><span class="i18n-en" lang="en">{t('phrases.playAs', 'en', { name: s.roles[k].name })}</span>
+                </span>
+                {s.roles[k].label.en !== s.roles[k].name && (
+                  <span class="block text-sm font-bold text-ink-500"><span class="i18n-vi" lang="vi">{s.roles[k].label.vi}</span><span class="i18n-en" lang="en">{s.roles[k].label.en}</span></span>
+                )}
+              </span>
+            </button>
+          ))}
+        </div>
+        <div class="card p-4 sm:p-6" data-stage hidden>
+          <div class="mb-3 flex justify-end">
+            <button type="button" class="btn btn-ghost btn-sm" data-stage-restart>↺ <T k="phrases.restart" /></button>
+          </div>
+          <ol class="space-y-3" data-stage-log aria-live="polite"></ol>
+          <div class="mt-4" data-stage-turn></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="flex flex-col justify-between gap-3 border-t border-ink-100 pt-8 sm:flex-row" aria-label="Situations">
+      {prev ? (
+        <a href={`/phrases/${prev.slug}`} class="btn btn-secondary">
+          <span aria-hidden="true">←</span>
+          <span class="leading-snug"><T k="phrases.prev" />: <span class="i18n-vi" lang="vi">{prev.title.vi}</span><span class="i18n-en" lang="en">{prev.title.en}</span></span>
+        </a>
+      ) : <span />}
+      {next && (
+        <a href={`/phrases/${next.slug}`} class="btn btn-primary">
+          <span class="leading-snug"><T k="phrases.nextSituation" />: <span class="i18n-vi" lang="vi">{next.title.vi}</span><span class="i18n-en" lang="en">{next.title.en}</span></span>
+          <span aria-hidden="true">→</span>
+        </a>
+      )}
+    </nav>
+  </div>
+
+  <script type="application/json" id="phrase-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script>
+    import { initPhrasePage } from '../../scripts/phrases';
+    initPhrasePage();
+  </script>
+</MainLayout>
+
+<style>
+  .ph-mic {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    color: #fff;
+    background: var(--color-tangerine-500);
+    box-shadow: 0 3px 0 var(--color-tangerine-600);
+    cursor: pointer;
+    transition: transform 0.15s, background-color 0.15s;
+  }
+  .ph-mic:hover {
+    background: var(--color-tangerine-600);
+  }
+  .ph-mic:active {
+    transform: translateY(2px);
+  }
+  .ph-mic.is-listening {
+    background: var(--color-danger-500);
+    box-shadow: 0 3px 0 var(--color-danger-600);
+    animation: ph-pulse 1.2s ease-in-out infinite;
+  }
+  @keyframes ph-pulse {
+    50% {
+      box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-danger-500) 25%, transparent);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ph-mic.is-listening {
+      animation: none;
+    }
+  }
+  .ph-line.is-playing .ph-bubble {
+    outline: 3px solid var(--color-sun-400);
+    outline-offset: 2px;
+  }
+</style>

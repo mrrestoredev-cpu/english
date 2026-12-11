@@ -71,6 +71,30 @@ for (const l of grammar.grammarLessons) {
 }
 console.log(`✔ ${grammar.grammarLessons.length} grammar lessons, ${exCount} exercises checked.`);
 
+/* ---------- Phrases ---------- */
+const phrases = await import('../src/data/phrases.ts');
+{
+  const seen = new Set();
+  let n = 0;
+  for (const s of phrases.situations) {
+    if (seen.has(s.slug)) errors.push(`Duplicate phrase situation ${s.slug}`);
+    seen.add(s.slug);
+    if (s.phrases.length < 5) errors.push(`${s.slug}: needs at least 5 phrases`);
+    if (s.dialogue.length < 4) errors.push(`${s.slug}: dialogue needs at least 4 lines`);
+    for (const who of ['a', 'b']) if (!s.dialogue.some((d) => d.who === who)) errors.push(`${s.slug}: role ${who} has no lines`);
+    for (const line of [...s.phrases, ...s.dialogue]) {
+      n++;
+      if (!line.en.trim() || !line.vi.trim()) errors.push(`${s.slug}: empty text in "${line.en}"`);
+      if (/'/.test(line.en)) errors.push(`${s.slug}: use ’ not ' in "${line.en}"`);
+    }
+  }
+  for (const sentence of phrases.allPhraseSentences()) {
+    const a = grammar.sentenceAudio(sentence);
+    if (!existsSync(join(root, 'public', a))) warnings.push(`phrase audio missing ${a} for "${sentence}"`);
+  }
+  console.log(`✔ ${phrases.situations.length} phrase situations, ${n} lines checked.`);
+}
+
 /* ---------- Extra voices (public/audio/v/<voice>) ---------- */
 {
   const { readdirSync: rd, existsSync: ex } = await import('node:fs');

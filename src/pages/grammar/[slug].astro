@@ -129,11 +129,11 @@ const data = { slug: lesson.slug, exercises };
 
     <nav class="flex flex-col justify-between gap-3 border-t border-ink-100 pt-8 sm:flex-row" aria-label="Lessons">
       {prev ? (
-        <a href={`/grammar/${prev.slug}`} class="btn btn-secondary">← <T k="grammar.prevLesson" />: <span lang="en">{prev.pattern}</span></a>
+        <a href={`/grammar/${prev.slug}`} class="btn btn-secondary"><span aria-hidden="true">←</span> <span><T k="grammar.prevLesson" />: <span lang="en">{prev.pattern}</span></span></a>
       ) : <span />}
       {next && (
         <a href={`/grammar/${next.slug}`} class="btn btn-primary">
-          <T k="grammar.nextLesson" />: <span lang="en">{next.pattern}</span> →
+          <span><T k="grammar.nextLesson" />: <span lang="en">{next.pattern}</span></span> <span aria-hidden="true">→</span>
         </a>
       )}
     </nav>

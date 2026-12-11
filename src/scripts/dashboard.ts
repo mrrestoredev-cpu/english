@@ -9,6 +9,7 @@ import { loadWords } from './words';
 interface DashData {
   categories: { slug: CategorySlug; name: Localized; icon: string; wordIds: string[] }[];
   grammar: { slug: string; pattern: string }[];
+  phrases: { slug: string; title: Localized }[];
 }
 
 function timeAgo(iso: string): string {
@@ -129,6 +130,11 @@ export function initDashboard(): void {
           const g = data.grammar.find((x) => x.slug === a.ref);
           if (!g) return '';
           text = bi('learning.activityGrammar', { topic: g.pattern, score: a.detail ?? '' });
+        } else if (a.type === 'phrases') {
+          icon = '💬';
+          const p = data.phrases.find((x) => x.slug === a.ref);
+          if (!p) return '';
+          text = biLocalized('learning.activityPhrases', { vi: { topic: p.title.vi }, en: { topic: p.title.en } });
         } else if (a.type === 'lesson') {
           icon = '🏅';
           const c = catBySlug.get(a.ref as CategorySlug);
@@ -156,6 +162,8 @@ export function initDashboard(): void {
     // Grammar
     const doneGrammar = data.grammar.filter((g) => state.grammar[g.slug]?.completed).length;
     q('[data-grammar-progress]').innerHTML = bi('learning.grammarProgress', { done: doneGrammar, total: data.grammar.length });
+    const donePhrases = data.phrases.filter((p) => (state.phrases[p.slug]?.roles.length ?? 0) > 0).length;
+    q('[data-phrases-progress]').innerHTML = bi('learning.phrasesProgress', { done: donePhrases, total: data.phrases.length });
 
     // Quiz history
     const quizzes = state.quizHistory.slice(0, 5);

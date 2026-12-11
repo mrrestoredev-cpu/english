@@ -47,7 +47,7 @@ export interface VocabularyItem {
 /* ---------- Progress / LocalStorage ---------- */
 
 export interface ActivityEntry {
-  type: 'word' | 'lesson' | 'quiz' | 'grammar' | 'review' | 'spelling';
+  type: 'word' | 'lesson' | 'quiz' | 'grammar' | 'review' | 'spelling' | 'phrases';
   /** word id, category slug or quiz id */
   ref: string;
   /** ISO timestamp */
@@ -92,6 +92,14 @@ export interface ProgressState {
   grammar: Record<string, GrammarResult>;
   /** Spaced-repetition schedule per word id */
   srs: Record<string, SrsCard>;
+  /** Phrase situations whose dialogue the child has role-played */
+  phrases: Record<string, PhraseResult>;
+}
+
+export interface PhraseResult {
+  /** Roles the child has played through ('a' and/or 'b'). */
+  roles: ('a' | 'b')[];
+  at: string;
 }
 
 /**

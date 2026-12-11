@@ -7,12 +7,14 @@ import T from '../components/T.astro';
 import { categories } from '../data/categories';
 import { vocabulary, vocabularyByCategory } from '../data/vocabulary';
 import { grammarLessons } from '../data/grammar';
+import { situations } from '../data/phrases';
 import GrammarCard from '../components/GrammarCard.astro';
 import type { UIKey } from '../i18n/ui';
 
 const dashData = {
   categories: categories.map((c) => ({ slug: c.slug, name: c.name, icon: c.icon, wordIds: vocabularyByCategory[c.slug].map((w) => w.id) })),
   grammar: grammarLessons.map((l) => ({ slug: l.slug, pattern: l.pattern })),
+  phrases: situations.map((x) => ({ slug: x.slug, title: x.title })),
 };
 
 const stats: { key: UIKey; id: string; icon: string; bg: string; suffix?: string }[] = [
@@ -130,6 +132,30 @@ const stats: { key: UIKey; id: string; icon: string; bg: string; suffix?: string
         {grammarLessons.map((l) => (
           <li>
             <GrammarCard lesson={l} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- Phrases -->
+    <section aria-labelledby="phrases-title">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 id="phrases-title" class="section-title"><T k="learning.phrasesTitle" /></h2>
+          <p class="mt-1 font-bold text-ink-500" data-phrases-progress></p>
+        </div>
+        <a href="/phrases" class="font-extrabold text-brand-600 hover:underline"><T k="common.seeAll" /> →</a>
+      </div>
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {situations.map((x) => (
+          <li>
+            <a href={`/phrases/${x.slug}`} class="card card-hover flex h-full items-center gap-3 p-3">
+              <span class="grid size-12 shrink-0 place-items-center rounded-xl text-2xl" style={`background:${x.tint}`} aria-hidden="true">{x.icon}</span>
+              <span class="min-w-0">
+                <span class="block truncate font-black text-ink-900"><span class="i18n-vi" lang="vi">{x.title.vi}</span><span class="i18n-en" lang="en">{x.title.en}</span></span>
+                <span data-phrase-status={x.slug} class="badge mt-1 bg-ink-100 text-xs text-ink-500"><T k="phrases.notStarted" /></span>
+              </span>
+            </a>
           </li>
         ))}
       </ul>

@@ -74,7 +74,7 @@ const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath
 let made = 0;
 let skipped = 0;
 
-/** All recordings: every vocabulary word + example, and every grammar sentence. */
+/** All recordings: every vocabulary word + example, alphabet letters, grammar sentences and phrases. */
 const jobs = [];
 for (const file of readdirSync(vocabDir).filter((f) => f.endsWith('.json')).sort()) {
   const items = JSON.parse(readFileSync(join(vocabDir, file), 'utf8'));
@@ -90,7 +90,9 @@ for (const l of phonics.alphabet) {
   jobs.push({ key: phonics.letterAudio(l).replace(/^\/audio\//, ''), text: l.say, speed: WORD_SPEED });
 }
 const grammar = await import('../../src/data/grammar.ts');
-for (const sentence of grammar.allGrammarSentences()) {
+const phrases = await import('../../src/data/phrases.ts');
+const sentences = new Set([...grammar.allGrammarSentences(), ...phrases.allPhraseSentences()]);
+for (const sentence of sentences) {
   jobs.push({ key: grammar.sentenceAudio(sentence).replace(/^\/audio\//, ''), text: sentence, speed: SENTENCE_SPEED });
 }
 

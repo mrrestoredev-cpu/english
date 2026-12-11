@@ -7,6 +7,8 @@ import VocabularyCard from '../components/VocabularyCard.astro';
 import T from '../components/T.astro';
 import { categories } from '../data/categories';
 import { grammarLessons } from '../data/grammar';
+import { situations } from '../data/phrases';
+import PhraseCard from '../components/PhraseCard.astro';
 import GrammarCard from '../components/GrammarCard.astro';
 import { vocabulary, vocabularyByCategory } from '../data/vocabulary';
 import type { UIKey } from '../i18n/ui';
@@ -130,6 +132,29 @@ const benefits: { icon: string; title: UIKey; text: UIKey }[] = [
           grammarLessons.slice(0, 4).map((l) => (
             <li>
               <GrammarCard lesson={l} />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- Phrases -->
+  <section class="section bg-leaf-50/60" aria-labelledby="phrases-title">
+    <div class="container-page">
+      <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <span class="eyebrow bg-leaf-100 text-leaf-700"><span aria-hidden="true">💬</span> <T k="nav.phrases" /></span>
+          <h2 id="phrases-title" class="section-title mt-3"><T k="phrases.homeTitle" /></h2>
+          <p class="section-lead"><T k="phrases.homeLead" /></p>
+        </div>
+        <Button href="/phrases" variant="secondary" size="sm"><T k="common.seeAll" /> →</Button>
+      </div>
+      <ul class="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        {
+          situations.slice(0, 4).map((x) => (
+            <li>
+              <PhraseCard situation={x} />
             </li>
           ))
         }

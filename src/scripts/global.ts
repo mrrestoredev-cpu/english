@@ -198,6 +198,13 @@ function hydrate(state: ProgressState) {
       el.innerHTML = `${bi('grammar.inProgress')} · ${r.best}/${r.total}`;
     }
   });
+
+  document.querySelectorAll<HTMLElement>('[data-phrase-status]').forEach((el) => {
+    const n = state.phrases[el.dataset.phraseStatus ?? '']?.roles.length ?? 0;
+    el.classList.remove('bg-ink-100', 'text-ink-500', 'bg-leaf-100', 'text-leaf-700', 'bg-sun-100', 'text-sun-700');
+    el.classList.add(...(n >= 2 ? ['bg-leaf-100', 'text-leaf-700'] : n === 1 ? ['bg-sun-100', 'text-sun-700'] : ['bg-ink-100', 'text-ink-500']));
+    el.innerHTML = n >= 2 ? `✓ ${bi('phrases.bothPlayed')}` : n === 1 ? bi('phrases.onePlayed') : bi('phrases.notStarted');
+  });
 }
 
 hydrate(loadProgress());
